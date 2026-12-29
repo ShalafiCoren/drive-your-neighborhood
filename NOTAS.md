@@ -8,10 +8,10 @@ en cinco ficheros .zip. El original no ha cambiado: todo se leyó de él y se es
 
 | parte | ficheros | sin comprimir | .zip |
 | --- | ---: | ---: | ---: |
-| repositorio | 855 | 7,3 MiB | — |
-| `world.zip` | 3.712 | 755,9 MiB | 729,5 MiB |
+| repositorio | 857 | 7,5 MiB | — |
+| `world.zip` | 3.713 | 755,9 MiB | 729,5 MiB |
 | `map-data.zip` | 11.376 | 252,9 MiB | 169,3 MiB |
-| `downloads.zip` | 4.586 | 1.481,7 MiB | 953,7 MiB |
+| `downloads.zip` | 4.588 | 1.481,7 MiB | 953,7 MiB |
 | `street-photos.zip` | 4.197 | 883,1 MiB | 872,7 MiB |
 | `extras.zip` | 646 | 453,9 MiB | 355,8 MiB |
 
@@ -144,7 +144,7 @@ La copia tiene 144 ficheros cambiados respecto al original, con 542 líneas dist
    * Una release falsa probó los caminos de error, dos veces: 6 de 6. Una suma que no casa para y no abre nada. Una ruta
      que se sale de la carpeta para. Repetir no vuelve a abrir. La bajada por URL (`file://`) borra el .zip al acabar.
 5. **Tamaños.** El mayor fichero del repositorio es `miradas/tipos.json`, de 0,76 MiB, y ninguno llega a 50 MiB. El
-   repositorio son 855 ficheros y 7,3 MiB. Los .zip miden 729,5, 169,3, 953,7, 872,7 y 355,8 MiB: ninguno llega a 1,9 GiB.
+   repositorio son 857 ficheros y 7,5 MiB. Los .zip miden 729,5, 169,3, 953,7, 872,7 y 355,8 MiB: ninguno llega a 1,9 GiB.
    El mayor fichero dentro de un .zip mide 134,9 MiB.
 
 ## Dudas
