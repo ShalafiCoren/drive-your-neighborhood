@@ -27,9 +27,9 @@ Each .zip is checked against `SHA256SUMS.txt` before it is unpacked into this fo
 
 | part | download | on disk | files | what it holds |
 | --- | ---: | ---: | ---: | --- |
-| `world.zip` | 765 MB | 793 MB | 3,712 | `mundo/` (the world the game loads) and `datos/orto/` (the aerial photo of each tile) |
+| `world.zip` | 765 MB | 793 MB | 3,713 | `mundo/` (the world the game loads) and `datos/orto/` (the aerial photo of each tile) |
 | `map-data.zip` | 177 MB | 265 MB | 11,376 | `datos/`: the map layers the world is built from |
-| `downloads.zip` | 1,000 MB | 1,554 MB | 4,586 | `bajado/`: what was downloaded from each source, and its cleaned copies |
+| `downloads.zip` | 1,000 MB | 1,554 MB | 4,588 | `bajado/`: what was downloaded from each source, and its cleaned copies |
 | `street-photos.zip` | 915 MB | 926 MB | 4,197 | `miradas/bajado/` and `miradas/laminas/`: the street-level photos, and the strips made from them |
 | `extras.zip` | 373 MB | 476 MB | 646 | `coches/bajado/`, `coches/obra/`, `comprobar/`, `ojo/` and the pictures of the notes: not needed to drive or to build |
 
