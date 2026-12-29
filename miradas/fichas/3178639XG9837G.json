@@ -1,0 +1,142 @@
+{
+ "id": "3178639XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.88,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.14,
+     "a": 1.33,
+     "que": "muro",
+     "alto": 1.93,
+     "base": {
+      "alto": 1.0,
+      "color": "blanco_sucio",
+      "acabado": "piedra_irregular",
+      "material": "irregular_blanca"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "seto_artificial_oscuro",
+      "forro_delante": true
+     }
+    },
+    {
+     "de": 1.33,
+     "a": 3.74,
+     "que": "cochera",
+     "alto": 2.12,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.42,
+     "hojas": 3,
+     "arco": true,
+     "forro": "seto_artificial_oscuro",
+     "forro_hasta": 1.55,
+     "adorno": true
+    },
+    {
+     "de": 3.74,
+     "a": 6.04,
+     "que": "muro",
+     "alto": 1.93,
+     "base": {
+      "alto": 1.0,
+      "color": "blanco_sucio",
+      "acabado": "piedra_irregular",
+      "material": "irregular_blanca"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "seto_artificial_oscuro",
+      "forro_delante": true
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 1.44,
+     "ancho": 1.0,
+     "z0": 1.6,
+     "z1": 2.6,
+     "fondo": 2.0
+    },
+    {
+     "que": "arbusto",
+     "x": 3.64,
+     "ancho": 0.8,
+     "z0": 1.4,
+     "z1": 2.1,
+     "fondo": 0.05,
+     "follaje": "#8a9a4e"
+    },
+    {
+     "que": "arbusto",
+     "x": 4.64,
+     "ancho": 1.1,
+     "z0": 1.9,
+     "z1": 2.35,
+     "fondo": 1.5
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.15,
+     "z": 0.0,
+     "ancho": 0.35,
+     "alto": 0.2,
+     "color": "gris"
+    },
+    {
+     "que": "contador",
+     "x": 3.76,
+     "z": 1.0,
+     "ancho": 0.5,
+     "alto": 0.42,
+     "color": "gris"
+    }
+   ],
+   "vista": [
+    [
+     0.35,
+     5.8,
+     5.92,
+     -1.95
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "toldos": [
+   {
+    "x": 0.14,
+    "z": 2.35,
+    "ancho": 1.3,
+    "color": "azul",
+    "fondo": 5.0,
+    "rayas": "blanco"
+   }
+  ],
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "crema"
+  },
+  "petos": "beige",
+  "antenas": [
+   {
+    "x": 3.04,
+    "z1": 3.5
+   }
+  ]
+ },
+ "nota": "Piedra gris irregular con llagas blancas anchas; el seto artificial, verde apagado, tapa la reja por delante y media cancela, toldo azul de rayas."
+}

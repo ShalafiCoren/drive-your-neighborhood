@@ -1,0 +1,2137 @@
+{
+"mirador_001_d1": {
+"x": 407.44,
+"y": -467.71,
+"rumbo": 2.9,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_001_d2": {
+"x": 407.44,
+"y": -467.71,
+"rumbo": 62.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_001_i1": {
+"x": 407.44,
+"y": -467.71,
+"rumbo": 182.4,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_001_i2": {
+"x": 407.44,
+"y": -467.71,
+"rumbo": 242.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_002_d1": {
+"x": 390.47,
+"y": -456.96,
+"rumbo": 2.9,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_002_d2": {
+"x": 390.47,
+"y": -456.96,
+"rumbo": 62.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_002_i1": {
+"x": 390.47,
+"y": -456.96,
+"rumbo": 182.4,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_002_i2": {
+"x": 390.47,
+"y": -456.96,
+"rumbo": 242.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_003_d1": {
+"x": 377.61,
+"y": -448.91,
+"rumbo": 2.9,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_003_d2": {
+"x": 377.61,
+"y": -448.91,
+"rumbo": 62.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_003_i1": {
+"x": 377.61,
+"y": -448.91,
+"rumbo": 182.4,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_003_i2": {
+"x": 377.61,
+"y": -448.91,
+"rumbo": 242.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_004_d1": {
+"x": 365.33,
+"y": -439.89,
+"rumbo": 2.9,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_004_d2": {
+"x": 365.33,
+"y": -439.89,
+"rumbo": 62.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_004_i1": {
+"x": 365.33,
+"y": -439.89,
+"rumbo": 182.4,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_004_i2": {
+"x": 365.33,
+"y": -439.89,
+"rumbo": 242.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_005_d1": {
+"x": 355.03,
+"y": -428.92,
+"rumbo": 21.3,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_005_d2": {
+"x": 355.03,
+"y": -428.92,
+"rumbo": 80.9,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_005_i1": {
+"x": 355.03,
+"y": -428.92,
+"rumbo": 200.8,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_005_i2": {
+"x": 355.03,
+"y": -428.92,
+"rumbo": 260.9,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_006_d1": {
+"x": 346.61,
+"y": -416.39,
+"rumbo": 33.7,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_006_d2": {
+"x": 346.61,
+"y": -416.39,
+"rumbo": 93.3,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_006_i1": {
+"x": 346.61,
+"y": -416.39,
+"rumbo": 213.2,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_006_i2": {
+"x": 346.61,
+"y": -416.39,
+"rumbo": 273.3,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_007_d1": {
+"x": 337.3,
+"y": -398.5,
+"rumbo": 33.7,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_007_d2": {
+"x": 337.3,
+"y": -398.5,
+"rumbo": 33.7,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_007_i1": {
+"x": 337.3,
+"y": -398.5,
+"rumbo": 33.7,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_007_i2": {
+"x": 337.3,
+"y": -398.5,
+"rumbo": 33.7,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_008_d1": {
+"x": 331.09,
+"y": -384.75,
+"rumbo": 33.7,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_008_d2": {
+"x": 331.09,
+"y": -384.75,
+"rumbo": 93.3,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_008_i1": {
+"x": 331.09,
+"y": -384.75,
+"rumbo": 213.2,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_008_i2": {
+"x": 331.09,
+"y": -384.75,
+"rumbo": 273.3,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_009_d1": {
+"x": 324.91,
+"y": -370.85,
+"rumbo": 32.9,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_009_d2": {
+"x": 324.91,
+"y": -370.85,
+"rumbo": 92.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_009_i1": {
+"x": 324.91,
+"y": -370.85,
+"rumbo": 212.4,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_009_i2": {
+"x": 324.91,
+"y": -370.85,
+"rumbo": 272.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_010_d1": {
+"x": 318.37,
+"y": -356.77,
+"rumbo": 34.8,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_010_d2": {
+"x": 318.37,
+"y": -356.77,
+"rumbo": 94.4,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_010_i1": {
+"x": 318.37,
+"y": -356.77,
+"rumbo": 214.3,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_010_i2": {
+"x": 318.37,
+"y": -356.77,
+"rumbo": 274.4,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_011_d1": {
+"x": 311.96,
+"y": -343.18,
+"rumbo": 36.6,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_011_d2": {
+"x": 311.96,
+"y": -343.18,
+"rumbo": 96.2,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_011_i1": {
+"x": 311.96,
+"y": -343.18,
+"rumbo": 216.1,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_011_i2": {
+"x": 311.96,
+"y": -343.18,
+"rumbo": 276.2,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_012_d1": {
+"x": 305.51,
+"y": -329.28,
+"rumbo": 36.6,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_012_d2": {
+"x": 305.51,
+"y": -329.28,
+"rumbo": 96.2,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_012_i1": {
+"x": 305.51,
+"y": -329.28,
+"rumbo": 216.1,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_012_i2": {
+"x": 305.51,
+"y": -329.28,
+"rumbo": 276.2,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_013_d1": {
+"x": 299.37,
+"y": -315.66,
+"rumbo": 33.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_013_d2": {
+"x": 299.37,
+"y": -315.66,
+"rumbo": 33.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_013_i1": {
+"x": 299.37,
+"y": -315.66,
+"rumbo": 33.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_013_i2": {
+"x": 299.37,
+"y": -315.66,
+"rumbo": 33.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_014_d1": {
+"x": 291.12,
+"y": -301.25,
+"rumbo": 23.0,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_014_d2": {
+"x": 291.12,
+"y": -301.25,
+"rumbo": 82.6,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_014_i1": {
+"x": 291.12,
+"y": -301.25,
+"rumbo": 202.5,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_014_i2": {
+"x": 291.12,
+"y": -301.25,
+"rumbo": 262.6,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_015_d1": {
+"x": 282.03,
+"y": -284.19,
+"rumbo": 16.6,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_015_d2": {
+"x": 282.03,
+"y": -284.19,
+"rumbo": 76.2,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_015_i1": {
+"x": 282.03,
+"y": -284.19,
+"rumbo": 196.1,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_015_i2": {
+"x": 282.03,
+"y": -284.19,
+"rumbo": 256.2,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_016_d1": {
+"x": 267.65,
+"y": -279.11,
+"rumbo": 1.6,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_016_d2": {
+"x": 267.65,
+"y": -279.11,
+"rumbo": 61.2,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_016_i1": {
+"x": 267.65,
+"y": -279.11,
+"rumbo": 181.1,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_016_i2": {
+"x": 267.65,
+"y": -279.11,
+"rumbo": 241.2,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_017_d1": {
+"x": 255.95,
+"y": -272.05,
+"rumbo": 0.9,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_017_d2": {
+"x": 255.95,
+"y": -272.05,
+"rumbo": 0.9,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_017_i1": {
+"x": 255.95,
+"y": -272.05,
+"rumbo": 0.9,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_017_i2": {
+"x": 255.95,
+"y": -272.05,
+"rumbo": 0.9,
+"cabeceo": -4.0,
+"calle": "Avenida del Mirador"
+},
+"majahonda_001_i1": {
+"x": -47.17,
+"y": -317.59,
+"rumbo": 2.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_001_i2": {
+"x": -47.17,
+"y": -317.59,
+"rumbo": 59.2,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_001_o": {
+"x": -47.17,
+"y": -317.59,
+"rumbo": 210.4,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_002_i1": {
+"x": -34.22,
+"y": -326.48,
+"rumbo": 2.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_002_i2": {
+"x": -34.22,
+"y": -326.48,
+"rumbo": 59.2,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_003_i1": {
+"x": -21.29,
+"y": -335.06,
+"rumbo": 2.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_003_i2": {
+"x": -21.29,
+"y": -335.06,
+"rumbo": 59.2,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_003_o": {
+"x": -21.29,
+"y": -335.06,
+"rumbo": 210.4,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_004_i1": {
+"x": -8.3,
+"y": -343.52,
+"rumbo": 2.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_004_i2": {
+"x": -8.3,
+"y": -343.52,
+"rumbo": 62.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_005_i1": {
+"x": 4.53,
+"y": -351.57,
+"rumbo": 2.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_005_i2": {
+"x": 4.53,
+"y": -351.57,
+"rumbo": 59.2,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_005_o": {
+"x": 4.53,
+"y": -351.57,
+"rumbo": 210.4,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_006_i1": {
+"x": 17.2,
+"y": -359.92,
+"rumbo": 2.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_006_i2": {
+"x": 17.2,
+"y": -359.92,
+"rumbo": 59.2,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_007_i1": {
+"x": 29.47,
+"y": -368.53,
+"rumbo": 2.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_007_i2": {
+"x": 29.47,
+"y": -368.53,
+"rumbo": 59.2,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_007_o": {
+"x": 29.47,
+"y": -368.53,
+"rumbo": 210.4,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_008_i1": {
+"x": 41.75,
+"y": -377.05,
+"rumbo": 2.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_008_i2": {
+"x": 41.75,
+"y": -377.05,
+"rumbo": 62.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_009_i1": {
+"x": 54.32,
+"y": -385.44,
+"rumbo": 2.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_009_i2": {
+"x": 54.32,
+"y": -385.44,
+"rumbo": 59.2,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_009_o": {
+"x": 54.32,
+"y": -385.44,
+"rumbo": 210.4,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_010_i1": {
+"x": 66.99,
+"y": -393.53,
+"rumbo": 2.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_010_i2": {
+"x": 66.99,
+"y": -393.53,
+"rumbo": 62.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_011_i1": {
+"x": 83.42,
+"y": -404.82,
+"rumbo": 2.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_011_i2": {
+"x": 83.42,
+"y": -404.82,
+"rumbo": 59.2,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_011_o": {
+"x": 83.42,
+"y": -404.82,
+"rumbo": 210.4,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_012_i1": {
+"x": 95.77,
+"y": -413.05,
+"rumbo": 2.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_012_i2": {
+"x": 95.77,
+"y": -413.05,
+"rumbo": 62.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_013_i1": {
+"x": 106.24,
+"y": -420.0,
+"rumbo": 2.1,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_013_i2": {
+"x": 106.24,
+"y": -420.0,
+"rumbo": 59.2,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_013_o": {
+"x": 106.24,
+"y": -420.0,
+"rumbo": 210.4,
+"cabeceo": 4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_001_e": {
+"x": -47.17,
+"y": -317.59,
+"rumbo": 122.1,
+"cabeceo": 12.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_003_e": {
+"x": -21.29,
+"y": -335.06,
+"rumbo": 122.1,
+"cabeceo": 12.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_005_e": {
+"x": 4.53,
+"y": -351.57,
+"rumbo": 122.1,
+"cabeceo": 12.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_007_e": {
+"x": 29.47,
+"y": -368.53,
+"rumbo": 122.1,
+"cabeceo": 12.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_009_e": {
+"x": 54.32,
+"y": -385.44,
+"rumbo": 122.1,
+"cabeceo": 12.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_011_e": {
+"x": 83.42,
+"y": -404.82,
+"rumbo": 122.1,
+"cabeceo": 12.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_013_e": {
+"x": 106.24,
+"y": -420.0,
+"rumbo": 122.1,
+"cabeceo": 12.0,
+"calle": "Calle Majahonda"
+},
+"mirador_023_d1": {
+"x": 240.16,
+"y": -263.1,
+"rumbo": 357.7,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_023_d2": {
+"x": 240.16,
+"y": -263.1,
+"rumbo": 57.7,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_023_i1": {
+"x": 240.16,
+"y": -263.1,
+"rumbo": 177.7,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_023_i2": {
+"x": 240.16,
+"y": -263.1,
+"rumbo": 237.7,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_024_d1": {
+"x": 226.85,
+"y": -256.05,
+"rumbo": 357.7,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_024_d2": {
+"x": 226.85,
+"y": -256.05,
+"rumbo": 57.7,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_024_i1": {
+"x": 226.85,
+"y": -256.05,
+"rumbo": 177.7,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_024_i2": {
+"x": 226.85,
+"y": -256.05,
+"rumbo": 237.7,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_025_d1": {
+"x": 213.4,
+"y": -249.01,
+"rumbo": 357.3,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_025_d2": {
+"x": 213.4,
+"y": -249.01,
+"rumbo": 54.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_025_o": {
+"x": 213.4,
+"y": -249.01,
+"rumbo": 205.6,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_026_d1": {
+"x": 199.57,
+"y": -242.04,
+"rumbo": 357.3,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_026_d2": {
+"x": 199.57,
+"y": -242.04,
+"rumbo": 54.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_027_d1": {
+"x": 185.99,
+"y": -235.11,
+"rumbo": 357.3,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_027_d2": {
+"x": 185.99,
+"y": -235.11,
+"rumbo": 54.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_027_o": {
+"x": 185.99,
+"y": -235.11,
+"rumbo": 205.6,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_028_d1": {
+"x": 172.45,
+"y": -227.84,
+"rumbo": 357.3,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_028_d2": {
+"x": 172.45,
+"y": -227.84,
+"rumbo": 54.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_029_d1": {
+"x": 159.06,
+"y": -220.64,
+"rumbo": 357.3,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_029_d2": {
+"x": 159.06,
+"y": -220.64,
+"rumbo": 54.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_029_o": {
+"x": 159.06,
+"y": -220.64,
+"rumbo": 205.6,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_030_d1": {
+"x": 142.11,
+"y": -211.44,
+"rumbo": 357.3,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_030_d2": {
+"x": 142.11,
+"y": -211.44,
+"rumbo": 54.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"cies_018_d1": {
+"x": 195.21,
+"y": -300.06,
+"rumbo": 91.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_018_d2": {
+"x": 195.21,
+"y": -300.06,
+"rumbo": 148.8,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_019_d1": {
+"x": 202.89,
+"y": -288.31,
+"rumbo": 91.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_019_d2": {
+"x": 202.89,
+"y": -288.31,
+"rumbo": 148.8,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_019_o": {
+"x": 202.89,
+"y": -288.31,
+"rumbo": 300.0,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_020_d1": {
+"x": 212.93,
+"y": -273.22,
+"rumbo": 91.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_020_d2": {
+"x": 212.93,
+"y": -273.22,
+"rumbo": 148.8,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_021_d1": {
+"x": 220.5,
+"y": -261.41,
+"rumbo": 91.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_021_d2": {
+"x": 220.5,
+"y": -261.41,
+"rumbo": 151.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_021_o": {
+"x": 220.5,
+"y": -261.41,
+"rumbo": 301.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_014_d1": {
+"x": 160.03,
+"y": -355.98,
+"rumbo": 92.1,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_014_d2": {
+"x": 160.03,
+"y": -355.98,
+"rumbo": 149.2,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_015_d1": {
+"x": 167.78,
+"y": -343.01,
+"rumbo": 92.1,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_015_d2": {
+"x": 167.78,
+"y": -343.01,
+"rumbo": 149.2,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_015_o": {
+"x": 167.78,
+"y": -343.01,
+"rumbo": 300.4,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_016_d1": {
+"x": 178.57,
+"y": -326.06,
+"rumbo": 92.1,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_016_d2": {
+"x": 178.57,
+"y": -326.06,
+"rumbo": 149.2,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_017_d1": {
+"x": 187.47,
+"y": -312.54,
+"rumbo": 91.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_017_d2": {
+"x": 187.47,
+"y": -312.54,
+"rumbo": 151.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_017_o": {
+"x": 187.47,
+"y": -312.54,
+"rumbo": 301.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_010_d1": {
+"x": 125.55,
+"y": -410.68,
+"rumbo": 93.6,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_010_d2": {
+"x": 125.55,
+"y": -410.68,
+"rumbo": 150.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_010_i1": {
+"x": 125.55,
+"y": -410.68,
+"rumbo": 268.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_010_i2": {
+"x": 125.55,
+"y": -410.68,
+"rumbo": 333.0,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_011_d1": {
+"x": 133.79,
+"y": -397.97,
+"rumbo": 93.6,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_011_d2": {
+"x": 133.79,
+"y": -397.97,
+"rumbo": 150.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_011_i1": {
+"x": 133.79,
+"y": -397.97,
+"rumbo": 268.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_011_i2": {
+"x": 133.79,
+"y": -397.97,
+"rumbo": 333.0,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_012_d1": {
+"x": 144.7,
+"y": -380.88,
+"rumbo": 92.9,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_012_d2": {
+"x": 144.7,
+"y": -380.88,
+"rumbo": 152.9,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_012_i1": {
+"x": 144.7,
+"y": -380.88,
+"rumbo": 272.9,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_012_i2": {
+"x": 144.7,
+"y": -380.88,
+"rumbo": 332.9,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_013_d1": {
+"x": 152.13,
+"y": -368.91,
+"rumbo": 92.1,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_013_d2": {
+"x": 152.13,
+"y": -368.91,
+"rumbo": 149.2,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_013_o": {
+"x": 152.13,
+"y": -368.91,
+"rumbo": 300.4,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_009_d1": {
+"x": 117.39,
+"y": -423.37,
+"rumbo": 93.6,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_009_d2": {
+"x": 117.39,
+"y": -423.37,
+"rumbo": 150.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_009_i1": {
+"x": 117.39,
+"y": -423.37,
+"rumbo": 268.7,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_009_i2": {
+"x": 117.39,
+"y": -423.37,
+"rumbo": 333.0,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"mirador_031_d1": {
+"x": 128.99,
+"y": -204.32,
+"rumbo": 357.3,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_031_d2": {
+"x": 128.99,
+"y": -204.32,
+"rumbo": 54.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_031_i1": {
+"x": 128.99,
+"y": -204.32,
+"rumbo": 172.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_031_i2": {
+"x": 128.99,
+"y": -204.32,
+"rumbo": 231.3,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_032_d1": {
+"x": 116.05,
+"y": -197.2,
+"rumbo": 357.3,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_032_d2": {
+"x": 116.05,
+"y": -197.2,
+"rumbo": 54.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_032_i1": {
+"x": 116.05,
+"y": -197.2,
+"rumbo": 172.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_032_i2": {
+"x": 116.05,
+"y": -197.2,
+"rumbo": 231.3,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_033_d1": {
+"x": 103.01,
+"y": -190.09,
+"rumbo": 357.3,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_033_d2": {
+"x": 103.01,
+"y": -190.09,
+"rumbo": 54.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_033_i1": {
+"x": 103.01,
+"y": -190.09,
+"rumbo": 172.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_033_i2": {
+"x": 103.01,
+"y": -190.09,
+"rumbo": 231.3,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_034_d1": {
+"x": 85.25,
+"y": -180.91,
+"rumbo": 359.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_034_d2": {
+"x": 85.25,
+"y": -180.91,
+"rumbo": 59.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_034_i1": {
+"x": 85.25,
+"y": -180.91,
+"rumbo": 179.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_034_i2": {
+"x": 85.25,
+"y": -180.91,
+"rumbo": 239.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_035_d1": {
+"x": 71.75,
+"y": -173.95,
+"rumbo": 359.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_035_d2": {
+"x": 71.75,
+"y": -173.95,
+"rumbo": 56.5,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_035_i1": {
+"x": 71.75,
+"y": -173.95,
+"rumbo": 174.5,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_035_i2": {
+"x": 71.75,
+"y": -173.95,
+"rumbo": 233.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_036_d1": {
+"x": 58.19,
+"y": -166.82,
+"rumbo": 359.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_036_d2": {
+"x": 58.19,
+"y": -166.82,
+"rumbo": 56.5,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_036_i1": {
+"x": 58.19,
+"y": -166.82,
+"rumbo": 174.5,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mirador_036_i2": {
+"x": 58.19,
+"y": -166.82,
+"rumbo": 233.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"navalcarne_001_d1": {
+"x": 22.23,
+"y": -288.39,
+"rumbo": 94.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_001_d2": {
+"x": 22.23,
+"y": -288.39,
+"rumbo": 151.8,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_001_i1": {
+"x": 22.23,
+"y": -288.39,
+"rumbo": 269.8,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_001_i2": {
+"x": 22.23,
+"y": -288.39,
+"rumbo": 334.1,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_002_d1": {
+"x": 31.46,
+"y": -277.3,
+"rumbo": 94.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_002_d2": {
+"x": 31.46,
+"y": -277.3,
+"rumbo": 151.8,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_002_i1": {
+"x": 31.46,
+"y": -277.3,
+"rumbo": 269.8,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_002_i2": {
+"x": 31.46,
+"y": -277.3,
+"rumbo": 334.1,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_003_d1": {
+"x": 39.71,
+"y": -262.82,
+"rumbo": 94.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_003_d2": {
+"x": 39.71,
+"y": -262.82,
+"rumbo": 154.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_003_i1": {
+"x": 39.71,
+"y": -262.82,
+"rumbo": 274.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_003_i2": {
+"x": 39.71,
+"y": -262.82,
+"rumbo": 334.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_004_d1": {
+"x": 49.77,
+"y": -247.29,
+"rumbo": 94.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_004_d2": {
+"x": 49.77,
+"y": -247.29,
+"rumbo": 154.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_004_i1": {
+"x": 49.77,
+"y": -247.29,
+"rumbo": 274.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_004_i2": {
+"x": 49.77,
+"y": -247.29,
+"rumbo": 334.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_005_d1": {
+"x": 59.75,
+"y": -236.4,
+"rumbo": 94.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_005_d2": {
+"x": 59.75,
+"y": -236.4,
+"rumbo": 154.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_005_i1": {
+"x": 59.75,
+"y": -236.4,
+"rumbo": 274.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_005_i2": {
+"x": 59.75,
+"y": -236.4,
+"rumbo": 334.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_006_d1": {
+"x": 71.69,
+"y": -220.28,
+"rumbo": 94.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_006_d2": {
+"x": 71.69,
+"y": -220.28,
+"rumbo": 151.8,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_006_i1": {
+"x": 71.69,
+"y": -220.28,
+"rumbo": 269.8,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_006_i2": {
+"x": 71.69,
+"y": -220.28,
+"rumbo": 334.1,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_007_d1": {
+"x": 79.03,
+"y": -208.33,
+"rumbo": 94.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_007_d2": {
+"x": 79.03,
+"y": -208.33,
+"rumbo": 151.8,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_007_i1": {
+"x": 79.03,
+"y": -208.33,
+"rumbo": 269.8,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_007_i2": {
+"x": 79.03,
+"y": -208.33,
+"rumbo": 334.1,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_008_d1": {
+"x": 89.82,
+"y": -194.95,
+"rumbo": 94.7,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_008_d2": {
+"x": 89.82,
+"y": -194.95,
+"rumbo": 151.8,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_008_i1": {
+"x": 89.82,
+"y": -194.95,
+"rumbo": 269.8,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"navalcarne_008_i2": {
+"x": 89.82,
+"y": -194.95,
+"rumbo": 334.1,
+"cabeceo": 4.0,
+"calle": "Calle Navalcarnero"
+},
+"mostoles_010_d1": {
+"x": 24.01,
+"y": -298.91,
+"rumbo": 4.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_010_d2": {
+"x": 24.01,
+"y": -298.91,
+"rumbo": 64.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_010_i1": {
+"x": 24.01,
+"y": -298.91,
+"rumbo": 184.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_010_i2": {
+"x": 24.01,
+"y": -298.91,
+"rumbo": 244.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_011_d1": {
+"x": 9.81,
+"y": -289.79,
+"rumbo": 0.5,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_011_d2": {
+"x": 9.81,
+"y": -289.79,
+"rumbo": 60.5,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_011_i1": {
+"x": 9.81,
+"y": -289.79,
+"rumbo": 180.5,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_011_i2": {
+"x": 9.81,
+"y": -289.79,
+"rumbo": 240.5,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_012_d1": {
+"x": -2.72,
+"y": -280.67,
+"rumbo": 0.5,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_012_d2": {
+"x": -2.72,
+"y": -280.67,
+"rumbo": 57.6,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_012_i1": {
+"x": -2.72,
+"y": -280.67,
+"rumbo": 175.6,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_012_i2": {
+"x": -2.72,
+"y": -280.67,
+"rumbo": 239.9,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_013_d1": {
+"x": -14.88,
+"y": -272.09,
+"rumbo": 0.5,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_013_d2": {
+"x": -14.88,
+"y": -272.09,
+"rumbo": 57.6,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_013_i1": {
+"x": -14.88,
+"y": -272.09,
+"rumbo": 175.6,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_013_i2": {
+"x": -14.88,
+"y": -272.09,
+"rumbo": 239.9,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"sinnombre_013_d1": {
+"x": -34.4,
+"y": -274.92,
+"rumbo": 276.6,
+"cabeceo": 4.0,
+"calle": "sin nombre"
+},
+"sinnombre_013_d2": {
+"x": -34.4,
+"y": -274.92,
+"rumbo": 333.7,
+"cabeceo": 4.0,
+"calle": "sin nombre"
+},
+"sinnombre_013_i1": {
+"x": -34.4,
+"y": -274.92,
+"rumbo": 91.7,
+"cabeceo": 4.0,
+"calle": "sin nombre"
+},
+"sinnombre_013_i2": {
+"x": -34.4,
+"y": -274.92,
+"rumbo": 156.0,
+"cabeceo": 4.0,
+"calle": "sin nombre"
+},
+"sinnombre_014_d1": {
+"x": -46.57,
+"y": -291.17,
+"rumbo": 276.6,
+"cabeceo": 4.0,
+"calle": "sin nombre"
+},
+"sinnombre_014_d2": {
+"x": -46.57,
+"y": -291.17,
+"rumbo": 333.7,
+"cabeceo": 4.0,
+"calle": "sin nombre"
+},
+"sinnombre_014_i1": {
+"x": -46.57,
+"y": -291.17,
+"rumbo": 91.7,
+"cabeceo": 4.0,
+"calle": "sin nombre"
+},
+"sinnombre_014_i2": {
+"x": -46.57,
+"y": -291.17,
+"rumbo": 156.0,
+"cabeceo": 4.0,
+"calle": "sin nombre"
+},
+"sinnombre_015_d1": {
+"x": -54.71,
+"y": -311.12,
+"rumbo": 276.6,
+"cabeceo": 4.0,
+"calle": "sin nombre"
+},
+"sinnombre_015_d2": {
+"x": -54.71,
+"y": -311.12,
+"rumbo": 336.6,
+"cabeceo": 4.0,
+"calle": "sin nombre"
+},
+"sinnombre_015_o": {
+"x": -54.71,
+"y": -311.12,
+"rumbo": 126.6,
+"cabeceo": 4.0,
+"calle": "sin nombre"
+},
+"vuelta_001_d1": {
+"x": -40.32,
+"y": -282.89,
+"rumbo": 276.6,
+"cabeceo": 4.0,
+"calle": "Vuelta"
+},
+"vuelta_001_d2": {
+"x": -40.32,
+"y": -282.89,
+"rumbo": 333.7,
+"cabeceo": 4.0,
+"calle": "Vuelta"
+},
+"vuelta_001_o": {
+"x": -40.32,
+"y": -282.89,
+"rumbo": 124.9,
+"cabeceo": 4.0,
+"calle": "Vuelta"
+},
+"vuelta_002_d1": {
+"x": -26.72,
+"y": -267.72,
+"rumbo": 310.0,
+"cabeceo": 4.0,
+"calle": "Vuelta"
+},
+"vuelta_002_d2": {
+"x": -26.72,
+"y": -267.72,
+"rumbo": 7.1,
+"cabeceo": 4.0,
+"calle": "Vuelta"
+},
+"mostoles_007_i1": {
+"x": 59.15,
+"y": -322.6,
+"rumbo": 184.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_007_i2": {
+"x": 59.15,
+"y": -322.6,
+"rumbo": 241.3,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_007_o": {
+"x": 59.15,
+"y": -322.6,
+"rumbo": 32.5,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_008_d1": {
+"x": 46.66,
+"y": -314.01,
+"rumbo": 4.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_008_d2": {
+"x": 46.66,
+"y": -314.01,
+"rumbo": 61.3,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_008_i1": {
+"x": 46.66,
+"y": -314.01,
+"rumbo": 179.3,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_008_i2": {
+"x": 46.66,
+"y": -314.01,
+"rumbo": 243.6,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_009_d1": {
+"x": 34.76,
+"y": -306.42,
+"rumbo": 4.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_009_d2": {
+"x": 34.76,
+"y": -306.42,
+"rumbo": 61.3,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_009_i1": {
+"x": 34.76,
+"y": -306.42,
+"rumbo": 179.3,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_009_i2": {
+"x": 34.76,
+"y": -306.42,
+"rumbo": 243.6,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_004_d1": {
+"x": 101.14,
+"y": -350.7,
+"rumbo": 4.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_004_d2": {
+"x": 101.14,
+"y": -350.7,
+"rumbo": 64.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_004_i1": {
+"x": 101.14,
+"y": -350.7,
+"rumbo": 184.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_004_i2": {
+"x": 101.14,
+"y": -350.7,
+"rumbo": 244.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_005_d1": {
+"x": 88.55,
+"y": -342.2,
+"rumbo": 4.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_005_d2": {
+"x": 88.55,
+"y": -342.2,
+"rumbo": 61.3,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_005_i1": {
+"x": 88.55,
+"y": -342.2,
+"rumbo": 179.3,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_005_i2": {
+"x": 88.55,
+"y": -342.2,
+"rumbo": 243.6,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_006_d1": {
+"x": 75.82,
+"y": -333.87,
+"rumbo": 4.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_006_d2": {
+"x": 75.82,
+"y": -333.87,
+"rumbo": 61.3,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_006_i1": {
+"x": 75.82,
+"y": -333.87,
+"rumbo": 179.3,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_006_i2": {
+"x": 75.82,
+"y": -333.87,
+"rumbo": 243.6,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_001_i1": {
+"x": 139.04,
+"y": -375.03,
+"rumbo": 184.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_001_i2": {
+"x": 139.04,
+"y": -375.03,
+"rumbo": 241.3,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_001_o": {
+"x": 139.04,
+"y": -375.03,
+"rumbo": 32.5,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_002_i1": {
+"x": 126.12,
+"y": -368.17,
+"rumbo": 184.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_002_i2": {
+"x": 126.12,
+"y": -368.17,
+"rumbo": 241.3,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_003_i1": {
+"x": 113.58,
+"y": -359.39,
+"rumbo": 184.2,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_003_i2": {
+"x": 113.58,
+"y": -359.39,
+"rumbo": 241.3,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mostoles_003_o": {
+"x": 113.58,
+"y": -359.39,
+"rumbo": 32.5,
+"cabeceo": 4.0,
+"calle": "Calle Móstoles"
+},
+"mireste_001_d1": {
+"x": 469.52,
+"y": -508.1,
+"rumbo": 1.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_001_d2": {
+"x": 469.52,
+"y": -508.1,
+"rumbo": 58.5,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_001_i1": {
+"x": 469.52,
+"y": -508.1,
+"rumbo": 176.5,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_001_i2": {
+"x": 469.52,
+"y": -508.1,
+"rumbo": 235.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_002_d1": {
+"x": 457.35,
+"y": -500.39,
+"rumbo": 1.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_002_d2": {
+"x": 457.35,
+"y": -500.39,
+"rumbo": 58.5,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_002_i1": {
+"x": 457.35,
+"y": -500.39,
+"rumbo": 176.5,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_002_i2": {
+"x": 457.35,
+"y": -500.39,
+"rumbo": 235.4,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_003_d1": {
+"x": 444.99,
+"y": -492.24,
+"rumbo": 4.2,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_003_d2": {
+"x": 444.99,
+"y": -492.24,
+"rumbo": 61.3,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_003_i1": {
+"x": 444.99,
+"y": -492.24,
+"rumbo": 179.3,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_003_i2": {
+"x": 444.99,
+"y": -492.24,
+"rumbo": 243.6,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_004_d1": {
+"x": 432.81,
+"y": -484.13,
+"rumbo": 4.2,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_004_d2": {
+"x": 432.81,
+"y": -484.13,
+"rumbo": 64.2,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_004_i1": {
+"x": 432.81,
+"y": -484.13,
+"rumbo": 184.2,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+},
+"mireste_004_i2": {
+"x": 432.81,
+"y": -484.13,
+"rumbo": 244.2,
+"cabeceo": 4.0,
+"calle": "Avenida del Mirador"
+}
+}

@@ -1,0 +1,96 @@
+{
+ "id": "3179316XG9837G",
+ "calle": "(sin nombre)",
+ "seguro": 0.85,
+ "cambio": "reformada",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.7,
+     "que": "muro",
+     "alto": 2.0,
+     "color": "#bfa78d",
+     "acabado": "ladrillo"
+    },
+    {
+     "de": 2.7,
+     "a": 3.45,
+     "que": "puerta",
+     "alto": 1.95,
+     "color": "#4a3a32",
+     "hoja": "lamas",
+     "vertical": true
+    },
+    {
+     "de": 3.45,
+     "a": 5.66,
+     "que": "muro",
+     "alto": 2.0,
+     "color": "#bfa78d",
+     "acabado": "ladrillo"
+    }
+   ],
+   "verde": [
+    {
+     "que": "cipres",
+     "x": 4.0,
+     "ancho": 0.8,
+     "z0": 1.9,
+     "z1": 3.7,
+     "fondo": 1.2,
+     "follaje": "#5f6a45"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 1.35,
+     "z": 0.1,
+     "ancho": 0.35,
+     "alto": 0.85,
+     "color": "#3f3c3a"
+    },
+    {
+     "que": "escalon",
+     "x": 2.65,
+     "z": 0.0,
+     "ancho": 0.85,
+     "alto": 0.12,
+     "color": "#9c6a55"
+    }
+   ],
+   "vista": [
+    [
+     1.1,
+     6.65,
+     4.89,
+     4.65,
+     2.06
+    ]
+   ],
+   "linea": [
+    [
+     -33.4,
+     -268.65
+    ],
+    [
+     -30.1,
+     -264.05
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#a98a70",
+  "acabado": "ladrillo",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "#a98a70"
+ },
+ "nota": "Tapia ciega de ladrillo fino color tostado con una puerta estrecha de tablas marrón oscuro; la casa también es de ladrillo."
+}

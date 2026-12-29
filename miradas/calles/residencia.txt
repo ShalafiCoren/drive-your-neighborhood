@@ -1,0 +1,22 @@
+#c El edificio grande que se ve desde Islas Cíes al otro lado del solar.
+calle Calle Móstoles
+
+## 3279122 .85 igual
+f E
+L 99.9,-341.24 120.6,-310.78
+V 0-36.83 residencia frente=E
+f A
+L 75.41,-329.45 100.43,-346.33
+t 6.8 muro 2.1 #e6d6c5:aplacado
+t 9.6 muro 1.55 #e6d6c5:aplacado
+t 11.2 pilar 2.05 #e6d6c5:aplacado remate=plano
+t 12.9 puerta 1.75 #aeb0ad hoja=chapa hojas=2
+t 14.9 pilar 2.05 #e6d6c5:aplacado remate=plano
+t 27.2 muro 1.5 #e6d6c5:aplacado
+t 29.0 cochera 1.5 #aeb0ad hoja=chapa
+t 30.18 pilar 1.5 #e6d6c5:aplacado remate=plano
+c contador 23.0 0 1.35x1.15 #c9ccca
+c contador 19.5 .15 .7x.4 blanco
+V 0-26.9 residencia_sur frente=A
+k #cdb8a6:aplacado plana pretil=.6
+n Residencia de mayores de tres alturas, forrada de losas de piedra rosada. El remate sube en curva, como una ola, hasta una torre; a la izquierda, letras azules enormes con una ola celeste.

@@ -1,0 +1,134 @@
+{
+ "id": "3179309XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.6,
+     "que": "pilar",
+     "alto": 1.95,
+     "base": {
+      "alto": 1.5,
+      "color": "#ddd0b9",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco",
+      "vertical": true
+     }
+    },
+    {
+     "de": 0.6,
+     "a": 2.95,
+     "que": "cochera",
+     "alto": 2.3,
+     "color": "blanco",
+     "hoja": "lamas",
+     "vertical": true,
+     "hojas": 2,
+     "arco": true,
+     "dibujo": "puntas"
+    },
+    {
+     "de": 2.95,
+     "a": 3.45,
+     "que": "pilar",
+     "alto": 1.5,
+     "color": "#ddd0b9",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 3.45,
+     "a": 5.95,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 1.15,
+      "color": "#ddd0b9",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco",
+      "vertical": true
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": -1.0,
+     "ancho": 1.6,
+     "z0": 2.0,
+     "z1": 3.0,
+     "fondo": 2.0,
+     "follaje": "#6a7a34"
+    },
+    {
+     "que": "naranjo",
+     "x": 1.7,
+     "ancho": 4.0,
+     "z0": 2.1,
+     "z1": 4.6,
+     "fondo": 1.8,
+     "follaje": "#5f7030"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.1,
+     "z": 0.05,
+     "ancho": 0.8,
+     "alto": 1.0,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.9,
+     3.56,
+     0.59,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     -0.65,
+     -276.34
+    ],
+    [
+     4.35,
+     -279.54
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "toldos": [
+   {
+    "x": -0.4,
+    "z": 2.35,
+    "ancho": 1.2,
+    "color": "#1f7f6a",
+    "fondo": 5.0
+   }
+  ],
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Murete de china lavada color arena, puerta y valla blancas de tablas de pie con puntas, y un naranjo grande."
+}

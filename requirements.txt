@@ -1,0 +1,22 @@
+# Python 3.12. The versions are the ones the world was built with.
+#   python -m pip install -r requirements.txt
+numpy==2.5.5
+scipy==1.18.1
+shapely==2.2.0
+pyproj==3.8.0
+rasterio==1.5.2
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+scikit-image==0.26.0
+laspy==2.7.0
+lazrs==0.9.0
+lxml==6.2.1
+requests==2.34.2
+
+# Only for the checks that open the game in Chrome (guiones-miradas/asoma.py, ojo/guiones/recorre.py, lejos/guiones/mira.py...):
+#   python -m pip install playwright==1.62.0
+# Only for the tree classifier of the outer ring (guiones-corona/arboles_red.py):
+#   python -m pip install torch==2.14.1 torchvision==0.29.2
+# coches/normales.py and sitios/guiones/pieza.py run inside Blender (bpy). sitios/guiones/obra.py runs on Blender's
+# Python 3.13 and looks for shapely in sitios/lib313:
+#   <Blender's python> -m pip install --target sitios/lib313 shapely==2.2.0

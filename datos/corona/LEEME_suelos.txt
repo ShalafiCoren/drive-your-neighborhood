@@ -1,0 +1,65 @@
+USOS DEL SUELO Y AGUA DE LOS 9 x 9 KM (23-dic-2026, escrito a las 17:41)
+
+Qué hay
+  suelos\<i>_<j>.json   1.014 teselas: las 50 del centro, las 948 de las tres coronas y 16 más al sureste. Unos 15.900 trozos, 4 MB.
+                        [{"poligono": [exterior, agujeros…], "uso", "detalle" si lo hay}]. Fuera de la base no se solapan ni dejan huecos.
+  agua.json             nivel, mar, orilla, 481 balsas y 114 láminas de las salinas. Cada lámina lleva "nivel" y "borde" (el terreno de alrededor).
+  La base aérea va vacía a propósito: solo base_aerea y pista. Eso lo pone guiones\base_aerea.py, que va siempre lo último.
+
+Detalles que conviene mirar al dibujar
+  invernadero       malla = sombreo negro o gris, no plástico blanco. sin_plastico = solo la estructura.
+  cultivo_arbolado  malla = árboles bajo malla.          cultivo  acolchado = filas de plástico blanco en el suelo.
+  tierra            camino = caminos, arcenes y lo que hay bajo las calles de fuera del pueblo. corral = patio o casa de campo.
+                    mota = camino entre charcas. borde = orla de una balsa. arena, arbolado.
+  matorral          cuneta = margen de carretera. saladar = el de la reserva. solar = solar grande del pueblo con monte bajo.
+  balsa             canal, charca (con cañas), cubierta (tapada con malla: no sale en agua.json porque no se ve el agua).
+  salina            sin detalle = charca de OpenStreetMap. laguna = agua que vi en la foto. canal = el que rodea la salina.
+  urbano            jardin, aparcamiento, paseo.         playa  duna.         solar  arbolado.
+  parque            Sin detalle no quiere decir hierba: casi todos los que miré son de tierra con árboles. cesped solo donde lo dice OpenStreetMap.
+
+De dónde sale
+  Bordes: parcelas del Catastro y polígonos de OpenStreetMap. OpenStreetMap manda en salinas, base, playa, parques, deporte, golf, camping y cementerio.
+  Lo demás: una red pequeña, enseñada con unos 850 sitios mirados a ojo, que clasifica cada 2 m de la foto de junio de 2025.
+  Encima van las correcciones a mano: 82 puntos y 23 polígonos, en guiones-corona\suelos_mano.json.
+  Balsas e invernaderos están recortados con calzadas; las balsas, también con edificios.
+
+Qué se ha comprobado mirando
+  Examen a ciegas: 160 sitios al azar de los 9 x 9 km, sin base, pistas ni salinas. Escribí qué era cada uno antes de ver la capa.
+  Acierta 150 de 160 (94 %) si en los sitios de borde vale una segunda respuesta, escrita también antes. Con la primera sola, 127 de 160 (79 %).
+  Se hizo a las 17:12, antes de las últimas correcciones. Fotos y respuestas: comprobar\suelos\ciego_*.
+  Repaso trozo a trozo: el centro, las coronas 1 y 2 enteras, y el norte de la corona 3 (y > 2500, x de -4000 a 1100).
+  Sin repasar así: el oeste (x < -2700, y < 2500), el sur (y < -3500), el noreste, las salinas, el puerto y la punta de La Manga.
+  Comprobación de forma: 0 fallos fuera de la base. En las 65 teselas de la base salen 34, de cuando se vació.
+
+Qué está mal o no se sabe
+  - (2700, 2145), tesela 10_8: sale balsa y son los depósitos de hormigón de una planta de aguas. Es industrial.
+  - (280, -4770), junto a la base: la balsa cae en la zona borrosa de la foto, sobre el mar. No me fío de ella.
+  - (4058, -2854) y (4059, -2718): salen balsa y es mar poco hondo. No hay carretera cerca.
+    El primero, el tercero y los niveles de los canales (abajo) ya están arreglados y probados en los guiones, pero no escritos: era tarde.
+  - 15 «edificios» de edificios\ son balsas: el Catastro las da por construcción. Lista en comprobar\suelos\edificios_que_son_balsas.json.
+  - Nivel de las balsas: 40 cm por debajo del punto bajo del borde. Es una suposición, no una medida.
+  - Nivel de las salinas: el terreno del láser, que sobre el agua falla. 31 de las 114 láminas dan entre 0,9 y 1,8 m, y no lo he podido contrastar.
+  - Los canales llevan un solo nivel de punta a punta, y en agua.json está alto. El de la avenida, (2645, 1494), sale a 1,64 y al norte su orilla
+    baja a 1,16: ahí el agua asoma hasta 48 cm. Mejor estos, que son lo más bajo que da el láser dentro de cada canal:
+      (2645, 1494) 1,12    (3007, 2340) 0,76    (2790, 828) 1,35    (2803, 472) 1,43    (3588, -328) 0,43    (2709, 165) 0,32
+    Aun así, en algún tramo el terreno de fuera queda más bajo: hasta 36 cm al noreste del segundo, y de 10 a 20 cm en el cuarto y el quinto.
+  - Se confunden entre sí barbecho, matorral y tierra (campos parados con hierba), y los huertos recién plantados con barbecho.
+  - Donde una parcela se parte por color, el borde puede ir corrido de 2 a 4 m.
+  - Los cultivos son los de junio de 2025.
+  - datos\mar.json da por mar unas 45 ha de tierra del sureste (Encañizadas y punta de La Manga). agua.json ya las trae como tierra,
+    y ahí están las 16 teselas de más, que coronas.py no lista.
+
+Cómo se repite desde cero (unos 13 minutos)
+  Con el Python de requirements.txt, -I y la ruta completa, desde guiones-corona, en este orden:
+    suelos_pix.py enseña     2 min      la red
+    suelos_pix.py mapa       4 min      la foto clasificada, en bajado\limpio\suelos_pix\
+    suelos_caras.py          35 s       parcelas y OpenStreetMap
+    suelos_parte.py          2,5 min    parte las parcelas
+    suelos_canal.py          15 s       los canales
+    suelos_remata.py         1,5 min    correcciones a mano, recortes y simplificado -> bajado\limpio\suelos_final.pkl
+    suelos_escribe.py        1 min      las teselas (salta las de la base)
+    suelos_agua.py           20 s       agua.json (respeta el mar, la orilla y la base que ya haya)
+    suelos_prueba.py 0,1,2,3 10 s       comprueba
+  Y al final, guiones\base_aerea.py.
+  Para probar sin pisar nada: suelos_remata.py --sale OTRO.pkl y suelos_agua.py --prueba.
+  Para corregir: suelos_ver.py enseña un trozo con números, suelos_apunta.py lo anota, y se sigue desde suelos_remata.py.

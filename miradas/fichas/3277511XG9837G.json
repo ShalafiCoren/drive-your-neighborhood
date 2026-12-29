@@ -1,0 +1,321 @@
+{
+ "id": "3277511XG9837G",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.9,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.4,
+     "que": "muro",
+     "alto": 1.7,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 0.4,
+     "a": 0.95,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 0.95,
+     "a": 3.4,
+     "que": "muro",
+     "alto": 2.17,
+     "base": {
+      "alto": 1.27,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#353d49"
+     }
+    },
+    {
+     "de": 3.4,
+     "a": 3.9,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 3.9,
+     "a": 6.35,
+     "que": "muro",
+     "alto": 2.17,
+     "base": {
+      "alto": 1.27,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#353d49"
+     }
+    },
+    {
+     "de": 6.35,
+     "a": 6.9,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 6.9,
+     "a": 9.3,
+     "que": "muro",
+     "alto": 2.17,
+     "base": {
+      "alto": 1.27,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#353d49"
+     }
+    },
+    {
+     "de": 9.3,
+     "a": 9.9,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 9.9,
+     "a": 12.25,
+     "que": "muro",
+     "alto": 2.17,
+     "base": {
+      "alto": 1.27,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#353d49"
+     }
+    },
+    {
+     "de": 12.25,
+     "a": 12.8,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 12.8,
+     "a": 13.5,
+     "que": "puerta",
+     "alto": 2.2,
+     "color": "#353d49",
+     "hoja": "lamas"
+    },
+    {
+     "de": 13.5,
+     "a": 14.45,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 14.45,
+     "a": 16.65,
+     "que": "muro",
+     "alto": 2.17,
+     "base": {
+      "alto": 1.27,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#353d49"
+     }
+    },
+    {
+     "de": 16.65,
+     "a": 17.2,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 17.2,
+     "a": 19.5,
+     "que": "muro",
+     "alto": 2.17,
+     "base": {
+      "alto": 1.27,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#353d49"
+     }
+    },
+    {
+     "de": 19.5,
+     "a": 20.05,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 20.05,
+     "a": 22.65,
+     "que": "cochera",
+     "alto": 2.2,
+     "color": "#353d49",
+     "hoja": "lamas",
+     "hojas": 1
+    },
+    {
+     "de": 22.65,
+     "a": 24.1,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    }
+   ],
+   "verde": [
+    {
+     "que": "pino",
+     "x": 2.8,
+     "ancho": 4.2,
+     "z0": 2.2,
+     "z1": 8.0,
+     "fondo": 4.0
+    },
+    {
+     "que": "pimentero",
+     "x": 9.0,
+     "ancho": 8.0,
+     "z0": 2.2,
+     "z1": 7.5,
+     "fondo": 3.0,
+     "follaje": "#77803f"
+    },
+    {
+     "que": "pimentero",
+     "x": 17.0,
+     "ancho": 5.0,
+     "z0": 2.2,
+     "z1": 5.8,
+     "fondo": 3.0,
+     "follaje": "#8a9448"
+    },
+    {
+     "que": "washingtonia",
+     "x": 15.4,
+     "ancho": 3.4,
+     "z0": 2.0,
+     "z1": 12.0,
+     "fondo": 1.8
+    },
+    {
+     "que": "washingtonia",
+     "x": 16.8,
+     "ancho": 3.8,
+     "z0": 2.0,
+     "z1": 12.0,
+     "fondo": 2.2
+    },
+    {
+     "que": "washingtonia",
+     "x": 20.8,
+     "ancho": 1.4,
+     "z0": 2.4,
+     "z1": 4.7,
+     "fondo": 14.0
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 23.05,
+     "z": 0.05,
+     "ancho": 0.65,
+     "alto": 1.05,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.4,
+     5.95,
+     7.86,
+     2.07
+    ],
+    [
+     6.45,
+     12.5,
+     5.95,
+     7.86,
+     2.07
+    ],
+    [
+     12.55,
+     23.7,
+     5.65,
+     23.0,
+     2.145
+    ],
+    [
+     23.75,
+     25.05,
+     5.65,
+     23.0,
+     2.145
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#d3c6b4",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "chimeneas": [
+   {
+    "x": 21.6,
+    "z1": 3.9,
+    "ancho": 0.8,
+    "color": "#9a7663",
+    "fondo": 9.0,
+    "forma": "torre"
+   }
+  ]
+ },
+ "nota": "Tapia blanca nueva de cantos redondos con paños de lamas finas gris antracita metidos entre pilares, todos iguales; puerta y portón de las mismas lamas. Detrás no se ve casi casa: un pimentero enorme, un pino y dos palmeras de tronco grueso."
+}

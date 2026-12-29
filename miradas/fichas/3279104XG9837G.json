@@ -1,0 +1,259 @@
+{
+ "id": "3279104XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.35,
+     "que": "pilar",
+     "alto": 1.35,
+     "color": "#e3dcd4",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 0.35,
+     "a": 1.9,
+     "que": "muro",
+     "alto": 0.6,
+     "color": "#e3dcd4",
+     "acabado": "liso"
+    },
+    {
+     "de": 1.9,
+     "a": 2.5,
+     "que": "pilar",
+     "alto": 1.65,
+     "color": "#e3dcd4",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 2.5,
+     "a": 3.4,
+     "que": "puerta",
+     "alto": 1.35,
+     "color": "negro",
+     "hoja": "barrotes"
+    },
+    {
+     "de": 3.4,
+     "a": 3.95,
+     "que": "pilar",
+     "alto": 1.65,
+     "color": "#e3dcd4",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 3.95,
+     "a": 6.05,
+     "que": "muro",
+     "alto": 1.2,
+     "base": {
+      "alto": 0.6,
+      "color": "#e3dcd4",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 6.05,
+     "a": 6.6,
+     "que": "pilar",
+     "alto": 1.6,
+     "color": "#e3dcd4",
+     "acabado": "liso",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": 0.15,
+     "ancho": 2.5,
+     "z0": 0.6,
+     "z1": 3.0,
+     "fondo": 0.1,
+     "recortada": true
+    },
+    {
+     "que": "seto",
+     "x": 3.45,
+     "ancho": 3.55,
+     "z0": 1.35,
+     "z1": 3.0,
+     "fondo": 0.1,
+     "recortada": true
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     5.25,
+     6.8,
+     4.6,
+     2.08
+    ],
+    [
+     5.3,
+     7.15,
+     6.8,
+     4.6,
+     2.08
+    ]
+   ]
+  },
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 23.1,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 0.8,
+      "color": "blanco",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "#6f8f7c"
+     }
+    },
+    {
+     "de": 23.1,
+     "a": 25.95,
+     "que": "cochera",
+     "alto": 1.65,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.45,
+     "hojas": 3,
+     "adorno": true,
+     "dibujo": "puntas"
+    },
+    {
+     "de": 25.95,
+     "a": 27.0,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 0.8,
+      "color": "blanco",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "#6f8f7c"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": 0.1,
+     "ancho": 3.5,
+     "z0": 0.85,
+     "z1": 2.6,
+     "fondo": 0.2,
+     "recortada": true,
+     "follaje": "#66703a"
+    },
+    {
+     "que": "limonero",
+     "x": 0.2,
+     "ancho": 2.1,
+     "z0": 2.6,
+     "z1": 3.3,
+     "fondo": 1.5,
+     "fruta": 0.3,
+     "follaje": "#8f9a4a"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     8.9,
+     3.73,
+     0.53,
+     2.23
+    ],
+    [
+     8.95,
+     14.15,
+     4.03,
+     13.64,
+     2.115
+    ],
+    [
+     14.2,
+     21.75,
+     4.03,
+     13.64,
+     2.115
+    ],
+    [
+     21.8,
+     27.95,
+     3.76,
+     27.75,
+     2.09
+    ]
+   ],
+   "linea": [
+    [
+     25.64,
+     -295.51
+    ],
+    [
+     48.12,
+     -310.46
+    ]
+   ]
+  },
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 5.98,
+     "que": "muro",
+     "alto": 2.75,
+     "color": "blanco",
+     "acabado": "rugoso"
+    }
+   ]
+  }
+ },
+ "casa": {
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 12.55,
+    "z": 1.25,
+    "ancho": 1.05,
+    "alto": 0.95,
+    "fondo": 4.0,
+    "reja": true,
+    "marco": "negro"
+   }
+  ],
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco"
+ },
+ "nota": "Dos bloques de ciprés recortados a escuadra, gordos, con la puertecita negra en medio; hacen la esquina con Móstoles. Por Móstoles, murete blanco con tela metálica: se ve entero el costado blanco y liso de la casa, con una sola ventana de reja y, al final, una cochera con persiana color crema."
+}

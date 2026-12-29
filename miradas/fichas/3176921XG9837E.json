@@ -1,0 +1,376 @@
+{
+ "id": "3176921XG9837E",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.9,
+ "cambio": "retocada",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": -0.05,
+     "a": 0.5,
+     "que": "pilar",
+     "alto": 1.7,
+     "color": "#e6e8ea",
+     "acabado": "aplacado",
+     "remate": "redondo"
+    },
+    {
+     "de": 0.5,
+     "a": 2.55,
+     "que": "muro",
+     "alto": 1.8,
+     "base": {
+      "alto": 0.37,
+      "color": "#e6e8ea",
+      "acabado": "aplacado"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.53,
+       "color": "blanco",
+       "dibujo": "aspas"
+      },
+      {
+       "que": "lamas",
+       "color": "blanco",
+       "vertical": true
+      }
+     ],
+     "arco": true
+    },
+    {
+     "de": 2.55,
+     "a": 3.1,
+     "que": "pilar",
+     "alto": 1.68,
+     "color": "#e6e8ea",
+     "acabado": "aplacado",
+     "remate": "redondo"
+    },
+    {
+     "de": 3.1,
+     "a": 3.88,
+     "que": "puerta",
+     "alto": 1.8,
+     "color": "blanco",
+     "hoja": "lamas",
+     "vertical": true,
+     "arco": true
+    },
+    {
+     "de": 3.88,
+     "a": 4.36,
+     "que": "pilar",
+     "alto": 1.68,
+     "color": "#e6e8ea",
+     "acabado": "aplacado",
+     "remate": "redondo"
+    },
+    {
+     "de": 4.36,
+     "a": 5.83,
+     "que": "muro",
+     "alto": 1.8,
+     "base": {
+      "alto": 0.35,
+      "color": "#e6e8ea",
+      "acabado": "aplacado"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.55,
+       "color": "blanco",
+       "dibujo": "aspas"
+      },
+      {
+       "que": "lamas",
+       "color": "blanco",
+       "vertical": true
+      }
+     ],
+     "arco": true
+    },
+    {
+     "de": 5.83,
+     "a": 6.05,
+     "que": "pilar",
+     "alto": 1.68,
+     "color": "#e6e8ea",
+     "acabado": "aplacado",
+     "remate": "redondo"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.38,
+     "z": 0.0,
+     "ancho": 0.28,
+     "alto": 0.17,
+     "color": "#8f938f"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     1.35,
+     6.58,
+     -7.86,
+     2.25
+    ],
+    [
+     1.4,
+     7.35,
+     6.54,
+     7.33,
+     2.175
+    ]
+   ],
+   "linea": [
+    [
+     55.39,
+     -525.9
+    ],
+    [
+     51.61,
+     -531.04
+    ]
+   ]
+  },
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.45,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 0.45,
+     "a": 3.6,
+     "que": "cochera",
+     "alto": 1.9,
+     "color": "#d3d5d6",
+     "hoja": "chapa",
+     "hojas": 2
+    },
+    {
+     "de": 3.6,
+     "a": 4.05,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 4.05,
+     "a": 5.28,
+     "que": "muro",
+     "alto": 1.8,
+     "base": {
+      "alto": 0.95,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco",
+      "vertical": true
+     },
+     "arco": true
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.25,
+     9.99,
+     4.21,
+     2.25
+    ]
+   ],
+   "linea": [
+    [
+     60.6,
+     -524.8
+    ],
+    [
+     55.4,
+     -525.7
+    ]
+   ]
+  },
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 1.9,
+     "que": "muro",
+     "alto": 2.05,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 1.9,
+     "a": 2.8,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "gris_oscuro",
+     "hoja": "chapa"
+    },
+    {
+     "de": 2.8,
+     "a": 11.0,
+     "que": "muro",
+     "alto": 2.05,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 11.0,
+     "a": 14.7,
+     "que": "muro",
+     "alto": 1.9,
+     "base": {
+      "alto": 1.08,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco",
+      "vertical": true
+     }
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     15.65,
+     18.42,
+     24.73,
+     2.28
+    ]
+   ],
+   "linea": [
+    [
+     72.52,
+     -532.83
+    ],
+    [
+     60.75,
+     -524.03
+    ]
+   ]
+  },
+  "D": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.78,
+     "que": "muro",
+     "alto": 1.9,
+     "base": {
+      "alto": 1.08,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco",
+      "vertical": true
+     }
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     1.75,
+     7.49,
+     -7.06,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     60.75,
+     -524.03
+    ],
+    [
+     60.6,
+     -524.8
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#ecdfd3",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "#a8937c"
+  },
+  "petos": "#b87458",
+  "hastial": "blanco",
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 3.9,
+    "z": 1.3,
+    "ancho": 0.6,
+    "alto": 0.67,
+    "fondo": 4.3,
+    "reja": true,
+    "marco": "blanco"
+   },
+   {
+    "que": "puerta",
+    "x": 4.98,
+    "z": 1.0,
+    "ancho": 0.42,
+    "alto": 0.97,
+    "fondo": 4.3,
+    "marco": "marron_oscuro"
+   },
+   {
+    "que": "ventana",
+    "x": 5.7,
+    "z": 1.3,
+    "ancho": 0.5,
+    "alto": 0.67,
+    "fondo": 4.3,
+    "reja": true,
+    "marco": "blanco"
+   }
+  ],
+  "toldos": [
+   {
+    "x": 2.8,
+    "z": 2.35,
+    "ancho": 3.6,
+    "color": "#2f8a86",
+    "fondo": 3.7,
+    "rayas": "#1f4f63"
+   }
+  ],
+  "chimeneas": [
+   {
+    "x": 4.33,
+    "z1": 3.2,
+    "ancho": 0.15,
+    "color": "blanco",
+    "fondo": 8.0,
+    "forma": "tejadillo"
+   }
+  ]
+ },
+ "nota": "La esquina de las tablas blancas: pilares jaspeados blancos y, entre ellos, vallas blancas de tablas de pie con el borde en curva sobre un calado de abanicos. La cancela grande de chapa clara está en el chaflán. Detrás, un toldo verde azulado a rayas de lado a lado."
+}

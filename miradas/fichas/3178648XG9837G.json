@@ -1,0 +1,110 @@
+{
+ "id": "3178648XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.85,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.08,
+     "a": 3.17,
+     "que": "muro",
+     "alto": 1.97,
+     "base": {
+      "alto": 1.02,
+      "color": "#b5ada2",
+      "acabado": "piedra",
+      "material": "cuarcita"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     },
+     "albardilla": "gris_claro"
+    },
+    {
+     "de": 3.17,
+     "a": 3.8,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.45
+    },
+    {
+     "de": 3.8,
+     "a": 5.97,
+     "que": "muro",
+     "alto": 1.97,
+     "base": {
+      "alto": 1.02,
+      "color": "#b5ada2",
+      "acabado": "piedra",
+      "material": "cuarcita"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     },
+     "albardilla": "gris_claro"
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbusto",
+     "x": 0.6,
+     "ancho": 2.0,
+     "z0": 1.0,
+     "z1": 1.7,
+     "fondo": 2.0,
+     "denso": 0.4
+    },
+    {
+     "que": "arbol",
+     "x": 3.0,
+     "ancho": 1.1,
+     "z0": 1.9,
+     "z1": 2.85,
+     "fondo": 0.9,
+     "podado": true,
+     "denso": 0.2
+    },
+    {
+     "que": "seto",
+     "x": 4.4,
+     "ancho": 1.4,
+     "z0": 1.0,
+     "z1": 2.4,
+     "fondo": 0.5,
+     "follaje": "#75803f"
+    }
+   ],
+   "vista": [
+    [
+     0.01,
+     5.83,
+     5.28,
+     10.39
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "parabolicas": [
+   {
+    "x": 4.95,
+    "z": 3.0
+   }
+  ]
+ },
+ "nota": "Zócalo de piedra partida en grises, azulados y beis, sin junta, reja negra y un árbol podado a ras junto a la puerta."
+}

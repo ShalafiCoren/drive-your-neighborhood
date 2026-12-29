@@ -1,0 +1,104 @@
+[
+{
+"n": "vuelta_001",
+"calle": "Vuelta",
+"x": -40.5,
+"y": -283.3,
+"rumbo": 216.6,
+"lados": [
+"d"
+],
+"casas": []
+},
+{
+"n": "vuelta_002",
+"calle": "Vuelta",
+"x": -27.6,
+"y": -265.6,
+"rumbo": 250.0,
+"lados": [
+"d"
+],
+"casas": []
+},
+{
+"n": "mireste_001",
+"calle": "Avenida del Mirador",
+"x": 472.3,
+"y": -506.9,
+"rumbo": 301.4,
+"lados": [
+"d",
+"i"
+],
+"casas": [
+"3577309XG9837H",
+"3577310XG9837H"
+]
+},
+{
+"n": "mireste_002",
+"calle": "Avenida del Mirador",
+"x": 458.79,
+"y": -498.65,
+"rumbo": 301.4,
+"lados": [
+"d",
+"i"
+],
+"casas": [
+"3577309XG9837H",
+"3577310XG9837H"
+]
+},
+{
+"n": "mireste_003",
+"calle": "Avenida del Mirador",
+"x": 445.53,
+"y": -490.03,
+"rumbo": 304.2,
+"lados": [
+"d",
+"i"
+],
+"casas": [
+"3576323XG9837F",
+"3577310XG9837H",
+"3577311XG9837H"
+]
+},
+{
+"n": "mireste_004",
+"calle": "Avenida del Mirador",
+"x": 432.45,
+"y": -481.13,
+"rumbo": 304.2,
+"lados": [
+"d",
+"i"
+],
+"casas": [
+"3576321XG9837F",
+"3576323XG9837F",
+"3577311XG9837H",
+"3577312XG9837H"
+]
+},
+{
+"n": "mireste_005",
+"calle": "Avenida del Mirador",
+"x": 419.36,
+"y": -472.23,
+"rumbo": 304.2,
+"lados": [
+"d",
+"i"
+],
+"casas": [
+"3576321XG9837F",
+"3577311XG9837H",
+"3577312XG9837H",
+"3577313XG9837H"
+]
+}
+]

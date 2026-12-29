@@ -1,0 +1,151 @@
+{
+ "id": "3179320XG9837G",
+ "calle": "(sin nombre)",
+ "seguro": 0.85,
+ "cambio": "reformada",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 1.05,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 1.45,
+      "color": "#cfbd9b",
+      "acabado": "lajas"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     }
+    },
+    {
+     "de": 1.05,
+     "a": 1.5,
+     "que": "pilar",
+     "alto": 2.6,
+     "color": "#cfbd9b",
+     "acabado": "lajas"
+    },
+    {
+     "de": 1.5,
+     "a": 2.4,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.45,
+     "forro": "#4a5a60",
+     "portada": {
+      "alto": 2.65,
+      "color": "#cfbd9b",
+      "forma": "recta",
+      "tejadillo": "teja_rojiza"
+     },
+     "adorno": true
+    },
+    {
+     "de": 2.4,
+     "a": 2.85,
+     "que": "pilar",
+     "alto": 2.6,
+     "color": "#cfbd9b",
+     "acabado": "lajas"
+    },
+    {
+     "de": 2.85,
+     "a": 6.08,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 1.45,
+      "color": "#cfbd9b",
+      "acabado": "lajas"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": -0.6,
+     "ancho": 1.5,
+     "z0": 1.5,
+     "z1": 2.7,
+     "fondo": 1.5,
+     "fruta": 0.3,
+     "follaje": "#6a7a30"
+    },
+    {
+     "que": "jazmin",
+     "x": 2.5,
+     "ancho": 4.4,
+     "z0": 1.1,
+     "z1": 3.5,
+     "fondo": -0.3,
+     "follaje": "#66703f"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.55,
+     "z": 0.05,
+     "ancho": 0.35,
+     "alto": 0.25,
+     "color": "#8e9296"
+    },
+    {
+     "que": "escalon",
+     "x": 1.4,
+     "z": 0.0,
+     "ancho": 1.1,
+     "alto": 0.16,
+     "color": "#a65f4a"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     3.35,
+     2.44,
+     -1.58,
+     2.14
+    ],
+    [
+     3.4,
+     7.05,
+     2.57,
+     8.79,
+     2.155
+    ]
+   ],
+   "linea": [
+    [
+     -47.6,
+     -288.45
+    ],
+    [
+     -44.0,
+     -283.55
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#e3c07a",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Tapia de lajas finas color crema; la puerta lleva encima un tejadillo de teja roja, y una enredadera enorme, como una nube verde, se come la mitad derecha y vuela medio metro sobre la acera."
+}

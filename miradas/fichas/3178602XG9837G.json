@@ -1,0 +1,101 @@
+{
+ "id": "3178602XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.0,
+     "que": "muro",
+     "alto": 2.23,
+     "base": {
+      "alto": 1.95,
+      "color": "#969698",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 2.0,
+     "a": 2.75,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "#6b3f2e",
+     "hoja": "madera"
+    },
+    {
+     "de": 2.75,
+     "a": 5.95,
+     "que": "muro",
+     "alto": 2.23,
+     "base": {
+      "alto": 1.95,
+      "color": "#969698",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "olivo",
+     "x": 0.1,
+     "ancho": 3.2,
+     "z0": 2.3,
+     "z1": 4.1,
+     "fondo": 2.0,
+     "follaje": "#8b9080"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 4.95,
+     "z": 0.15,
+     "ancho": 0.35,
+     "alto": 0.25,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.95,
+     6.85,
+     7.45,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     -12.08,
+     -281.41
+    ],
+    [
+     -17.06,
+     -278.14
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#cdbba6",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Tapia ciega gris rugosa con un remate de arcos blancos de hormigón y una puerta de madera marrón, como de interior de casa."
+}

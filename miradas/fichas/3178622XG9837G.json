@@ -1,0 +1,141 @@
+{
+ "id": "3178622XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.2,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 0.6,
+      "color": "#cdc3b2",
+      "acabado": "liso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.5,
+       "color": "#e6e0d0"
+      },
+      {
+       "que": "malla",
+       "color": "#7f9a8a"
+      }
+     ]
+    },
+    {
+     "de": 2.2,
+     "a": 2.6,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#a9a49c",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 2.6,
+     "a": 3.4,
+     "que": "puerta",
+     "alto": 2.2,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.25,
+     "arco": true,
+     "adorno": true
+    },
+    {
+     "de": 3.4,
+     "a": 3.85,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#cdc3b2",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 3.85,
+     "a": 6.0,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 0.6,
+      "color": "#cdc3b2",
+      "acabado": "liso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.5,
+       "color": "#e6e0d0"
+      },
+      {
+       "que": "chapa",
+       "color": "#854e40"
+      }
+     ]
+    },
+    {
+     "de": 6.0,
+     "a": 6.15,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "#cdc3b2",
+     "acabado": "rugoso",
+     "remate": "plano"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.4,
+     "z": 0.1,
+     "ancho": 0.4,
+     "alto": 0.35,
+     "color": "#c9c0b0"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     3.95,
+     5.21,
+     3.25,
+     2.14
+    ],
+    [
+     4.0,
+     7.2,
+     5.21,
+     3.25,
+     2.14
+    ]
+   ],
+   "linea": [
+    [
+     101.31,
+     -356.34
+    ],
+    [
+     96.12,
+     -352.91
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Tapia vieja con la pintura saltada: se ven los bloques grises. Tela metálica a un lado y una chapa rojiza al otro."
+}

@@ -1,0 +1,208 @@
+{
+ "id": "3176920XG9837E",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.92,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.36,
+     "a": 0.0,
+     "que": "pilar",
+     "alto": 1.8,
+     "color": "blanco",
+     "acabado": "azulejo",
+     "remate": "plano"
+    },
+    {
+     "de": 0.0,
+     "a": 1.36,
+     "que": "muro",
+     "alto": 1.78,
+     "base": {
+      "alto": 0.82,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     }
+    },
+    {
+     "de": 1.36,
+     "a": 1.86,
+     "que": "pilar",
+     "alto": 1.83,
+     "color": "blanco",
+     "acabado": "azulejo",
+     "remate": "plano"
+    },
+    {
+     "de": 1.86,
+     "a": 2.63,
+     "que": "puerta",
+     "alto": 1.9,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.28,
+     "arco": true,
+     "adorno": true
+    },
+    {
+     "de": 2.63,
+     "a": 3.17,
+     "que": "pilar",
+     "alto": 1.8,
+     "color": "blanco",
+     "acabado": "azulejo",
+     "remate": "plano"
+    },
+    {
+     "de": 3.17,
+     "a": 5.09,
+     "que": "muro",
+     "alto": 1.78,
+     "base": {
+      "alto": 0.25,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": [
+      {
+       "que": "balaustrada",
+       "alto": 0.56,
+       "color": "blanco_roto"
+      },
+      {
+       "que": "reja",
+       "color": "negro"
+      }
+     ]
+    },
+    {
+     "de": 5.09,
+     "a": 5.54,
+     "que": "pilar",
+     "alto": 1.8,
+     "color": "blanco",
+     "acabado": "azulejo",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "limonero",
+     "x": 0.01,
+     "ancho": 0.38,
+     "z0": 0.85,
+     "z1": 1.9,
+     "fondo": 0.6,
+     "follaje": "#7d8a40"
+    },
+    {
+     "que": "limonero",
+     "x": 2.29,
+     "ancho": 2.85,
+     "z0": 0.95,
+     "z1": 2.5,
+     "fondo": 1.5,
+     "fruta": 0.15,
+     "follaje": "#8f9c3e"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": -0.04,
+     "z": 0.0,
+     "ancho": 0.72,
+     "alto": 0.54,
+     "color": "#bfc5ca"
+    },
+    {
+     "que": "contador",
+     "x": 4.91,
+     "z": 0.0,
+     "ancho": 0.36,
+     "alto": 0.14,
+     "color": "#dfe0dc"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     5.35,
+     6.55,
+     0.93,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     51.6,
+     -531.07
+    ],
+    [
+     48.26,
+     -535.6
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#e9e3d6",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "#a8937c"
+  },
+  "petos": "#b87458",
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 0.56,
+    "z": 1.22,
+    "ancho": 0.6,
+    "alto": 0.75,
+    "fondo": 4.25,
+    "reja": true,
+    "marco": "negro"
+   },
+   {
+    "que": "puerta",
+    "x": 1.45,
+    "z": 0.8,
+    "ancho": 0.5,
+    "alto": 1.17,
+    "fondo": 4.25,
+    "marco": "marron"
+   }
+  ],
+  "chimeneas": [
+   {
+    "x": 2.69,
+    "z1": 3.1,
+    "ancho": 0.2,
+    "color": "#8f7b6a",
+    "fondo": 8.0,
+    "forma": "tejadillo"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 2.94,
+    "z1": 3.8,
+    "fondo": 8.5
+   },
+   {
+    "x": 3.99,
+    "z1": 3.85,
+    "fondo": 8.5
+   }
+  ]
+ },
+ "nota": "Tapia alta de azulejo blanco: a un lado murete liso con reja negra, al otro balaustres claros con la reja encima. Por dentro, un limonero abierto en abanico y la fachada blanca pegada, con puerta marrón."
+}

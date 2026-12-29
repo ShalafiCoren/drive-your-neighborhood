@@ -1,0 +1,132 @@
+{
+ "id": "3178635XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.04,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 1.1,
+      "color": "pizarra",
+      "acabado": "piedra",
+      "material": "pizarra_gris"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#9aa9a3"
+     }
+    },
+    {
+     "de": 2.04,
+     "a": 4.51,
+     "que": "cochera",
+     "alto": 2.27,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.4,
+     "hojas": 3,
+     "arco": true,
+     "adorno": true,
+     "forro": "#b9c0c0"
+    },
+    {
+     "de": 4.51,
+     "a": 5.87,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 1.1,
+      "color": "pizarra",
+      "acabado": "piedra",
+      "material": "pizarra_gris"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#9aa9a3"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 0.84,
+     "ancho": 1.1,
+     "z0": 2.0,
+     "z1": 2.3,
+     "fondo": 1.5
+    },
+    {
+     "que": "naranjo",
+     "x": 1.94,
+     "ancho": 0.8,
+     "z0": 2.1,
+     "z1": 3.0,
+     "fondo": 2.5
+    },
+    {
+     "que": "buganvilla",
+     "x": 4.04,
+     "ancho": 1.6,
+     "z0": 2.2,
+     "z1": 2.8,
+     "fondo": 0.5,
+     "flor": "fucsia",
+     "flores": 0.15,
+     "follaje": "#77694a",
+     "denso": 0.6
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.3,
+     "z": 0.0,
+     "ancho": 0.36,
+     "alto": 0.25,
+     "color": "gris"
+    }
+   ],
+   "vista": [
+    [
+     0.35,
+     5.58,
+     5.74,
+     -1.95
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "antenas": [
+   {
+    "x": 1.74,
+    "z1": 3.8
+   },
+   {
+    "x": 3.64,
+    "z1": 3.6
+   },
+   {
+    "x": 4.69,
+    "z1": 3.6
+   }
+  ]
+ },
+ "nota": "Pizarra gris oscura y cancela negra en arco de tres hojas con rejilla clara por dentro y rombos de forja."
+}

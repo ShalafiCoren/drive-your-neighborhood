@@ -1,0 +1,146 @@
+{
+ "id": "3178652XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.88,
+ "cambio": "igual",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": -0.35,
+     "a": 0.15,
+     "que": "pilar",
+     "alto": 1.0,
+     "color": "blanco",
+     "acabado": "aplacado",
+     "material": "losa_lisa"
+    },
+    {
+     "de": 0.15,
+     "a": 1.65,
+     "que": "muro",
+     "alto": 1.93,
+     "base": {
+      "alto": 0.92,
+      "color": "blanco",
+      "acabado": "aplacado",
+      "material": "losa_lisa"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "forro": "lona_blanca"
+     }
+    },
+    {
+     "de": 1.65,
+     "a": 2.15,
+     "que": "pilar",
+     "alto": 0.98,
+     "color": "blanco",
+     "acabado": "aplacado",
+     "material": "losa_lisa"
+    },
+    {
+     "de": 2.15,
+     "a": 2.87,
+     "que": "puerta",
+     "alto": 1.95,
+     "color": "blanco",
+     "hoja": "malla",
+     "arco": true
+    },
+    {
+     "de": 2.87,
+     "a": 3.4,
+     "que": "pilar",
+     "alto": 0.98,
+     "color": "blanco",
+     "acabado": "aplacado",
+     "material": "losa_lisa"
+    },
+    {
+     "de": 3.4,
+     "a": 5.42,
+     "que": "muro",
+     "alto": 1.93,
+     "base": {
+      "alto": 0.92,
+      "color": "blanco",
+      "acabado": "aplacado",
+      "material": "losa_lisa"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "forro": "lona_blanca"
+     }
+    },
+    {
+     "de": 5.42,
+     "a": 5.67,
+     "que": "pilar",
+     "alto": 1.0,
+     "color": "blanco",
+     "acabado": "aplacado",
+     "material": "losa_lisa"
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 4.2,
+     "ancho": 1.7,
+     "z0": 1.9,
+     "z1": 2.5,
+     "fondo": 2.0
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.1,
+     "z": 0.0,
+     "ancho": 0.3,
+     "alto": 0.2,
+     "color": "gris"
+    }
+   ],
+   "vista": [
+    [
+     0.01,
+     5.87,
+     5.81,
+     6.65
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "rugoso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "parabolicas": [
+   {
+    "x": 2.1,
+    "z": 2.45
+   }
+  ],
+  "antenas": [
+   {
+    "x": 1.4,
+    "z1": 3.55
+   },
+   {
+    "x": 3.85,
+    "z1": 3.45
+   }
+  ]
+ },
+ "nota": "Todo blanco: zócalo de losa lisa, reja con puntas de lanza y una celosía fina de plástico blanco por detrás, puerta igual con copete."
+}

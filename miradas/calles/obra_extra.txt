@@ -1,0 +1,13 @@
+#h calle=Avenida_del_Mirador trozo=el_solar_en_obras_de_la_curva_(finca_3477401) seguro=.75 de=foto_aérea_de_junio_de_2025_y_vista_de_la_calle_anterior completa=avenida_mirador.json
+#c tierra y matas
+tierra mapa 322,-405 poligono=333.3,-407.35;329.8,-399.9;326.5,-391.9;323.7,-391.7;314.3,-406.8;300.0,-429.8;309.0,-435.5;322.0,-424.5;330.0,-416.0 color=#d2ad87 nota=tierra_suelta_anaranjada,_lisa_por_donde_pasan_las_máquinas;_junto_a_la_valla,_matas_verdes_bajas_de_medio_metro_a_un_metro
+#c las dos casetas
+caseta mapa 328.0,-396.7 largo=6.6 ancho=2.3 alto=2.6 rumbo=158 color=#e4e5e3 nota=contenedor_de_obra_blanco_de_chapa_ondulada,_en_la_punta,_a_lo_largo_de_la_avenida
+caseta mapa 321.9,-412.4 largo=5.7 ancho=2.0 alto=2.5 rumbo=101 color=#6e5a4b nota=contenedor_marrón_oscuro_de_techo_oxidado
+#c montones
+monton mapa 323.0,-404.0 largo=7.0 ancho=2.6 alto=1.3 rumbo=105 color=#b9b6b0 nota=palés_de_bloques_y_sacos_blancos
+monton mapa 328.5,-406.4 largo=5.5 ancho=2.4 alto=1.1 rumbo=110 color=#4a4c4f nota=tubos_y_plásticos_negros
+monton mapa 318.0,-417.5 largo=9.0 ancho=5.0 alto=1.0 rumbo=130 color=#c9bdae nota=escombro_y_restos_de_ladrillo,_revuelto
+#c la valla: paneles de malla de 3,5 x 2 m, cada uno clavado en dos pies de hormigón
+valla_obra 3477401:B 0:16.9 d=.25 alto=2.0 panel=3.5 color=#9aa0a3 pie=#cfcdc6
+valla_obra 3477401:A 0:17.7 d=.25 alto=2.0 panel=3.5 color=#9aa0a3 pie=#cfcdc6

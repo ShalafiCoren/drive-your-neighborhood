@@ -1,0 +1,132 @@
+{
+ "id": "3279102XG9837G",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 37.3,
+     "que": "muro",
+     "alto": 1.8,
+     "base": {
+      "alto": 0.02,
+      "color": "gris",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "galvanizado",
+      "dibujo": "rombos"
+     }
+    },
+    {
+     "de": 37.3,
+     "a": 39.5,
+     "que": "hueco"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     12.8,
+     8.85,
+     6.74,
+     2.005
+    ],
+    [
+     12.85,
+     13.05,
+     9.01,
+     -7.34,
+     2.05
+    ],
+    [
+     30.0,
+     40.5,
+     8.16,
+     37.0,
+     2.025
+    ]
+   ]
+  },
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 44.8,
+     "que": "muro",
+     "alto": 1.8,
+     "base": {
+      "alto": 0.02,
+      "color": "gris",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "galvanizado",
+      "dibujo": "rombos"
+     }
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     2.35,
+     4.23,
+     3.01,
+     2.245
+    ],
+    [
+     2.4,
+     12.55,
+     4.23,
+     3.01,
+     2.245
+    ],
+    [
+     14.4,
+     21.4,
+     4.46,
+     18.19,
+     2.23
+    ],
+    [
+     33.75,
+     44.7,
+     25.12,
+     56.53,
+     2.135
+    ],
+    [
+     44.75,
+     45.8,
+     4.85,
+     56.0,
+     2.085
+    ]
+   ],
+   "linea": [
+    [
+     100.39,
+     -346.42
+    ],
+    [
+     137.53,
+     -371.51
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "plana",
+   "pretil": 0.5
+  }
+ },
+ "nota": "Solar vallado con malla de rombos y postes grises, uno cada 2,3 m; dentro, hierba seca alta y matas verdes sueltas. Al fondo se ve la residencia de piedra rosada."
+}

@@ -1,0 +1,142 @@
+{
+ "id": "3178655XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.5,
+     "a": -0.26,
+     "que": "pilar",
+     "alto": 1.0,
+     "color": "blanco_roto",
+     "acabado": "rugoso",
+     "material": "tirolesa_gruesa",
+     "remate": "redondo"
+    },
+    {
+     "de": -0.26,
+     "a": 0.55,
+     "que": "muro",
+     "alto": 1.95,
+     "base": {
+      "alto": 0.5,
+      "color": "blanco_roto",
+      "acabado": "rugoso",
+      "material": "tirolesa_gruesa"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.55,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "negro",
+       "adorno": true
+      }
+     ]
+    },
+    {
+     "de": 0.55,
+     "a": 1.35,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "blanco_roto",
+     "acabado": "rugoso",
+     "material": "tirolesa_gruesa",
+     "remate": "redondo"
+    },
+    {
+     "de": 1.35,
+     "a": 3.95,
+     "que": "cochera",
+     "alto": 1.95,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.35,
+     "adorno": true,
+     "hojas": 3
+    },
+    {
+     "de": 3.95,
+     "a": 4.55,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "blanco_roto",
+     "acabado": "rugoso",
+     "material": "tirolesa_gruesa",
+     "remate": "redondo"
+    },
+    {
+     "de": 4.55,
+     "a": 5.25,
+     "que": "puerta",
+     "alto": 0.92,
+     "color": "gris_claro",
+     "hoja": "chapa"
+    },
+    {
+     "de": 5.25,
+     "a": 5.9,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "blanco_roto",
+     "acabado": "rugoso",
+     "material": "tirolesa_gruesa",
+     "remate": "redondo"
+    }
+   ],
+   "verde": [
+    {
+     "que": "limonero",
+     "x": 0.35,
+     "ancho": 2.4,
+     "z0": 0.9,
+     "z1": 3.3,
+     "fondo": 2.0
+    },
+    {
+     "que": "limonero",
+     "x": 2.45,
+     "ancho": 3.2,
+     "z0": 1.9,
+     "z1": 3.7,
+     "fondo": 2.0
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": -0.2,
+     "z": 0.0,
+     "ancho": 0.38,
+     "alto": 0.25,
+     "color": "gris"
+    }
+   ],
+   "vista": [
+    [
+     0.36,
+     5.61,
+     5.52,
+     -3.48
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "crema"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Dos limoneros grandes tapan la casa."
+}

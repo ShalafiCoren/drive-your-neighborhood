@@ -1,0 +1,136 @@
+{
+ "id": "3178616XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.9,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.4,
+     "que": "muro",
+     "alto": 2.65,
+     "color": "#e6dfdb",
+     "acabado": "aplacado",
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 0.4,
+     "a": 1.7,
+     "que": "muro",
+     "alto": 2.65,
+     "base": {
+      "alto": 1.1,
+      "color": "#e6dfdb",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#a9c4b4"
+     },
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 1.7,
+     "a": 2.2,
+     "que": "muro",
+     "alto": 2.65,
+     "color": "#e6dfdb",
+     "acabado": "aplacado",
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 2.2,
+     "a": 3.15,
+     "que": "puerta",
+     "alto": 2.35,
+     "color": "#2f6f52",
+     "hoja": "mixta",
+     "chapa": 0.6,
+     "portada": {
+      "alto": 2.65,
+      "color": "#e6dfdb",
+      "forma": "recta",
+      "tejadillo": "teja_rojiza"
+     },
+     "adorno": true
+    },
+    {
+     "de": 3.15,
+     "a": 3.6,
+     "que": "muro",
+     "alto": 2.65,
+     "color": "#e6dfdb",
+     "acabado": "aplacado",
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 3.6,
+     "a": 5.3,
+     "que": "muro",
+     "alto": 2.65,
+     "base": {
+      "alto": 1.1,
+      "color": "#e6dfdb",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#a9c4b4"
+     },
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 5.3,
+     "a": 5.7,
+     "que": "muro",
+     "alto": 2.65,
+     "color": "#e6dfdb",
+     "acabado": "aplacado",
+     "tejadillo": "teja_rojiza"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.0,
+     "z": 0.1,
+     "ancho": 0.4,
+     "alto": 0.35,
+     "color": "#3d5a5a"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.7,
+     5.46,
+     11.47,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     66.02,
+     -332.99
+    ],
+    [
+     61.24,
+     -329.82
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Sigue el mismo muro de losa blanca y teja; aquí las ventanas llevan marco verde y cristal."
+}

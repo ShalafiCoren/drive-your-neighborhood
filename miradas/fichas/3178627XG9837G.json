@@ -1,0 +1,168 @@
+{
+ "id": "3178627XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.9,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.35,
+     "que": "muro",
+     "alto": 2.6,
+     "color": "#dccab8",
+     "acabado": "rugoso",
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 0.35,
+     "a": 1.95,
+     "que": "muro",
+     "alto": 2.6,
+     "base": {
+      "alto": 0.65,
+      "color": "#dccab8",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.55,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "blanco",
+       "dibujo": "puntas"
+      }
+     ],
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 1.95,
+     "a": 2.45,
+     "que": "muro",
+     "alto": 2.6,
+     "color": "#dccab8",
+     "acabado": "rugoso",
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 2.45,
+     "a": 3.3,
+     "que": "puerta",
+     "alto": 2.35,
+     "color": "blanco",
+     "hoja": "mixta",
+     "chapa": 0.65,
+     "portada": {
+      "alto": 2.6,
+      "color": "#dccab8",
+      "forma": "recta",
+      "tejadillo": "teja_rojiza"
+     }
+    },
+    {
+     "de": 3.3,
+     "a": 3.75,
+     "que": "muro",
+     "alto": 2.6,
+     "color": "#dccab8",
+     "acabado": "rugoso",
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 3.75,
+     "a": 5.3,
+     "que": "muro",
+     "alto": 2.6,
+     "base": {
+      "alto": 0.65,
+      "color": "#dccab8",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.55,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "blanco",
+       "dibujo": "puntas"
+      }
+     ],
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 5.3,
+     "a": 6.0,
+     "que": "muro",
+     "alto": 2.6,
+     "color": "#dccab8",
+     "acabado": "rugoso",
+     "tejadillo": "teja_rojiza"
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbusto",
+     "x": 0.4,
+     "ancho": 1.6,
+     "z0": 1.0,
+     "z1": 2.2,
+     "fondo": 2.0,
+     "follaje": "#6a7a34"
+    },
+    {
+     "que": "naranjo",
+     "x": 3.7,
+     "ancho": 2.5,
+     "z0": 2.3,
+     "z1": 3.2,
+     "fondo": 2.0,
+     "follaje": "#7d8a3c"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "escalon",
+     "x": 2.42,
+     "z": 0.0,
+     "ancho": 0.95,
+     "alto": 0.2,
+     "color": "#c79a5e"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     1.9,
+     4.38,
+     2.78,
+     2.22
+    ],
+    [
+     1.95,
+     7.0,
+     4.38,
+     2.78,
+     2.22
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Muro alto de china lavada rosada con tejadillo de teja de lado a lado y dos ventanas con celosía y barrotes blancos."
+}

@@ -1,0 +1,106 @@
+{
+ "id": "3178636XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.65,
+     "que": "muro",
+     "alto": 2.03,
+     "base": {
+      "alto": 1.08,
+      "color": "gris_claro",
+      "acabado": "aplacado",
+      "material": "caliza"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     }
+    },
+    {
+     "de": 0.65,
+     "a": 3.1,
+     "que": "cochera",
+     "alto": 2.2,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.48,
+     "hojas": 3,
+     "arco": true
+    },
+    {
+     "de": 3.1,
+     "a": 5.98,
+     "que": "muro",
+     "alto": 2.03,
+     "base": {
+      "alto": 1.08,
+      "color": "gris_claro",
+      "acabado": "aplacado",
+      "material": "caliza"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 2.84,
+     "ancho": 2.6,
+     "z0": 1.2,
+     "z1": 3.2,
+     "fondo": 1.3
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.41,
+     "z": 0.03,
+     "ancho": 0.34,
+     "alto": 0.22,
+     "color": "gris"
+    }
+   ],
+   "vista": [
+    [
+     0.35,
+     4.47,
+     5.68,
+     4.07
+    ],
+    [
+     4.48,
+     5.62,
+     5.68,
+     4.07
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#dcc07f",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "antenas": [
+   {
+    "x": 2.94,
+    "z1": 4.2
+   }
+  ]
+ },
+ "nota": "Losa gris clara; por la reja se ve el patio de suelo rojo, la casa amarilla y un naranjo redondo con el tronco a la vista."
+}

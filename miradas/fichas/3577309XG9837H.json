@@ -1,0 +1,245 @@
+{
+ "id": "3577309XG9837H",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.85,
+ "cambio": "nueva",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.11,
+     "a": 0.94,
+     "que": "muro",
+     "alto": 1.97,
+     "color": "#dbb887",
+     "acabado": "liso"
+    },
+    {
+     "de": 0.94,
+     "a": 20.99,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 1.17,
+      "color": "#dbb887",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#b3b3ad",
+      "dibujo": "puntas"
+     },
+     "zocalo": {
+      "alto": 0.12,
+      "color": "#b57d5c",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 20.99,
+     "a": 21.29,
+     "que": "pilar",
+     "alto": 1.87,
+     "color": "#9d7b5b",
+     "acabado": "ladrillo",
+     "remate": "plano"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": -0.06,
+     "z": 0.1,
+     "ancho": 0.7,
+     "alto": 0.45,
+     "color": "#7a2f33"
+    }
+   ],
+   "linea": [
+    [
+     471.69,
+     -495.88
+    ],
+    [
+     490.06,
+     -507.7
+    ]
+   ]
+  },
+  "D": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.86,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 1.17,
+      "color": "#dbb887",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#b3b3ad",
+      "dibujo": "puntas"
+     }
+    }
+   ]
+  },
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 1.97,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 1.17,
+      "color": "#dbb887",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#b3b3ad",
+      "dibujo": "puntas"
+     }
+    }
+   ]
+  },
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 21.45,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 1.17,
+      "color": "#dbb887",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#b3b3ad",
+      "dibujo": "puntas"
+     }
+    }
+   ]
+  }
+ },
+ "casa": {
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 1.89,
+    "z": 1.7,
+    "ancho": 0.75,
+    "alto": 0.6,
+    "fondo": 2.1,
+    "reja": true,
+    "recerco": "#9d7b5b"
+   },
+   {
+    "que": "puerta",
+    "x": 6.04,
+    "z": 0.3,
+    "ancho": 1.0,
+    "alto": 2.1,
+    "fondo": 2.1,
+    "reja": true,
+    "marco": "blanco",
+    "recerco": "#9d7b5b"
+   },
+   {
+    "que": "ventana",
+    "x": 7.74,
+    "z": 1.75,
+    "ancho": 0.4,
+    "alto": 0.65,
+    "fondo": 2.1,
+    "reja": true,
+    "recerco": "#9d7b5b"
+   },
+   {
+    "que": "ventana",
+    "x": 10.44,
+    "z": 1.7,
+    "ancho": 1.1,
+    "alto": 0.7,
+    "fondo": 2.1,
+    "reja": true,
+    "marco": "blanco",
+    "persiana": "blanco",
+    "baja": 1.0,
+    "recerco": "#9d7b5b"
+   },
+   {
+    "que": "ventana",
+    "x": 6.54,
+    "z": 3.85,
+    "ancho": 1.0,
+    "alto": 0.95,
+    "fondo": 2.1,
+    "marco": "blanco",
+    "persiana": "blanco",
+    "baja": 0.25,
+    "recerco": "#9d7b5b"
+   },
+   {
+    "que": "ventana",
+    "x": 8.89,
+    "z": 3.1,
+    "ancho": 0.65,
+    "alto": 0.75,
+    "fondo": 2.1,
+    "marco": "blanco",
+    "recerco": "#9d7b5b"
+   },
+   {
+    "que": "ventana",
+    "x": 10.54,
+    "z": 4.1,
+    "ancho": 0.8,
+    "alto": 0.75,
+    "fondo": 2.1,
+    "marco": "blanco",
+    "persiana": "blanco",
+    "baja": 0.4,
+    "recerco": "#9d7b5b"
+   }
+  ],
+  "chimeneas": [
+   {
+    "x": 13.64,
+    "z1": 5.6,
+    "ancho": 0.16,
+    "color": "#4a4038",
+    "fondo": 1.9,
+    "forma": "tubo"
+   }
+  ],
+  "toldos": [
+   {
+    "x": 16.14,
+    "z": 2.35,
+    "ancho": 2.4,
+    "color": "#5a4a9a",
+    "fondo": 1.5
+   }
+  ],
+  "color": "#dcb98c",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "#c1a17a",
+   "remate": "#9d7b5b"
+  },
+  "hastial": "#dcb98c",
+  "petos": "#dcb98c"
+ },
+ "nota": "La primera casa al entrar desde la rotonda: el costado de una fila de adosados de dos pisos, color tostado, con el tejado a dos aguas de teja clara mirando a la avenida, dos rayas marcadas en la pared a la altura de cada piso y los recercados de ladrillo. Murete tostado con reja negra de puntas forrada de plástico blanco."
+}

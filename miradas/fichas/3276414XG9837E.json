@@ -1,0 +1,178 @@
+{
+ "id": "3276414XG9837E",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.6,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 13.05,
+     "que": "muro",
+     "alto": 2.07,
+     "base": {
+      "alto": 1.22,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#c0d5ce"
+     },
+     "zocalo": {
+      "alto": 0.15,
+      "color": "#8d8379",
+      "acabado": "aplacado"
+     },
+     "albardilla": "#97877a"
+    },
+    {
+     "de": 13.05,
+     "a": 13.85,
+     "que": "muro",
+     "alto": 2.1,
+     "color": "blanco",
+     "acabado": "liso",
+     "zocalo": {
+      "alto": 0.15,
+      "color": "#8d8379",
+      "acabado": "aplacado"
+     },
+     "albardilla": "#97877a"
+    },
+    {
+     "de": 13.85,
+     "a": 21.38,
+     "que": "muro",
+     "alto": 2.07,
+     "base": {
+      "alto": 1.22,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#c0d5ce"
+     },
+     "zocalo": {
+      "alto": 0.15,
+      "color": "#8d8379",
+      "acabado": "aplacado"
+     },
+     "albardilla": "#97877a"
+    },
+    {
+     "de": 21.38,
+     "a": 22.73,
+     "que": "muro",
+     "alto": 2.12,
+     "color": "blanco",
+     "acabado": "liso",
+     "zocalo": {
+      "alto": 0.15,
+      "color": "#8d8379",
+      "acabado": "aplacado"
+     },
+     "albardilla": "#97877a"
+    }
+   ],
+   "verde": [
+    {
+     "que": "cipres",
+     "x": 22.0,
+     "ancho": 0.5,
+     "z0": 2.0,
+     "z1": 2.6,
+     "fondo": 1.5,
+     "follaje": "#5c6e35"
+    }
+   ],
+   "vista": [
+    [
+     11.5,
+     23.7,
+     5.47,
+     25.25,
+     2.16
+    ]
+   ],
+   "linea": [
+    [
+     91.13,
+     -473.15
+    ],
+    [
+     78.31,
+     -491.92
+    ]
+   ]
+  },
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 1.65,
+     "que": "muro",
+     "alto": 2.12,
+     "color": "blanco",
+     "acabado": "liso",
+     "zocalo": {
+      "alto": 0.15,
+      "color": "#8d8379",
+      "acabado": "aplacado"
+     },
+     "albardilla": "#97877a"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     2.65,
+     2.92,
+     -5.27,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     78.31,
+     -491.92
+    ],
+    [
+     79.6,
+     -492.95
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "rugoso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "#8a7f76",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco",
+  "chimeneas": [
+   {
+    "x": 22.26,
+    "z1": 3.48,
+    "ancho": 0.52,
+    "color": "blanco",
+    "fondo": 8.3,
+    "forma": "torre"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 22.3,
+    "z1": 4.25,
+    "fondo": 8.3
+   }
+  ]
+ },
+ "nota": "Reformada, muy limpia: tapia blanca lisa con grandes paños de cristal mate verdoso entre montantes negros cada 1,85 m, y un zócalo y un remate finos de piedra parda. Detrás, una casa blanca de tirolesa con chimenea de torre y un alero de teja gris oscura. De la mitad norte (hasta 11) no se ve nada desde la parada 004: he seguido el mismo muro y ahí falta la puerta; mirar desde la 005."
+}

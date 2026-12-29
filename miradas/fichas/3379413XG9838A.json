@@ -1,0 +1,889 @@
+{
+ "id": "3379413XG9838A",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 1.65,
+     "a": 4.1,
+     "que": "muro",
+     "alto": 1.8,
+     "base": {
+      "alto": 1.33,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 4.1,
+     "a": 6.6,
+     "que": "cochera",
+     "alto": 2.0,
+     "color": "blanco",
+     "hoja": "chapa",
+     "hojas": 2,
+     "arco": true
+    },
+    {
+     "de": 6.6,
+     "a": 12.55,
+     "que": "muro",
+     "alto": 1.8,
+     "base": {
+      "alto": 1.33,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 12.55,
+     "a": 13.3,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "blanco",
+     "hoja": "chapa",
+     "arco": true
+    },
+    {
+     "de": 13.3,
+     "a": 15.05,
+     "que": "muro",
+     "alto": 1.8,
+     "base": {
+      "alto": 1.33,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 15.05,
+     "a": 17.6,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 1.38,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 17.6,
+     "a": 20.0,
+     "que": "cochera",
+     "alto": 2.25,
+     "color": "blanco",
+     "hoja": "chapa",
+     "hojas": 2,
+     "arco": true
+    },
+    {
+     "de": 20.0,
+     "a": 21.4,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 1.33,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 21.4,
+     "a": 22.75,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 1.33,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "blanco",
+      "dibujo": "rombos"
+     }
+    },
+    {
+     "de": 22.75,
+     "a": 25.9,
+     "que": "cochera",
+     "alto": 1.9,
+     "color": "#2c3a33",
+     "hoja": "barrotes",
+     "forro": "#33453a",
+     "hojas": 2
+    },
+    {
+     "de": 25.9,
+     "a": 27.45,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 1.35,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     }
+    },
+    {
+     "de": 27.45,
+     "a": 29.95,
+     "que": "cochera",
+     "alto": 2.0,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.35,
+     "forro": "#8d8370",
+     "hojas": 2
+    },
+    {
+     "de": 29.95,
+     "a": 31.7,
+     "que": "muro",
+     "alto": 1.7,
+     "base": {
+      "alto": 1.4,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "#6f7a8a"
+     }
+    },
+    {
+     "de": 31.7,
+     "a": 32.55,
+     "que": "puerta",
+     "alto": 1.7,
+     "color": "#6f7a8a",
+     "hoja": "chapa"
+    },
+    {
+     "de": 32.55,
+     "a": 37.9,
+     "que": "muro",
+     "alto": 1.65,
+     "base": {
+      "alto": 1.33,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "#6f7a8a"
+     }
+    },
+    {
+     "de": 37.9,
+     "a": 38.75,
+     "que": "muro",
+     "alto": 1.65,
+     "base": {
+      "alto": 1.25,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "blanco",
+      "dibujo": "rombos"
+     }
+    },
+    {
+     "de": 38.75,
+     "a": 41.4,
+     "que": "cochera",
+     "alto": 2.0,
+     "color": "#34463f",
+     "hoja": "mixta",
+     "chapa": 0.35,
+     "forro": "#9db0a8",
+     "hojas": 2,
+     "arco": true,
+     "adorno": true
+    },
+    {
+     "de": 41.4,
+     "a": 46.2,
+     "que": "muro",
+     "alto": 1.6,
+     "base": {
+      "alto": 1.35,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "#dfe7e2",
+      "dibujo": "rombos"
+     }
+    },
+    {
+     "de": 46.2,
+     "a": 47.1,
+     "que": "puerta",
+     "alto": 1.25,
+     "color": "negro",
+     "hoja": "barrotes"
+    },
+    {
+     "de": 47.1,
+     "a": 52.8,
+     "que": "muro",
+     "alto": 1.38,
+     "color": "#e3d2b8",
+     "acabado": "liso"
+    },
+    {
+     "de": 52.8,
+     "a": 53.5,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.38,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "#dfe7e2",
+      "dibujo": "rombos"
+     }
+    },
+    {
+     "de": 53.5,
+     "a": 55.9,
+     "que": "cochera",
+     "alto": 1.85,
+     "color": "#1f4a3c",
+     "hoja": "barrotes",
+     "forro": "#1d4034",
+     "hojas": 2
+    },
+    {
+     "de": 55.9,
+     "a": 58.5,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 1.35,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "#dfe7e2",
+      "dibujo": "rombos"
+     }
+    },
+    {
+     "de": 58.5,
+     "a": 59.3,
+     "que": "puerta",
+     "alto": 1.85,
+     "color": "#1f4a3c",
+     "hoja": "barrotes",
+     "forro": "#1d4034"
+    },
+    {
+     "de": 59.3,
+     "a": 61.2,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 1.35,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "#dfe7e2",
+      "dibujo": "rombos"
+     }
+    },
+    {
+     "de": 61.2,
+     "a": 64.6,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 1.35,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#b4bfc8"
+     }
+    },
+    {
+     "de": 64.6,
+     "a": 67.05,
+     "que": "cochera",
+     "alto": 1.8,
+     "color": "antracita",
+     "hoja": "lamas",
+     "hojas": 2
+    },
+    {
+     "de": 67.05,
+     "a": 68.25,
+     "que": "muro",
+     "alto": 1.4,
+     "color": "crema",
+     "acabado": "liso"
+    },
+    {
+     "de": 68.25,
+     "a": 71.85,
+     "que": "cochera",
+     "alto": 2.15,
+     "color": "blanco",
+     "hoja": "chapa",
+     "hojas": 2
+    },
+    {
+     "de": 71.85,
+     "a": 73.1,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 1.4,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "de": 73.1,
+     "a": 74.1,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 1.25,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 74.1,
+     "a": 77.6,
+     "que": "cochera",
+     "alto": 1.9,
+     "color": "blanco",
+     "hoja": "chapa",
+     "hojas": 2
+    },
+    {
+     "de": 77.6,
+     "a": 78.5,
+     "que": "muro",
+     "alto": 1.9,
+     "base": {
+      "alto": 1.3,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 78.5,
+     "a": 79.1,
+     "que": "muro",
+     "alto": 1.8,
+     "base": {
+      "alto": 1.3,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     }
+    },
+    {
+     "de": 79.1,
+     "a": 81.5,
+     "que": "cochera",
+     "alto": 1.95,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 1.1,
+     "color_chapa": "#4b5150",
+     "adorno": true,
+     "hojas": 2
+    },
+    {
+     "de": 81.5,
+     "a": 82.6,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 1.35,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     }
+    },
+    {
+     "de": 82.6,
+     "a": 83.4,
+     "que": "muro",
+     "alto": 1.65,
+     "base": {
+      "alto": 1.35,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 83.4,
+     "a": 85.65,
+     "que": "cochera",
+     "alto": 1.85,
+     "color": "blanco",
+     "hoja": "chapa",
+     "hojas": 1,
+     "arco": true
+    },
+    {
+     "de": 85.65,
+     "a": 88.4,
+     "que": "muro",
+     "alto": 1.65,
+     "base": {
+      "alto": 1.33,
+      "color": "#e3d2b8",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 88.4,
+     "a": 90.0,
+     "que": "muro",
+     "alto": 2.05,
+     "color": "#e3d2b8",
+     "acabado": "liso"
+    },
+    {
+     "de": 90.0,
+     "a": 90.9,
+     "que": "puerta",
+     "alto": 1.95,
+     "color": "#23262e",
+     "hoja": "chapa"
+    },
+    {
+     "de": 90.9,
+     "a": 94.6,
+     "que": "muro",
+     "alto": 2.05,
+     "color": "#e3d2b8",
+     "acabado": "liso"
+    }
+   ],
+   "verde": [
+    {
+     "que": "olivo",
+     "x": 5.95,
+     "ancho": 2.75,
+     "z0": 1.75,
+     "z1": 2.85,
+     "fondo": 1.2
+    },
+    {
+     "que": "ficus",
+     "x": 9.4,
+     "ancho": 2.95,
+     "z0": 1.75,
+     "z1": 3.0,
+     "fondo": 1.0,
+     "follaje": "#5b7a35"
+    },
+    {
+     "que": "yuca",
+     "x": 30.4,
+     "ancho": 1.6,
+     "z0": 1.6,
+     "z1": 2.9,
+     "fondo": 1.5
+    },
+    {
+     "que": "palmito",
+     "x": 39.6,
+     "ancho": 2.8,
+     "z0": 1.8,
+     "z1": 3.9,
+     "fondo": 2.5
+    },
+    {
+     "que": "ficus",
+     "x": 42.6,
+     "ancho": 4.1,
+     "z0": 1.2,
+     "z1": 4.0,
+     "fondo": 0.3,
+     "follaje": "#39452c"
+    },
+    {
+     "que": "buganvilla",
+     "x": 47.1,
+     "ancho": 2.3,
+     "z0": 0.8,
+     "z1": 2.5,
+     "fondo": 0.2,
+     "flor": "fucsia",
+     "flores": 0.35
+    },
+    {
+     "que": "seto",
+     "x": 49.4,
+     "ancho": 3.5,
+     "z0": 1.3,
+     "z1": 2.9,
+     "fondo": 0.4,
+     "follaje": "#5f7a35"
+    },
+    {
+     "que": "arbol",
+     "x": 55.4,
+     "ancho": 2.2,
+     "z0": 1.9,
+     "z1": 4.0,
+     "fondo": 2.0,
+     "denso": 0.6
+    },
+    {
+     "que": "arbusto",
+     "x": 57.1,
+     "ancho": 2.5,
+     "z0": 1.8,
+     "z1": 2.6,
+     "fondo": 1.5
+    },
+    {
+     "que": "arbusto",
+     "x": 78.4,
+     "ancho": 2.5,
+     "z0": 0.8,
+     "z1": 2.2,
+     "fondo": 0.6,
+     "denso": 0.7
+    },
+    {
+     "que": "yuca",
+     "x": 91.2,
+     "ancho": 2.4,
+     "z0": 1.95,
+     "z1": 2.4,
+     "fondo": 0.8
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 15.1,
+     "z": 0.55,
+     "ancho": 0.6,
+     "alto": 0.85,
+     "color": "#d8d6cf"
+    },
+    {
+     "que": "contador",
+     "x": 26.2,
+     "z": 0.3,
+     "ancho": 0.62,
+     "alto": 1.4,
+     "color": "#dcdcd8"
+    },
+    {
+     "que": "contador",
+     "x": 53.05,
+     "z": 0.35,
+     "ancho": 0.5,
+     "alto": 1.1,
+     "color": "#dcdcd8"
+    },
+    {
+     "que": "contador",
+     "x": 67.4,
+     "z": 0.25,
+     "ancho": 0.6,
+     "alto": 1.05,
+     "color": "#dcdcd8"
+    },
+    {
+     "que": "contador",
+     "x": 78.0,
+     "z": 0.3,
+     "ancho": 0.7,
+     "alto": 0.95,
+     "color": "#dcdcd8"
+    },
+    {
+     "que": "contador",
+     "x": 87.7,
+     "z": 0.3,
+     "ancho": 0.55,
+     "alto": 0.9,
+     "color": "#dcdcd8"
+    }
+   ],
+   "vista": [
+    [
+     81.34,
+     94.08,
+     13.44,
+     111.24,
+     2.29
+    ]
+   ],
+   "linea": [
+    [
+     165.1,
+     -206.21
+    ],
+    [
+     247.41,
+     -250.77
+    ]
+   ]
+  },
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 18.75,
+     "que": "muro",
+     "alto": 2.05,
+     "color": "#e3d2b8",
+     "acabado": "liso"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     20.6,
+     21.42,
+     -5.74,
+     1.585
+    ]
+   ],
+   "linea": [
+    [
+     247.41,
+     -250.77
+    ],
+    [
+     262.0,
+     -239.0
+    ]
+   ]
+  },
+  "H": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 18.8,
+     "que": "muro",
+     "alto": 2.05,
+     "color": "#e3d2b8",
+     "acabado": "liso"
+    }
+   ],
+   "linea": [
+    [
+     271.3,
+     -232.7
+    ],
+    [
+     285.43,
+     -220.29
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#ece1cf",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "#c0a287",
+   "remate": "#d7ae6c"
+  },
+  "petos": "#ece1cf",
+  "viviendas": [
+   {
+    "de": 11.3,
+    "a": 17.3,
+    "tipo": "baja_faldon",
+    "canto": "#d7ae6c",
+    "canto_bajo": "#d7ae6c",
+    "ala_izq": 7.0,
+    "placas": "izq",
+    "antena": true,
+    "toldo": "#e3cbb6",
+    "toldo_x": [
+     17.3,
+     20.1
+    ]
+   },
+   {
+    "de": 20.1,
+    "a": 24.75,
+    "tipo": "duplex_fronton",
+    "eje": 23.8,
+    "canto": "#d7ae6c",
+    "canto_bajo": "#d7ae6c",
+    "toldo": "#e9e0c8",
+    "placas": "ambas",
+    "antena": true,
+    "parabolica": true
+   },
+   {
+    "de": 24.75,
+    "a": 29.4,
+    "tipo": "duplex_fronton",
+    "eje": 28.4,
+    "canto": "#d7ae6c",
+    "canto_bajo": "#d7ae6c",
+    "placas": "izq",
+    "antena": true,
+    "aire": true,
+    "arco_porche": true
+   },
+   {
+    "de": 29.4,
+    "a": 34.0,
+    "tipo": "duplex_fronton",
+    "eje": 33.0,
+    "canto": "#d7ae6c",
+    "canto_bajo": "#d7ae6c",
+    "porche": "cristal_blanco"
+   },
+   {
+    "de": 39.8,
+    "a": 46.1,
+    "tipo": "baja_faldon",
+    "canto": "#d7ae6c",
+    "canto_bajo": "#d7ae6c",
+    "ala_izq": 36.7,
+    "toldo": "#e6dcb4"
+   },
+   {
+    "de": 57.8,
+    "a": 64.0,
+    "tipo": "baja_faldon",
+    "canto": "#d7ae6c",
+    "canto_bajo": "#d7ae6c",
+    "ala_izq": 54.6,
+    "ala_der": 66.7,
+    "placas": "izq",
+    "antena": true,
+    "toldo": "#c98f93",
+    "toldo_x": [
+     54.8,
+     57.6
+    ],
+    "toldo_rayas": "blanco"
+   },
+   {
+    "de": 66.75,
+    "a": 71.4,
+    "tipo": "duplex_fronton",
+    "eje": 69.7,
+    "canto": "#74bbea",
+    "canto_bajo": "#4f8fce",
+    "toldo": "#3f5f86",
+    "antena": true,
+    "toldo_rayas": "blanco"
+   },
+   {
+    "de": 71.4,
+    "a": 76.1,
+    "tipo": "duplex_fronton",
+    "eje": 74.3,
+    "canto": "#d9d3c8",
+    "canto_bajo": "#7a3b3d",
+    "peto": "#dcd8d0",
+    "limatesa": "#8a4a45",
+    "toldo": "#e6dcb4",
+    "termo": true,
+    "antena": true
+   },
+   {
+    "de": 76.1,
+    "a": 80.8,
+    "tipo": "duplex_fronton",
+    "eje": 79.1,
+    "canto": "#d7ae6c",
+    "canto_bajo": "#d7ae6c",
+    "toldo": "#cfc6b8",
+    "antena": true,
+    "parabolica": true
+   },
+   {
+    "de": 83.5,
+    "a": 90.0,
+    "tipo": "baja_faldon",
+    "canto": "#d7ae6c",
+    "canto_bajo": "#d7ae6c",
+    "ala_izq": 80.8,
+    "ala_der": 94.0,
+    "antena": true,
+    "parabolica": true,
+    "toldo": "#cfc4b0"
+   }
+  ]
+ },
+ "nota": "Una hilera entera con la misma obra: murete beis tostado de 1,35 m y, encima, cada casa lo suyo (chapa blanca, celosía de rombos, reja negra, lamas gris oscuro). Detrás se alternan casas bajas de un solo faldón grande y tríos de dúplex con buhardilla y balcón, cada uno con los cantos de su color."
+}

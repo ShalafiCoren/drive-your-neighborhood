@@ -1,0 +1,274 @@
+{
+ "3776203XG9837F": {
+  "seguro": 0.85,
+  "cambio": "igual",
+  "bloque": {
+   "pared": "#e0c075",
+   "bandas": null,
+   "bajo": {
+    "alto": 3.2,
+    "color": "#b99b78",
+    "pilotis": true,
+    "nota": "la planta baja va metida hacia dentro, con pilares de ladrillo pardo; el piso de encima vuela"
+   },
+   "terrazas": {
+    "cada": 13.0,
+    "ancho": 3.4,
+    "fondo": 1.5,
+    "peto": "#e0c075",
+    "alto_peto": 0.5,
+    "barandilla": "#4a3b2e",
+    "faldon": "#efece4",
+    "alto_faldon": 0.55,
+    "metidas": true,
+    "esquina": true,
+    "nota": "una por piso, siempre en la esquina de cada cuerpo y abiertas por dos lados. De abajo arriba: faldon blanco de 55 cm, peto del color de la pared de 50 cm y pasamanos marron. Encima de la ultima, otro faldon blanco"
+   },
+   "tendederos": {
+    "ancho": 3.0,
+    "cada": 13.0,
+    "panel": "#efece4",
+    "alto_panel": 1.0,
+    "celosia": "#d9d5cb",
+    "alto_celosia": 1.4,
+    "nota": "una calle vertical en cada cuerpo: en cada piso, un panel blanco liso arriba y una celosia blanca de cuadritos debajo. Es lo que mas se reconoce de estos pisos, con el color"
+   },
+   "ventanas": {
+    "ancho": 1.4,
+    "alto": 1.25,
+    "marco": "#5a4334",
+    "persiana": "#e7ddcb"
+   },
+   "toldos": null,
+   "remate": "#e0c075"
+  },
+  "nota": "Los pisos amarillos: varios bloques de cuatro y cinco plantas y dos torres de ocho, todos color mostaza claro, con terrazas de esquina de faldon blanco. Cada bloque son cuerpos que se adelantan y se retrasan un par de metros. En las torres de ocho, dos de las caras son lisas, sin una sola ventana, y las terrazas van una encima de otra en la esquina. Remate plano con un filo fino oscuro y antenas. Delante, un murete rosado bajo con barandilla crema y una valla de aros verdes en el bordillo.",
+  "cosas_delante": [
+   {
+    "que": "murete",
+    "alto": 0.8,
+    "color": "#c3a478",
+    "encima": {
+     "que": "barandilla",
+     "alto": 0.9,
+     "color": "#e0d8c0"
+    }
+   }
+  ]
+ },
+ "3673602XG9837D": {
+  "seguro": 0.8,
+  "cambio": "igual",
+  "bloque": {
+   "pared": "#bfa683",
+   "material": "ladrillo",
+   "bandas": null,
+   "bajo": {
+    "alto": 3.0,
+    "color": "#8a7a66",
+    "pilotis": true,
+    "nota": "abierta de lado a lado: se ve a traves, entre pilares; dentro, paredes ocre anaranjado (#b8814f)"
+   },
+   "terrazas": {
+    "cada": 17.0,
+    "ancho": 4.5,
+    "fondo": 1.6,
+    "peto": "barandilla",
+    "color_barandilla": "#4a3f38",
+    "metidas": true
+   },
+   "celosias": {
+    "cada": 17.0,
+    "ancho": 5.0,
+    "alto": 1.2,
+    "color": "#cfc6b8",
+    "nota": "una franja tumbada de celosia de cuadritos por piso, una encima de otra"
+   },
+   "ventanas": {
+    "ancho": 1.15,
+    "alto": 1.5,
+    "marco": "#6a5a4a",
+    "persiana": "#ece8e0",
+    "cajon": {
+     "alto": 0.95,
+     "vuelo": 0.35,
+     "nota": "debajo de cada ventana sobresale un cajon del mismo ladrillo; van en dos filas de arriba abajo, a 2 m una de otra, y arriba del todo asoman 60 cm por encima del remate, como almenas"
+    }
+   },
+   "toldos": null,
+   "remate": "#bfa683"
+  },
+  "nota": "Bloque largo de ladrillo visto color arena, de cuatro plantas, con una torre de siete en la punta del este. Se reconoce por los cajones de ladrillo debajo de las ventanas, que suben como costillas y acaban en almenas, y por los bajos abiertos con pilares. Delante, un seto bajo y oscuro cortado a escuadra y una palmera datilera ancha."
+ },
+ "3970101XG9837B": {
+  "seguro": 0.9,
+  "cambio": "igual",
+  "bloque": {
+   "pared": "#ead6b7",
+   "acabado": "liso",
+   "bandas": null,
+   "piso": 2.75,
+   "bajo": {
+    "alto": 2.75,
+    "color": "#ead6b7",
+    "pilotis": false,
+    "nota": "en la planta baja la primera terraza es una terraza cuadrada con barandilla crema; se sube por una escalera"
+   },
+   "terrazas": {
+    "forma": "redonda",
+    "sitios": [
+     {
+      "linea": [
+       [
+        811.17,
+        -1153.18
+       ],
+       [
+        812.1,
+        -1158.55
+       ]
+      ],
+      "fondo": 3.2
+     },
+     {
+      "linea": [
+       [
+        819.9,
+        -1156.9
+       ],
+       [
+        821.0,
+        -1161.6
+       ]
+      ],
+      "fondo": 3.2
+     },
+     {
+      "linea": [
+       [
+        812.66,
+        -1175.95
+       ],
+       [
+        816.6,
+        -1173.24
+       ]
+      ],
+      "fondo": 2.8
+     },
+     {
+      "linea": [
+       [
+        803.09,
+        -1172.93
+       ],
+       [
+        807.63,
+        -1169.6
+       ]
+      ],
+      "fondo": 2.9
+     }
+    ],
+    "peto": "#f0dfc4",
+    "alto_peto": 0.45,
+    "barandilla": "#f1efe9",
+    "alto_barandilla": 0.55,
+    "panza": "#d9b98c",
+    "cerradas": 0.5,
+    "color_cierre": "#f1efe9",
+    "color_cristal": "#4a5560",
+    "toldos": 0.08,
+    "color_toldo": "#f4f3f0",
+    "nota": "cuatro columnas de balcones de media luna, uno por piso y uno encima de otro, una en la punta de cada ala. La linea va por la pared, de izquierda a derecha mirando desde fuera; el fondo es lo que vuela en el centro. De abajo arriba: canto y peto lisos de 45 cm del color de la pared y 55 cm de barandilla blanca de barrotes. La mitad estan cerrados con cristalera de marco blanco. Encima del ultimo va otra losa redonda, como visera. Es lo que mas se reconoce de la torre"
+   },
+   "celosia_vertical": {
+    "linea": [
+     [
+      815.62,
+      -1167.98
+     ],
+     [
+      816.58,
+      -1166.49
+     ],
+     [
+      816.72,
+      -1165.01
+     ]
+    ],
+    "de": 2.75,
+    "a": 51.5,
+    "color": "#cdbd9f",
+    "hueco": 0.25,
+    "nota": "la caja de la escalera: una sola celosia de piezas pequenas, de arriba abajo, metida en el rincon"
+   },
+   "ventanas": {
+    "ancho": 1.0,
+    "alto": 1.1,
+    "marco": "#f1efe9",
+    "persiana": "#f4f3f0",
+    "sitios": [
+     [
+      817.4,
+      -1172.7
+     ],
+     [
+      809.3,
+      -1171.7
+     ]
+    ],
+    "nota": "una por piso en cada sitio, con la persiana blanca casi siempre bajada del todo. En el resto de la pared, ninguna"
+   },
+   "ciegas": [
+    [
+     [
+      816.72,
+      -1165.01
+     ],
+     [
+      821.45,
+      -1164.65
+     ]
+    ],
+    [
+     [
+      818.95,
+      -1171.63
+     ],
+     [
+      815.62,
+      -1167.98
+     ]
+    ]
+   ],
+   "toldos": null,
+   "remate": "#ead6b7",
+   "azotea": "#bd9984",
+   "caseton": {
+    "poligono": [
+     [
+      806.1,
+      -1161.2
+     ],
+     [
+      813.9,
+      -1162.6
+     ],
+     [
+      812.6,
+      -1166.4
+     ],
+     [
+      806.6,
+      -1163.6
+     ]
+    ],
+    "alto": 3.0,
+    "color": "#ead6b7",
+    "techo": "#847d7a"
+   }
+  },
+  "nota": "La torre de 19 plantas, crema, la mas alta de la zona: se ve desde medio barrio. La planta es una X de cuatro alas y en la punta de cada una sube una columna de balcones redondos. A su lado del paseo hay una plaza de losas crema con juntas marcadas, tres bancos, un muro blanco bajo en curva en la esquina y una palmera datilera alta delante."
+ }
+}

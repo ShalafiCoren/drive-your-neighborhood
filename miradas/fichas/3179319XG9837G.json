@@ -1,0 +1,153 @@
+{
+ "id": "3179319XG9837G",
+ "calle": "(sin nombre)",
+ "seguro": 0.88,
+ "cambio": "reformada",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.3,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "#ece4d8",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 0.3,
+     "a": 2.05,
+     "que": "muro",
+     "alto": 1.92,
+     "base": {
+      "alto": 1.27,
+      "color": "#c2a888",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "balaustrada",
+      "alto": 0.58,
+      "color": "#dcb58a"
+     }
+    },
+    {
+     "de": 2.05,
+     "a": 2.5,
+     "que": "pilar",
+     "alto": 2.45,
+     "color": "#ece4d8",
+     "acabado": "liso"
+    },
+    {
+     "de": 2.5,
+     "a": 3.2,
+     "que": "puerta",
+     "alto": 2.15,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.35,
+     "arco": true,
+     "adorno": true,
+     "portada": {
+      "alto": 2.6,
+      "color": "#ece4d8",
+      "forma": "recta",
+      "tejadillo": "teja_rojiza"
+     }
+    },
+    {
+     "de": 3.2,
+     "a": 3.65,
+     "que": "pilar",
+     "alto": 2.45,
+     "color": "#ece4d8",
+     "acabado": "liso"
+    },
+    {
+     "de": 3.65,
+     "a": 5.75,
+     "que": "muro",
+     "alto": 1.92,
+     "base": {
+      "alto": 1.27,
+      "color": "#c2a888",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "balaustrada",
+      "alto": 0.58,
+      "color": "#dcb58a"
+     }
+    },
+    {
+     "de": 5.75,
+     "a": 5.95,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "#ece4d8",
+     "acabado": "liso",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 3.4,
+     "ancho": 1.6,
+     "z0": 1.4,
+     "z1": 2.4,
+     "fondo": 2.0,
+     "follaje": "#6a7a30"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.55,
+     "z": 0.12,
+     "ancho": 0.65,
+     "alto": 0.9,
+     "color": "#7c6046"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     1.95,
+     2.65,
+     2.64,
+     2.155
+    ],
+    [
+     2.0,
+     6.95,
+     2.65,
+     2.64,
+     2.155
+    ]
+   ],
+   "linea": [
+    [
+     -44.0,
+     -283.55
+    ],
+    [
+     -40.6,
+     -278.65
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#ece4d8",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Zócalo de travertino con manchas ocres, balaustres de color piedra y una portada blanca con tejadillo de teja; la puerta es de forja negra en arco."
+}

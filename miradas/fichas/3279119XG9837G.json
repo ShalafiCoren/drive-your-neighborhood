@@ -1,0 +1,87 @@
+{
+ "id": "3279119XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.9,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.6,
+     "que": "muro",
+     "alto": 2.2,
+     "color": "blanco",
+     "acabado": "liso",
+     "panel": {
+      "z0": 1.88,
+      "z1": 2.12,
+      "color": "#8d8277"
+     },
+     "zocalo": {
+      "alto": 0.15,
+      "color": "#8d6c55",
+      "acabado": "aplacado"
+     }
+    },
+    {
+     "de": 2.6,
+     "a": 5.2,
+     "que": "cochera",
+     "alto": 2.15,
+     "color": "blanco",
+     "hoja": "lamas",
+     "hojas": 2
+    },
+    {
+     "de": 5.2,
+     "a": 6.4,
+     "que": "muro",
+     "alto": 2.2,
+     "color": "blanco",
+     "acabado": "liso",
+     "panel": {
+      "z0": 1.88,
+      "z1": 2.12,
+      "color": "#8d8277"
+     },
+     "zocalo": {
+      "alto": 0.15,
+      "color": "#8d6c55",
+      "acabado": "aplacado"
+     }
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 1.0,
+     "z": 0.3,
+     "ancho": 0.8,
+     "alto": 0.95,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.8,
+     5.1,
+     6.42,
+     2.05
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_roja",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Tapia blanca nueva y lisa con una franja marrón grisácea en el remate y cancela blanca de lamas anchas."
+}

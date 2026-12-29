@@ -1,0 +1,140 @@
+{
+ "id": "3376301XG9837E",
+ "calle": "Calle Islas Tabarca",
+ "seguro": 0.8,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 84.07,
+     "que": "hueco"
+    }
+   ]
+  },
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 58.22,
+     "que": "hueco"
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbusto",
+     "mapa": [
+      202.9,
+      -540.5
+     ],
+     "x": 0,
+     "ancho": 5.0,
+     "z0": 0,
+     "z1": 0.95,
+     "follaje": "#66703f",
+     "denso": 0.7
+    },
+    {
+     "que": "arbusto",
+     "mapa": [
+      208.5,
+      -540.5
+     ],
+     "x": 0,
+     "ancho": 7.0,
+     "z0": 0,
+     "z1": 0.9,
+     "follaje": "#6d6b48",
+     "denso": 0.5
+    },
+    {
+     "que": "arbusto",
+     "mapa": [
+      207.3,
+      -548.0
+     ],
+     "x": 0,
+     "ancho": 8.0,
+     "z0": 0,
+     "z1": 0.9,
+     "follaje": "#6d6b48",
+     "denso": 0.5
+    },
+    {
+     "que": "arbusto",
+     "mapa": [
+      226.5,
+      -490.0
+     ],
+     "x": 0,
+     "ancho": 7.0,
+     "z0": 0,
+     "z1": 3.4,
+     "follaje": "#4f5a35"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     4.25,
+     6.57,
+     -0.33,
+     2.24
+    ],
+    [
+     23.7,
+     34.25,
+     6.8,
+     29.65,
+     2.4
+    ]
+   ]
+  },
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 19.85,
+     "que": "hueco"
+    }
+   ]
+  },
+  "D": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 8.51,
+     "que": "hueco"
+    }
+   ]
+  },
+  "E": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 5.83,
+     "que": "hueco"
+    }
+   ]
+  },
+  "F": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 4.38,
+     "que": "hueco"
+    }
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "plana",
+   "pretil": 0.5
+  }
+ },
+ "nota": "Solar abierto, sin valla: tierra rojiza con huellas de ruedas, montones de escombro y matas verdes y secas en el borde. Deja ver de lejos las casas blancas nuevas del otro lado."
+}

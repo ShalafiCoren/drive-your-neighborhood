@@ -1,0 +1,177 @@
+{
+ "id": "3178630XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.85,
+ "cambio": "retocada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.13,
+     "que": "pilar",
+     "alto": 1.0,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 0.13,
+     "a": 0.79,
+     "que": "puerta",
+     "alto": 0.9,
+     "color": "blanco",
+     "hoja": "chapa"
+    },
+    {
+     "de": 0.79,
+     "a": 2.44,
+     "que": "muro",
+     "alto": 1.1,
+     "base": {
+      "alto": 0.5,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 2.44,
+     "a": 2.94,
+     "que": "pilar",
+     "alto": 1.13,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 2.94,
+     "a": 3.76,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.62
+    },
+    {
+     "de": 3.76,
+     "a": 4.24,
+     "que": "pilar",
+     "alto": 1.13,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 4.24,
+     "a": 5.94,
+     "que": "muro",
+     "alto": 1.1,
+     "base": {
+      "alto": 0.5,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "hiedra",
+     "x": -0.1,
+     "ancho": 3.04,
+     "z0": 0.15,
+     "z1": 2.6,
+     "fondo": 0.05,
+     "denso": 1.0,
+     "follaje": "#9aa04a"
+    },
+    {
+     "que": "arbusto",
+     "x": 3.09,
+     "ancho": 1.95,
+     "z0": 1.7,
+     "z1": 2.7,
+     "fondo": 0.8,
+     "follaje": "#6f9440"
+    },
+    {
+     "que": "buganvilla",
+     "x": 3.79,
+     "ancho": 2.31,
+     "z0": 0.0,
+     "z1": 1.2,
+     "fondo": 0.05,
+     "flor": "fucsia",
+     "flores": 0.55,
+     "follaje": "#5d5436",
+     "denso": 0.95
+    },
+    {
+     "que": "buganvilla",
+     "x": 3.79,
+     "ancho": 2.31,
+     "z0": 1.1,
+     "z1": 2.2,
+     "fondo": 0.05,
+     "flor": "fucsia",
+     "flores": 0.08,
+     "follaje": "#5d5436",
+     "denso": 0.95
+    },
+    {
+     "que": "arbol",
+     "x": 1.64,
+     "ancho": 1.1,
+     "z0": 2.6,
+     "z1": 4.0,
+     "fondo": 1.0,
+     "denso": 0.3
+    }
+   ],
+   "vista": [
+    [
+     0.34,
+     1.77,
+     6.12,
+     2.92
+    ],
+    [
+     1.78,
+     5.69,
+     6.12,
+     2.92
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "chimeneas": [
+   {
+    "x": 1.94,
+    "z1": 3.05,
+    "ancho": 0.15,
+    "color": "blanco",
+    "fondo": 5.0
+   }
+  ],
+  "antenas": [
+   {
+    "x": 3.19,
+    "z1": 4.5
+   }
+  ],
+  "color": "crema",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "La tapia casi no se ve: a la izquierda la cubre hiedra verde amarilla hasta el suelo y a la derecha una buganvilla, cuajada de fucsia en la mitad de abajo y parda arriba."
+}

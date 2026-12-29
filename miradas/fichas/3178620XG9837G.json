@@ -1,0 +1,132 @@
+{
+ "id": "3178620XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.88,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.3,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#bfa48c",
+     "acabado": "lajas",
+     "remate": "plano"
+    },
+    {
+     "de": 0.3,
+     "a": 1.85,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 0.5,
+      "color": "#bfa48c",
+      "acabado": "lajas"
+     },
+     "encima": {
+      "que": "canizo",
+      "color": "#9e8066"
+     }
+    },
+    {
+     "de": 1.85,
+     "a": 2.35,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "#bfa48c",
+     "acabado": "lajas"
+    },
+    {
+     "de": 2.35,
+     "a": 3.15,
+     "que": "puerta",
+     "alto": 2.2,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.35,
+     "adorno": true,
+     "portada": {
+      "alto": 2.55,
+      "color": "#bfa48c",
+      "forma": "recta",
+      "tejadillo": "teja_rojiza"
+     }
+    },
+    {
+     "de": 3.15,
+     "a": 3.7,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "#bfa48c",
+     "acabado": "lajas"
+    },
+    {
+     "de": 3.7,
+     "a": 5.75,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 0.5,
+      "color": "#bfa48c",
+      "acabado": "lajas"
+     },
+     "encima": {
+      "que": "canizo",
+      "color": "#9e8066"
+     }
+    },
+    {
+     "de": 5.75,
+     "a": 6.0,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#bfa48c",
+     "acabado": "lajas",
+     "remate": "plano"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 4.9,
+     "z": 0.1,
+     "ancho": 0.4,
+     "alto": 0.3,
+     "color": "#a9a7a2"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.0,
+     5.38,
+     6.25,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     91.13,
+     -349.63
+    ],
+    [
+     86.12,
+     -346.32
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#e3cfa2",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Tapia de tiras finas de piedra tostada, con cañizo detrás de los barrotes y la puerta bajo un tejadillo."
+}

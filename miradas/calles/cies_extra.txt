@@ -1,0 +1,57 @@
+#h calle=Calle_Islas_Cíes trozo=de_la_avenida_a_Majadahonda seguro=.85 de=vista_de_la_calle
+#l P 162.2,-336.5;204.4,-268.6 0 0
+#l S 3279102:B 0 0
+#l T 3277512:B 0 -.8
+#p acera lado=este ancho=2.25 material=baldosa_tacos baldosa=.2 color=#b7b8b1
+#p bordillo ancho=.15 alto=.13 pieza=.5 color=#a6a49c
+#p aparcamiento ancho=1.8 color=#a39f99 nota=en_línea
+#p raya_aparcar ancho=.1 trazo=.7 hueco=.75 color=#d9d7d0
+#p carril ancho=3.1 color=#9b9b9a nota=asfalto_viejo_gris_claro_con_grietas_finas_de_lado_a_lado
+#p raya_eje ancho=.1 trazo=2.6 hueco=3.5 color=#d9d7d0
+#p carril ancho=3.1 color=#9b9b9a
+#p raya_aparcar ancho=.1 trazo=.7 hueco=.75 color=#d9d7d0
+#p aparcamiento ancho=2.0 color=#a39f99
+#p bordillo ancho=.15 alto=.13 pieza=.5 color=#a6a49c
+#p acera lado=pinar ancho=2.5 material=baldosa_tacos baldosa=.2 color=#c0c1bc
+#p pinar nota=sin_valla:_de_la_acera_se_pasa_a_la_tierra_parda_con_pinocha,_calvas_claras_y_matas_sueltas
+#c farolas cada 21 m, todas en la acera de las casas, junto al bordillo
+farola 3378517:B 14.0 2.05 alto=8 nota=columna_recta_gris_con_luminaria_corta_hacia_la_calzada
+farola 3378516:A 13.9 2.1 alto=8
+farola 3378515:B 14.9 2.2 alto=8
+farola T 15.7 2.95 alto=8
+farola 3277511:A 17.5 1.95 alto=8
+farola 3277510:A 18.1 2.25 alto=8
+poste 3378516:A 8.9 .3 alto=6.6 nota=de_madera,_pegado_a_la_tapia
+poste T -2.2 1.6 alto=6.6 nota=de_madera_oscura,_en_la_esquina;_de_él_salen_seis_cables_en_abanico
+poste 3277511:A 7.9 1.05 alto=6.4 nota=de_madera_clara
+cable 3277511:A 4.1,1.1,.05;7.8,1.05,6.0 color=#8a8f92 hebras=1 tubo=2.3 nota=viento_del_poste:_los_dos_primeros_metros_y_pico_van_dentro_de_un_tubo_gris
+cable 3277511:A 7.9,1.05,6.2;-22.8,.8,6.2 color=#2b2b2b hebras=4
+cable T -2.2,1.6,6.3;-10.9,.3,6.3 color=#2b2b2b hebras=4 seguro=.6
+#c contenedores en la banda de aparcar, junto al solar
+contenedor S 7.5 3.2 alto=1.65 ancho=1.75 fondo=1.2 color=#6a7076 color_tapa=#4e7f58 nota=grande,_de_carga_lateral,_tapa_verde_abombada,_con_dos_bandas_rojas_y_blancas
+contenedor S 9.8 3.2 alto=1.65 ancho=1.75 fondo=1.2 color=#8d959d color_tapa=#4f8fc9 nota=igual,_con_la_tapa_azul
+#c rayas de aparcar
+raya_aparcar 3378517:B .7:21 d=4.1 ancho=.1 trazo=.7 hueco=.75 color=#d9d7d0
+raya_aparcar 3378516:A 0:19.8 d=4.6 ancho=.1 trazo=.7 hueco=.75 color=#d9d7d0
+raya_aparcar 3378515:B 0:15.7 d=4.75 ancho=.1 trazo=.7 hueco=.75 color=#d9d7d0
+raya_aparcar T 0:24 d=5.2 ancho=.1 trazo=.7 hueco=.75 color=#d9d7d0
+raya_aparcar 3277511:A 0:23.5 d=4.4 ancho=.1 trazo=.7 hueco=.75 color=#d9d7d0
+raya_aparcar S 11:39 d=4.75 ancho=.1 trazo=.7 hueco=.75 color=#d9d7d0
+raya_aparcar P 0:76 d=5.1 ancho=.1 trazo=.7 hueco=.75 color=#d9d7d0
+#c vados y baldosa de botones
+adoquin 3378517:B 16.4:21.2 color=#b9bab4 nota=vado:_hormigón_liso,_el_bordillo_baja_a_ras_y_sale_medio_metro
+baldosa 3378516:A poli 19.3,0;21.7,0;21.7,1.6;19.3,1.6 color=#b8998f pieza=.2 nota=baldosa_rosada_de_botones_delante_de_la_cochera
+#c tapas
+arqueta 3378517:B 4.75 2.05 lado=.34 color=#8d6a5a
+arqueta 3378517:B 14.8 1.95 lado=.38 color=#8d6a5a
+arqueta 3378515:B 15.7 2.15 lado=.38 color=#9a5f4a
+arqueta T 16.5 1.2 lado=.38 color=#9a7a68
+arqueta T 16.4 2.85 lado=.38 color=#a08a7a
+tapa T -.4 1.4 r=.28 color=#6d4a3c
+arqueta 3277511:A 18.4 1.75 lado=.38 color=#8d6a5a
+arqueta 3277510:A 18.7 2.2 lado=.38 color=#9a6a58
+arqueta 3277510:A 16.8 3.5 lado=.8 color=#8a8d8c nota=tapa_cuadrada_de_hormigón_en_la_calzada
+parche 3277510:A poli .5,3.35;3.3,3.35;3.3,3.8;.5,3.8 color=#c9c7c0 nota=resto_de_pintura_blanca
+#c coches
+coche 3378516:A 11.4 3.4 forma=compacto color=#b9bec6 en=fila
+coche T 6.8 3.9 forma=compacto color=#25355a en=fila

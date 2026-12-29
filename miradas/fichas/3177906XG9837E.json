@@ -1,0 +1,141 @@
+{
+ "id": "3177906XG9837E",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.14,
+     "a": 0.39,
+     "que": "pilar",
+     "alto": 2.3,
+     "color": "#6e676a",
+     "acabado": "azulejo",
+     "tejadillo": "#e3a084"
+    },
+    {
+     "de": 0.39,
+     "a": 1.89,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 0.82,
+      "color": "#6e676a",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco",
+      "vertical": true
+     },
+     "tejadillo": "#e3a084"
+    },
+    {
+     "de": 1.89,
+     "a": 2.39,
+     "que": "muro",
+     "alto": 2.3,
+     "color": "#6e676a",
+     "acabado": "azulejo",
+     "tejadillo": "#e3a084"
+    },
+    {
+     "de": 2.39,
+     "a": 3.19,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "blanco",
+     "hoja": "lamas",
+     "vertical": true,
+     "portada": {
+      "alto": 2.3,
+      "color": "#d8ccbc",
+      "forma": "recta",
+      "tejadillo": "#e3a084"
+     }
+    },
+    {
+     "de": 3.19,
+     "a": 3.65,
+     "que": "muro",
+     "alto": 2.3,
+     "color": "#6e676a",
+     "acabado": "azulejo",
+     "tejadillo": "#e3a084"
+    },
+    {
+     "de": 3.65,
+     "a": 5.89,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 0.82,
+      "color": "#6e676a",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco",
+      "vertical": true
+     },
+     "tejadillo": "#e3a084"
+    },
+    {
+     "de": 5.89,
+     "a": 6.57,
+     "que": "muro",
+     "alto": 2.3,
+     "color": "#6e676a",
+     "acabado": "azulejo",
+     "tejadillo": "#e3a084"
+    },
+    {
+     "de": 6.57,
+     "a": 8.71,
+     "que": "cochera",
+     "alto": 2.0,
+     "color": "blanco",
+     "hoja": "lamas",
+     "vertical": true,
+     "portada": {
+      "alto": 2.3,
+      "color": "#d8ccbc",
+      "forma": "recta",
+      "tejadillo": "#e3a084"
+     }
+    },
+    {
+     "de": 8.71,
+     "a": 9.15,
+     "que": "muro",
+     "alto": 2.3,
+     "color": "#6e676a",
+     "acabado": "azulejo",
+     "tejadillo": "#e3a084"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     9.85,
+     9.35,
+     -5.78,
+     2.08
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "#b9a692"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Toda la tapia va chapada en azulejo jaspeado gris pizarra, con la puerta, los dos huecos y el portón cerrados con lamas blancas de pie. Por encima corre de punta a punta un tejadillo de teja naranja sobre una viga clara, y sigue igual por la casa de al lado. Vista de lado, desde la parada 004."
+}

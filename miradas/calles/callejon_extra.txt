@@ -1,0 +1,33 @@
+#h calle=(sin_nombre) trozo=de_Móstoles_a_Majadahonda seguro=.85 de=vista_de_la_calle
+#l O -64.2,-311.75;-26.8,-259.35 0 0
+#l E -27.2,-274.7;-49.6,-306.0 0 -.65
+#p acera lado=oeste ancho=1.05 material=baldosa_tacos baldosa=.2 color=#b4b1a8
+#p bordillo ancho=.15 alto=.13 pieza=.5 color=#a9a298
+#p raya_amarilla ancho=.1 color=#cdab68 nota=a_medio_metro_del_bordillo
+#p carril ancho=3.3 color=#8f8e8c
+#p raya_aparcar ancho=.1 trazo=.8 hueco=.75 color=#d9d7d0
+#p aparcamiento ancho=2.0 color=#8f8e8c nota=en_línea
+#p bordillo ancho=.15 alto=.13 pieza=.5 color=#a9a298
+#p acera lado=este ancho=1.2 material=baldosa_tacos baldosa=.2 color=#b4b1a8
+farola O 10.1 .5 alto=8
+farola E 1.2 1.45 alto=8
+farola E 17.5 1.5 alto=8
+poste O 14.7 .35 alto=6.6 nota=de_madera
+poste O 45.7 .4 alto=6.6 nota=de_madera,_con_la_base_pelada
+cable O 14.7,.35,6.2;45.7,.4,6.2 color=#2b2b2b hebras=3
+raya_amarilla O 5.5:61.0 d=1.65 ancho=.1 color=#cdab68
+raya_aparcar E 17:40 d=4.05 ancho=.1 trazo=.8 hueco=.75 color=#d9d7d0
+cebreado E poli -.3,2.05;4.2,2.05;1.9,3.35;.3,2.6 color=#d9d7d0 banda=.5 nota=sigue_la_isleta_pintada_de_la_esquina_de_Móstoles
+parche O poli -.5,1.3;6.0,1.4;6.0,3.4;3.6,4.6;-.5,4.6 color=#8b8984 nota=asfalto_levantado:_grava_suelta_con_pegotes_de_mortero_claro_(#c6c1b6)
+parche O poli 10.0,1.4;10.4,1.4;11.1,5.0;10.6,5.0 color=#a8a49b nota=zanja_de_mortero_de_lado_a_lado
+arqueta O 9.0 .75 lado=.38 color=#8d5a48
+arqueta O 10.5 .4 lado=.34 color=#4c403a
+arqueta O 34.4 .55 lado=.36 color=#2e2d2c
+arqueta O 43.9 .55 lado=.38 color=#a08a7c
+arqueta O 51.6 .3 lado=.38 color=#8d5a48
+arqueta O 57.9 .5 lado=.34 color=#9a6a55
+arqueta E 1.7 1.4 lado=.4 color=#7a4e3c
+arqueta E 18.4 1.6 lado=.38 color=#7a4e3c
+tapa O 56.7 1.7 r=.32 color=#7a6f62
+coche E 24.5 2.95 forma=compacto color=#eceef0 en=fila
+coche E 33.2 2.95 forma=ranchera color=#dfe4ea en=fila

@@ -1,0 +1,171 @@
+{
+ "id": "3178618XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.6,
+     "que": "pilar",
+     "alto": 2.4,
+     "color": "#ab9e8b",
+     "acabado": "piedra",
+     "remate": "plano"
+    },
+    {
+     "de": 0.6,
+     "a": 2.5,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 0.65,
+      "color": "#ab9e8b",
+      "acabado": "piedra"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.5,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "negro"
+      }
+     ]
+    },
+    {
+     "de": 2.5,
+     "a": 3.0,
+     "que": "pilar",
+     "alto": 2.6,
+     "color": "#ab9e8b",
+     "acabado": "piedra"
+    },
+    {
+     "de": 3.0,
+     "a": 3.7,
+     "que": "puerta",
+     "alto": 2.1,
+     "color": "#3d4144",
+     "hoja": "barrotes",
+     "portada": {
+      "alto": 2.65,
+      "color": "#ab9e8b",
+      "forma": "arco",
+      "tejadillo": "teja_rojiza"
+     }
+    },
+    {
+     "de": 3.7,
+     "a": 4.2,
+     "que": "pilar",
+     "alto": 2.6,
+     "color": "#ab9e8b",
+     "acabado": "piedra"
+    },
+    {
+     "de": 4.2,
+     "a": 5.6,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 0.65,
+      "color": "#ab9e8b",
+      "acabado": "piedra"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.5,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "negro"
+      }
+     ]
+    },
+    {
+     "de": 5.6,
+     "a": 6.05,
+     "que": "pilar",
+     "alto": 2.4,
+     "color": "#ab9e8b",
+     "acabado": "piedra",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbusto",
+     "x": 0.8,
+     "ancho": 0.9,
+     "z0": 1.2,
+     "z1": 2.5,
+     "fondo": 0.8,
+     "follaje": "#6b4a40"
+    },
+    {
+     "que": "naranjo",
+     "x": 1.7,
+     "ancho": 0.9,
+     "z0": 1.2,
+     "z1": 2.2,
+     "fondo": 1.0,
+     "fruta": 0.3,
+     "follaje": "#7a8a34"
+    },
+    {
+     "que": "ficus",
+     "x": 3.1,
+     "ancho": 1.9,
+     "z0": 1.2,
+     "z1": 3.5,
+     "fondo": 1.0,
+     "follaje": "#83953a"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     2.7,
+     5.26,
+     3.45,
+     2.08
+    ],
+    [
+     2.75,
+     7.05,
+     5.26,
+     3.45,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     76.13,
+     -339.66
+    ],
+    [
+     71.05,
+     -336.3
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Tapia de sillares de piedra gris y ocre, con portada en arco de ladrillo y tejadillo."
+}

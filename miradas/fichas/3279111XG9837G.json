@@ -1,0 +1,139 @@
+{
+ "id": "3279111XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.7,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 1.15,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#456f61",
+      "dibujo": "rombos"
+     }
+    },
+    {
+     "de": 2.7,
+     "a": 3.25,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "tejadillo"
+    },
+    {
+     "de": 3.25,
+     "a": 4.05,
+     "que": "puerta",
+     "alto": 2.15,
+     "color": "#2d2927",
+     "hoja": "chapa"
+    },
+    {
+     "de": 4.05,
+     "a": 4.6,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "tejadillo"
+    },
+    {
+     "de": 4.6,
+     "a": 5.8,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 1.15,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#456f61",
+      "dibujo": "rombos"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "cardon",
+     "x": 3.4,
+     "ancho": 1.7,
+     "z0": 2.4,
+     "z1": 4.95,
+     "fondo": 2.4,
+     "follaje": "#7d8a68"
+    },
+    {
+     "que": "arbusto",
+     "x": 1.9,
+     "ancho": 2.0,
+     "z0": 2.2,
+     "z1": 3.5,
+     "fondo": 1.6,
+     "follaje": "#5d6e35"
+    },
+    {
+     "que": "arbusto",
+     "x": 4.9,
+     "ancho": 1.7,
+     "z0": 2.2,
+     "z1": 3.5,
+     "fondo": 1.8,
+     "follaje": "#75803f"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.65,
+     "z": 0.1,
+     "ancho": 0.75,
+     "alto": 1.05,
+     "color": "#c2c4c6"
+    },
+    {
+     "que": "escalon",
+     "x": 3.25,
+     "z": 0.0,
+     "ancho": 0.8,
+     "alto": 0.18,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.7,
+     7.26,
+     0.39,
+     2.08
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#eadfca",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Tapia blanca con chapa verde y adornos blancos en la reja; pilares con sombrerete de teja, puerta marrón muy oscura y, detrás, un cactus candelabro altísimo que se ve desde toda la calle."
+}

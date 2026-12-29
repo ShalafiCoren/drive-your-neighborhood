@@ -1,0 +1,159 @@
+{
+ "id": "3178612XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.92,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.45,
+     "que": "muro",
+     "alto": 2.6,
+     "color": "#e3d6bf",
+     "acabado": "aplacado",
+     "tejadillo": "teja_clara"
+    },
+    {
+     "de": 0.45,
+     "a": 1.75,
+     "que": "muro",
+     "alto": 2.6,
+     "base": {
+      "alto": 1.35,
+      "color": "#e3d6bf",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "blanco",
+      "dibujo": "rombos"
+     },
+     "tejadillo": "teja_clara"
+    },
+    {
+     "de": 1.75,
+     "a": 2.15,
+     "que": "muro",
+     "alto": 2.6,
+     "color": "#e3d6bf",
+     "acabado": "aplacado",
+     "tejadillo": "teja_clara"
+    },
+    {
+     "de": 2.15,
+     "a": 2.95,
+     "que": "puerta",
+     "alto": 2.4,
+     "color": "negro",
+     "hoja": "barrotes",
+     "forro": "blanco",
+     "portada": {
+      "alto": 2.6,
+      "color": "#e3d6bf",
+      "forma": "recta",
+      "tejadillo": "teja_clara"
+     }
+    },
+    {
+     "de": 2.95,
+     "a": 3.45,
+     "que": "muro",
+     "alto": 2.6,
+     "color": "#e3d6bf",
+     "acabado": "aplacado",
+     "tejadillo": "teja_clara"
+    },
+    {
+     "de": 3.45,
+     "a": 4.95,
+     "que": "muro",
+     "alto": 2.6,
+     "base": {
+      "alto": 1.35,
+      "color": "#e3d6bf",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "blanco",
+      "dibujo": "rombos"
+     },
+     "tejadillo": "teja_clara"
+    },
+    {
+     "de": 4.95,
+     "a": 5.4,
+     "que": "muro",
+     "alto": 2.6,
+     "color": "#e3d6bf",
+     "acabado": "aplacado",
+     "tejadillo": "teja_clara"
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 0.4,
+     "ancho": 1.4,
+     "z0": 1.5,
+     "z1": 3.4,
+     "fondo": 1.5,
+     "follaje": "#8c9a34"
+    },
+    {
+     "que": "naranjo",
+     "x": 3.4,
+     "ancho": 1.6,
+     "z0": 1.9,
+     "z1": 2.4,
+     "fondo": 1.5,
+     "follaje": "#8c9a34"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.3,
+     "z": 0.15,
+     "ancho": 0.65,
+     "alto": 1.05,
+     "color": "#526876"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.4,
+     5.8,
+     -0.74,
+     2.21
+    ]
+   ],
+   "linea": [
+    [
+     43.17,
+     -317.94
+    ],
+    [
+     38.65,
+     -314.95
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Muro alto de mármol crema con tejadillo de teja y dos ventanas de reja negra con celosía blanca detrás."
+}

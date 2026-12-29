@@ -1,0 +1,131 @@
+{
+ "id": "3279105XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 1.5,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 0.5,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": [
+      {
+       "que": "balaustrada",
+       "alto": 0.7,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "blanco",
+       "forro": "#4a8a8f"
+      }
+     ]
+    },
+    {
+     "de": 1.5,
+     "a": 2.0,
+     "que": "pilar",
+     "alto": 1.4,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 2.0,
+     "a": 3.1,
+     "que": "puerta",
+     "alto": 2.45,
+     "color": "blanco",
+     "hoja": "barrotes",
+     "forro": "#4f8f7a",
+     "arco": true,
+     "adorno": true
+    },
+    {
+     "de": 3.1,
+     "a": 3.55,
+     "que": "pilar",
+     "alto": 1.4,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 3.55,
+     "a": 5.85,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 0.5,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": [
+      {
+       "que": "balaustrada",
+       "alto": 0.7,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "blanco",
+       "forro": "#4a8a8f"
+      }
+     ]
+    }
+   ],
+   "verde": [
+    {
+     "que": "buganvilla",
+     "x": 0.1,
+     "ancho": 5.0,
+     "z0": 1.9,
+     "z1": 4.5,
+     "fondo": 0.8,
+     "flor": "fucsia",
+     "flores": 0.12,
+     "follaje": "#7a6a5c",
+     "seca": true
+    },
+    {
+     "que": "limonero",
+     "x": 4.1,
+     "ancho": 5.0,
+     "z0": 2.1,
+     "z1": 4.6,
+     "fondo": 1.8,
+     "fruta": 0.6,
+     "follaje": "#8f8a35"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.95,
+     5.47,
+     -3.78,
+     2.08
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Balaustres blancos y reja blanca con tela azul verdosa; puerta de forja blanca en arco. Encima, una buganvilla enorme medio seca y un limonero cargado de limones."
+}

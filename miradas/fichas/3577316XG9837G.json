@@ -1,0 +1,251 @@
+{
+ "id": "3577316XG9837G",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.9,
+ "cambio": "retocada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 4.5,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 0.88,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "brezo",
+      "color": "#8a7064"
+     }
+    },
+    {
+     "de": 4.5,
+     "a": 5.9,
+     "que": "muro",
+     "alto": 1.42,
+     "color": "blanco",
+     "acabado": "cal"
+    },
+    {
+     "de": 5.9,
+     "a": 8.35,
+     "que": "cochera",
+     "alto": 2.15,
+     "color": "negro",
+     "hoja": "barrotes",
+     "forro": "#85705f",
+     "hojas": 2
+    },
+    {
+     "de": 8.35,
+     "a": 9.45,
+     "que": "pilar",
+     "alto": 2.07,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 9.45,
+     "a": 12.6,
+     "que": "muro",
+     "alto": 2.12,
+     "base": {
+      "alto": 0.9,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "brezo",
+      "color": "#8a7064"
+     }
+    },
+    {
+     "de": 12.6,
+     "a": 13.65,
+     "que": "pilar",
+     "alto": 2.3,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 13.65,
+     "a": 18.7,
+     "que": "muro",
+     "alto": 2.12,
+     "base": {
+      "alto": 0.95,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "brezo",
+      "color": "#8a7064"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "pimentero",
+     "x": -0.9,
+     "ancho": 6.1,
+     "z0": 2.1,
+     "z1": 5.0,
+     "fondo": 1.5,
+     "follaje": "#8b9a3c"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 4.75,
+     "z": 0.18,
+     "ancho": 0.75,
+     "alto": 0.5,
+     "color": "negro"
+    },
+    {
+     "que": "contador",
+     "x": 8.65,
+     "z": 0.28,
+     "ancho": 0.34,
+     "alto": 0.2,
+     "color": "negro"
+    }
+   ],
+   "vista": [
+    [
+     -0.5,
+     7.77,
+     12.19,
+     9.52,
+     2.29
+    ],
+    [
+     7.78,
+     19.18,
+     12.19,
+     9.52,
+     2.29
+    ]
+   ]
+  },
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 7.35,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.0,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "brezo",
+      "color": "#8a7064"
+     }
+    },
+    {
+     "de": 7.35,
+     "a": 7.7,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 7.7,
+     "a": 8.4,
+     "que": "pilar",
+     "alto": 2.3,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    }
+   ],
+   "vista": [
+    [
+     -0.5,
+     1.68,
+     11.07,
+     3.55,
+     2.29
+    ],
+    [
+     1.69,
+     8.92,
+     11.07,
+     3.55,
+     2.29
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "cal",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco",
+  "chimeneas": [
+   {
+    "x": 13.65,
+    "z1": 4.75,
+    "ancho": 0.7,
+    "color": "blanco",
+    "fondo": 9.0,
+    "forma": "torre"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 13.8,
+    "z1": 5.6,
+    "fondo": 9.0
+   }
+  ],
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 8.05,
+    "z": 1.1,
+    "ancho": 0.55,
+    "alto": 1.5,
+    "fondo": 5.0,
+    "reja": true,
+    "marco": "blanco"
+   },
+   {
+    "que": "ventana",
+    "x": 9.1,
+    "z": 1.1,
+    "ancho": 0.9,
+    "alto": 1.5,
+    "fondo": 5.0,
+    "reja": true,
+    "marco": "blanco"
+   }
+  ],
+  "toldos": [
+   {
+    "x": 13.6,
+    "z": 2.95,
+    "ancho": 5.1,
+    "color": "#3b2a24",
+    "fondo": 2.5
+   }
+  ]
+ },
+ "nota": "Murete blanco encalado con brezo y cancela negra forrada de brezo; a la izquierda, un pimentero grande que vuela sobre la calle; delante de la casa, una pérgola de madera oscura (el «toldo» marrón de la ficha es ese tejadillo de lamas)."
+}

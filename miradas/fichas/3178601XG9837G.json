@@ -1,0 +1,359 @@
+{
+ "id": "3178601XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.3,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "#a1978b",
+     "acabado": "rugoso",
+     "remate": "piramide"
+    },
+    {
+     "de": 0.3,
+     "a": 1.65,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.65,
+      "color": "#a1978b",
+      "acabado": "rugoso"
+     },
+     "zocalo": {
+      "alto": 0.2,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "puntas"
+     }
+    },
+    {
+     "de": 1.65,
+     "a": 2.05,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "#a1978b",
+     "acabado": "rugoso",
+     "remate": "piramide"
+    },
+    {
+     "de": 2.05,
+     "a": 2.95,
+     "que": "puerta",
+     "alto": 2.25,
+     "color": "blanco",
+     "hoja": "barrotes",
+     "dibujo": "puntas"
+    },
+    {
+     "de": 2.95,
+     "a": 3.4,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "#a1978b",
+     "acabado": "rugoso",
+     "remate": "piramide"
+    },
+    {
+     "de": 3.4,
+     "a": 5.55,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.65,
+      "color": "#a1978b",
+      "acabado": "rugoso"
+     },
+     "zocalo": {
+      "alto": 0.2,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "puntas"
+     }
+    },
+    {
+     "de": 5.55,
+     "a": 5.9,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "#a1978b",
+     "acabado": "rugoso",
+     "remate": "piramide"
+    },
+    {
+     "de": 5.9,
+     "a": 8.5,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.55,
+      "color": "#a1978b",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "puntas"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbusto",
+     "x": 3.3,
+     "ancho": 0.7,
+     "z0": 1.7,
+     "z1": 2.3,
+     "fondo": 1.0,
+     "follaje": "#7c9040"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.15,
+     "z": 0.15,
+     "ancho": 0.4,
+     "alto": 0.3,
+     "color": "#55585b"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     0.1,
+     6.86,
+     1.46,
+     2.045
+    ],
+    [
+     0.15,
+     9.45,
+     6.86,
+     1.46,
+     2.045
+    ]
+   ]
+  },
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.8,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.55,
+      "color": "#a1978b",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "puntas"
+     }
+    }
+   ]
+  },
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 3.8,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.45,
+      "color": "#a1978b",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "puntas"
+     }
+    },
+    {
+     "de": 3.8,
+     "a": 4.1,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "#a1978b",
+     "acabado": "rugoso",
+     "remate": "piramide"
+    },
+    {
+     "de": 4.1,
+     "a": 8.15,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.45,
+      "color": "#a1978b",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "puntas"
+     }
+    },
+    {
+     "de": 8.15,
+     "a": 8.5,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "#a1978b",
+     "acabado": "rugoso",
+     "remate": "piramide"
+    },
+    {
+     "de": 8.5,
+     "a": 12.6,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.45,
+      "color": "#a1978b",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "puntas"
+     }
+    },
+    {
+     "de": 12.6,
+     "a": 13.0,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "#a1978b",
+     "acabado": "rugoso",
+     "remate": "piramide"
+    },
+    {
+     "de": 13.0,
+     "a": 14.1,
+     "que": "casa",
+     "alto": 2.9,
+     "color": "#a1978b",
+     "acabado": "rugoso"
+    },
+    {
+     "de": 14.1,
+     "a": 16.6,
+     "que": "cochera",
+     "alto": 2.3,
+     "color": "blanco",
+     "hoja": "chapa",
+     "vertical": true
+    },
+    {
+     "de": 16.6,
+     "a": 18.0,
+     "que": "casa",
+     "alto": 2.9,
+     "color": "#a1978b",
+     "acabado": "rugoso"
+    }
+   ],
+   "verde": [
+    {
+     "que": "ficus",
+     "x": 5.0,
+     "ancho": 1.9,
+     "z0": 1.4,
+     "z1": 2.8,
+     "fondo": 1.6,
+     "follaje": "#5f6b38"
+    },
+    {
+     "que": "cica",
+     "x": 6.8,
+     "ancho": 1.6,
+     "z0": 1.4,
+     "z1": 2.0,
+     "fondo": 1.0
+    },
+    {
+     "que": "arbol",
+     "x": 8.6,
+     "ancho": 4.8,
+     "z0": 1.4,
+     "z1": 4.0,
+     "fondo": 1.6,
+     "follaje": "#a5b83a",
+     "denso": 0.55
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     3.35,
+     5.76,
+     4.38,
+     2.265
+    ],
+    [
+     3.4,
+     9.45,
+     5.76,
+     4.38,
+     2.265
+    ],
+    [
+     9.5,
+     19.0,
+     5.94,
+     14.3,
+     2.195
+    ]
+   ],
+   "linea": [
+    [
+     -27.58,
+     -274.42
+    ],
+    [
+     -38.06,
+     -289.07
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "toldos": [
+   {
+    "x": 0.9,
+    "z": 2.75,
+    "ancho": 2.9,
+    "color": "#464e44",
+    "fondo": 1.2
+   }
+  ],
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco"
+ },
+ "nota": "Hace esquina con el callejón. Tapia gris de mortero con verja blanca de puntas y pilares con pirámide blanca; dentro, un toldo verde oscuro en forma de túnel. Por el callejón se ve entero el piñón blanco de la casa y, al final, una cochera gris con puerta blanca."
+}

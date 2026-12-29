@@ -1,0 +1,183 @@
+{
+ "id": "3178651XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.55,
+     "a": -0.34,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "crema",
+     "acabado": "aplacado",
+     "material": "losa_veta"
+    },
+    {
+     "de": -0.34,
+     "a": 1.8,
+     "que": "muro",
+     "alto": 1.87,
+     "base": {
+      "alto": 0.38,
+      "color": "crema",
+      "acabado": "aplacado",
+      "material": "losa_veta"
+     },
+     "encima": [
+      {
+       "que": "balaustrada",
+       "alto": 0.6,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "blanco",
+       "adorno": true
+      }
+     ]
+    },
+    {
+     "de": 1.8,
+     "a": 2.28,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "crema",
+     "acabado": "aplacado",
+     "material": "losa_veta"
+    },
+    {
+     "de": 2.28,
+     "a": 3.11,
+     "que": "puerta",
+     "alto": 1.97,
+     "color": "blanco",
+     "hoja": "mixta",
+     "chapa": 0.32,
+     "arco": true
+    },
+    {
+     "de": 3.11,
+     "a": 3.55,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "crema",
+     "acabado": "aplacado",
+     "material": "losa_veta"
+    },
+    {
+     "de": 3.55,
+     "a": 5.26,
+     "que": "muro",
+     "alto": 1.87,
+     "base": {
+      "alto": 0.38,
+      "color": "crema",
+      "acabado": "aplacado",
+      "material": "losa_veta"
+     },
+     "encima": [
+      {
+       "que": "balaustrada",
+       "alto": 0.6,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "blanco",
+       "adorno": true
+      }
+     ]
+    },
+    {
+     "de": 5.26,
+     "a": 5.55,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "crema",
+     "acabado": "aplacado",
+     "material": "losa_veta"
+    }
+   ],
+   "verde": [
+    {
+     "que": "buganvilla",
+     "x": 0.35,
+     "ancho": 1.7,
+     "z0": 1.1,
+     "z1": 2.2,
+     "fondo": 0.3,
+     "flor": "roja",
+     "flores": 0.4,
+     "denso": 0.6
+    },
+    {
+     "que": "limonero",
+     "x": 0.35,
+     "ancho": 1.7,
+     "z0": 1.6,
+     "z1": 3.4,
+     "fondo": 2.0
+    },
+    {
+     "que": "naranjo",
+     "x": 3.45,
+     "ancho": 2.0,
+     "z0": 1.9,
+     "z1": 3.6,
+     "fondo": 2.0
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": -0.28,
+     "z": 0.0,
+     "ancho": 0.33,
+     "alto": 0.13,
+     "color": "gris"
+    }
+   ],
+   "vista": [
+    [
+     0.36,
+     5.51,
+     5.83,
+     0.41
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "toldos": [
+   {
+    "x": 2.65,
+    "z": 2.35,
+    "ancho": 0.85,
+    "color": "verde_oscuro",
+    "fondo": 5.0
+   }
+  ],
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "crema"
+  },
+  "petos": "blanco",
+  "antenas": [
+   {
+    "x": 1.25,
+    "z1": 3.6
+   },
+   {
+    "x": 2.45,
+    "z1": 3.4
+   }
+  ]
+ },
+ "nota": "Balaustres blancos sobre losa crema, reja blanca con puntas de lanza y toldo verde en la casa."
+}

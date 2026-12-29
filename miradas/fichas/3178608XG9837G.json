@@ -1,0 +1,145 @@
+{
+ "id": "3178608XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.4,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 0.4,
+     "a": 1.9,
+     "que": "muro",
+     "alto": 1.1,
+     "base": {
+      "alto": 0.55,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 1.9,
+     "a": 4.05,
+     "que": "cochera",
+     "alto": 2.15,
+     "color": "blanco",
+     "hoja": "lamas",
+     "hojas": 3,
+     "arco": true
+    },
+    {
+     "de": 4.05,
+     "a": 5.35,
+     "que": "muro",
+     "alto": 1.1,
+     "base": {
+      "alto": 0.55,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 5.35,
+     "a": 5.95,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "enredadera",
+     "x": -0.1,
+     "ancho": 2.1,
+     "z0": 1.1,
+     "z1": 2.85,
+     "fondo": 0.1,
+     "follaje": "#5d4a35"
+    },
+    {
+     "que": "enredadera",
+     "x": 1.9,
+     "ancho": 2.2,
+     "z0": 2.1,
+     "z1": 2.85,
+     "fondo": 0.1,
+     "follaje": "#66523a",
+     "flor": "fucsia",
+     "flores": 0.05
+    },
+    {
+     "que": "enredadera",
+     "x": 4.05,
+     "ancho": 1.45,
+     "z0": 1.1,
+     "z1": 2.9,
+     "fondo": 0.1,
+     "follaje": "#5d4a35",
+     "flor": "fucsia",
+     "flores": 0.08
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.05,
+     5.95,
+     -0.07,
+     2.24
+    ]
+   ],
+   "linea": [
+    [
+     20.99,
+     -303.33
+    ],
+    [
+     15.93,
+     -299.97
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "lados": {
+  "B": {
+   "muro": {
+    "de": 0.0,
+    "a": 1.0,
+    "que": "muro",
+    "alto": 2.2,
+    "color": "blanco",
+    "acabado": "liso"
+   }
+  }
+ },
+ "nota": "Murete blanco con celosía y, encima, una buganvilla muy tupida, casi sin flor, de color verde rojizo, cortada a escuadra. La puerta es de tres hojas de celosía blanca de plástico."
+}

@@ -1,0 +1,254 @@
+#c Calle Móstoles, trozo este: de Islas Cíes a Navalcarnero, acera sur, de este a oeste (casitas de 6 m). La norte es el solar, la residencia y el costado de 3279104.
+calle Calle Móstoles
+
+## 3178627 .9 reformada
+f A
+t .35 muro 2.6 #dccab8:rugoso tejadillo=teja_rojiza
+t 1.95 muro 2.6 base=.65:#dccab8:rugoso encima=celosia:.55:blanco,reja:blanco tejadillo=teja_rojiza dib=puntas
+t 2.45 muro 2.6 #dccab8:rugoso tejadillo=teja_rojiza
+t 3.3 puerta 2.35 blanco hoja=mixta chapa=.65 portada=2.6:#dccab8:recta:teja_rojiza
+t 3.75 muro 2.6 #dccab8:rugoso tejadillo=teja_rojiza
+t 5.3 muro 2.6 base=.65:#dccab8:rugoso encima=celosia:.55:blanco,reja:blanco tejadillo=teja_rojiza dib=puntas
+t 6.0 muro 2.6 #dccab8:rugoso tejadillo=teja_rojiza
+c escalon 2.42 0 .95x.2 #c79a5e
+v arbusto .4-2.0 1.0-2.2 f=2 follaje=#6a7a34
+v naranjo 3.7-6.2 2.3-3.2 f=2 follaje=#7d8a3c
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Muro alto de china lavada rosada con tejadillo de teja de lado a lado y dos ventanas con celosía y barrotes blancos.
+
+## 3178626 .85 igual
+f A
+t .3 pilar 2.35 #cebba8:aplacado remate=plano
+t .85 muro 2.15 base=1.2:#d9d6cf:liso encima=reja:negro
+t 1.35 pilar 2.35 #cebba8:aplacado remate=plano
+t 3.05 cochera 2.15 negro hoja=mixta chapa=.25 hojas=2 arco
+t 3.6 pilar 2.35 #cebba8:aplacado remate=plano
+t 5.2 muro 2.3 base=.6:#cebba8:aplacado encima=celosia:.55:blanco,reja:negro
+t 5.95 pilar 2.35 #cebba8:aplacado remate=plano
+c contador .3 .1 .6x.95 #cfccc6
+v arbol 1.2-6.4 2.1-3.7 f=1.6 follaje=#4e5a34
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Pilares de losa jaspeada con figuras blancas encima (águilas y pájaros), verja negra y, detrás, un níspero grande de hoja oscura.
+
+## 3178625 .85 igual
+f A
+t .4 pilar 2.35 #d6c3ae:aplacado remate=plano
+t 2.45 muro 2.4 base=.6:#d6c3ae:aplacado encima=celosia:.55:blanco,reja:negro
+t 2.95 pilar 2.35 #d6c3ae:aplacado remate=plano
+t 3.75 puerta 2.1 negro hoja=barrotes arco adorno
+t 4.2 pilar 2.35 #d6c3ae:aplacado remate=plano
+t 5.85 muro 2.1 base=.6:#d6c3ae:aplacado encima=celosia:.55:blanco,reja:negro
+v seto .4-2.5 1.15-2.5 f=.1 recortada follaje=#5a6e2f
+v arbol -.6-2.4 2.4-3.7 f=1.5 follaje=#4e5a34
+v arbusto 2.6-4.6 2.3-3.5 f=1.6 follaje=#6a7a38
+v arbusto 4.2-6.0 1.2-2.7 f=.8 follaje=#5a6638 denso=.7
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Gemela de la de al lado, con las mismas figuras blancas sobre los pilares y un seto de ciprés recortado como un cajón.
+
+## 3178624 .92 retocada
+f A
+t .45 pilar 2.35 #e2d8d6:aplacado remate=tejadillo
+t 1.8 muro 2.1 base=.7:#e2d8d6:aplacado encima=celosia:.5:blanco,reja:negro
+t 2.3 pilar 2.65 #e2d8d6:aplacado
+t 3.05 puerta 2.4 #4a3d33 hoja=mixta chapa=.3 portada=2.65:#e2d8d6:arco:teja_rojiza
+t 3.6 pilar 2.65 #e2d8d6:aplacado
+t 5.5 muro 2.1 base=.7:#e2d8d6:aplacado encima=celosia:.5:blanco,reja:negro
+t 6.1 pilar 2.35 #e2d8d6:aplacado remate=tejadillo
+v limonero -.4-1.9 1.3-3.6 f=1.8 fruta=.5 follaje=#8a8c3a
+v limonero 1.9-4.0 2.3-3.4 f=2.5 fruta=.3 follaje=#7d863a
+k blanco:rugoso teja:teja_marron remate=blanco petos=blanco
+n Mármol rosado casi blanco, portada con arco de ladrillo rojo y tejadillo, y dos limoneros cargados.
+
+## 3178623 .88 igual
+f A
+t .6 muro 2.15 base=1.35:#e4e4e8:aplacado encima=reja:#3e72a3
+t 1.2 pilar 1.4 #e4e4e8:aplacado remate=plano
+t 2.05 muro 2.15 base=.75:#e4e4e8:aplacado encima=celosia:.5:blanco,reja:#3e72a3
+t 2.6 pilar 1.4 #e4e4e8:aplacado remate=plano
+t 3.4 puerta 2.15 #3e72a3 hoja=mixta chapa=.35
+t 3.9 pilar 1.4 #e4e4e8:aplacado remate=plano
+t 5.4 muro 2.15 base=.75:#e4e4e8:aplacado encima=celosia:.5:blanco,reja:#3e72a3
+t 5.9 pilar 1.3 #b9b2a6:bloque remate=plano
+c contador 0 .35 .6x.95 #3e72a3
+v seto .6-3.4 1.4-2.35 f=.3 follaje=#55643f
+v arbusto 4.3-5.8 1.4-3.5 f=1 follaje=#6a7a3a
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n La de los hierros azules: verja, puerta y armario del contador, todo del mismo azul sobre azulejo blanco.
+
+## 3178622 .85 igual
+f A
+L 101.31,-356.34 96.12,-352.91
+t 2.2 muro 2.1 base=.6:#cdc3b2:liso encima=celosia:.5:#e6e0d0,malla:#7f9a8a
+t 2.6 pilar 2.15 #a9a49c:rugoso remate=plano
+t 3.4 puerta 2.2 negro hoja=mixta chapa=.25 arco adorno
+t 3.85 pilar 2.15 #cdc3b2:rugoso remate=plano
+t 6.0 muro 2.0 base=.6:#cdc3b2:liso encima=celosia:.5:#e6e0d0,chapa:#854e40
+t 6.15 pilar 2.0 #cdc3b2:rugoso remate=plano
+c contador 5.4 .1 .4x.35 #c9c0b0
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Tapia vieja con la pintura saltada: se ven los bloques grises. Tela metálica a un lado y una chapa rojiza al otro.
+
+## 3178621 .9 igual
+f A
+L 96.09,-352.90 91.16,-349.64
+t .5 pilar 2.2 #949287:piedra_irregular remate=plano
+t 1.85 muro 2.15 base=1.15:#949287:piedra_irregular encima=reja:negro adorno
+t 2.45 pilar 2.35 #949287:piedra_irregular
+t 4.4 cochera 2.15 negro hoja=barrotes hojas=2 adorno portada=2.75:#949287:recta:#b5705a
+t 5.1 pilar 2.35 #949287:piedra_irregular
+t 5.6 muro 2.15 base=1.15:#949287:piedra_irregular encima=reja:negro
+t 5.95 pilar 2.3 #949287:piedra_irregular remate=plano
+c contador 5.1 .1 .5x1.0 #a8aaa8
+v arbol 4.4-7.0 2.2-2.9 f=2 flor=rosa flores=.4 denso=.35 follaje=#8a6a5a
+k #cf9062:liso teja:teja_rojiza remate=blanco petos=blanco
+o -1.3 2.5 1.5 blanco f=5
+n Mampostería de piedras oscuras irregulares, muy marcada, con cancela negra de forja en abanico bajo un tejadillo de teja. La casa es naranja.
+
+## 3178620 .88 reformada
+f A
+L 91.13,-349.63 86.12,-346.32
+t .3 pilar 2.15 #bfa48c:lajas remate=plano
+t 1.85 muro 2.1 base=.5:#bfa48c:lajas encima=canizo:#9e8066
+t 2.35 pilar 2.35 #bfa48c:lajas
+t 3.15 puerta 2.2 negro hoja=mixta chapa=.35 adorno portada=2.55:#bfa48c:recta:teja_rojiza
+t 3.7 pilar 2.35 #bfa48c:lajas
+t 5.75 muro 2.1 base=.5:#bfa48c:lajas encima=canizo:#9e8066
+t 6.0 pilar 2.15 #bfa48c:lajas remate=plano
+c contador 4.9 .1 .4x.3 #a9a7a2
+k #e3cfa2:liso teja:teja_rojiza remate=blanco petos=blanco
+n Tapia de tiras finas de piedra tostada, con cañizo detrás de los barrotes y la puerta bajo un tejadillo.
+
+## 3178619 .92 reformada
+f A
+L 86.09,-346.31 80.71,-342.77
+t .35 pilar 2.35 #e4d8cf:aplacado remate=tejadillo
+t 1.8 muro 2.2 base=1.05:#e4d8cf:aplacado encima=reja:negro:#3f5f45 forro_hasta=2.0 panel=.6-1.07:blanco
+t 2.3 pilar 2.65 #e4d8cf:aplacado
+t 3.05 puerta 2.35 #cf8a50 hoja=lamas vertical portada=2.7:#e4d8cf:arco:teja_rojiza
+t 3.65 pilar 2.65 #e4d8cf:aplacado
+t 5.9 muro 2.2 base=1.05:#e4d8cf:aplacado encima=reja:negro:#3f5f45 forro_hasta=2.0 panel=.6-1.07:blanco
+t 6.4 pilar 2.35 #e4d8cf:aplacado remate=tejadillo
+c contador .45 .05 .5x.35 #55585a
+lado B muro 2.1 base=1.1:blanco:liso encima=malla:negro:#3f5f45
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Mármol rosado, seto artificial verde y una puerta de tablas color naranja madera bajo un arco de ladrillo: se ve desde lejos.
+
+## 3178618 .9 igual
+f A
+L 76.13,-339.66 71.05,-336.30
+t .6 pilar 2.4 #ab9e8b:piedra remate=plano
+t 2.5 muro 2.3 base=.65:#ab9e8b:piedra encima=celosia:.5:blanco,reja:negro
+t 3.0 pilar 2.6 #ab9e8b:piedra
+t 3.7 puerta 2.1 #3d4144 hoja=barrotes portada=2.65:#ab9e8b:arco:teja_rojiza
+t 4.2 pilar 2.6 #ab9e8b:piedra
+t 5.6 muro 2.3 base=.65:#ab9e8b:piedra encima=celosia:.5:blanco,reja:negro
+t 6.05 pilar 2.4 #ab9e8b:piedra remate=plano
+v arbusto .8-1.7 1.2-2.5 f=.8 follaje=#6b4a40
+v naranjo 1.7-2.6 1.2-2.2 f=1 fruta=.3 follaje=#7a8a34
+v ficus 3.1-5.0 1.2-3.5 f=1 follaje=#83953a
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Tapia de sillares de piedra gris y ocre, con portada en arco de ladrillo y tejadillo.
+
+## 3178617 .88 reformada
+f A
+L 71.02,-336.29 66.05,-333.00
+t .3 muro 2.65 #d9d6d6:aplacado tejadillo=#bba093
+t 2.15 muro 2.65 base=1.3:#d9d6d6:aplacado encima=reja:#3f7f63 tejadillo=#bba093
+t 2.6 muro 2.65 #d9d6d6:aplacado tejadillo=#bba093
+t 3.6 puerta 2.4 #2f6f52 hoja=barrotes portada=2.65:#d9d6d6:recta:#bba093
+t 4.0 muro 2.65 #d9d6d6:aplacado tejadillo=#bba093
+t 5.15 muro 2.65 base=1.25:#d9d6d6:aplacado encima=reja:#3f7f63 tejadillo=#bba093
+t 6.0 muro 2.65 #d9d6d6:aplacado tejadillo=#bba093
+c contador 4.45 .1 .75x1.0 #b9bab8
+v arbusto .3-2.2 1.2-1.6 f=1 follaje=#7a9a3c
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Muro alto de losa blanca con ventanas de reja verde y tejadillo de teja de lado a lado.
+
+## 3178616 .9 reformada
+f A
+L 66.02,-332.99 61.24,-329.82
+t .4 muro 2.65 #e6dfdb:aplacado tejadillo=teja_rojiza
+t 1.7 muro 2.65 base=1.1:#e6dfdb:aplacado encima=cristal:#a9c4b4 tejadillo=teja_rojiza
+t 2.2 muro 2.65 #e6dfdb:aplacado tejadillo=teja_rojiza
+t 3.15 puerta 2.35 #2f6f52 hoja=mixta chapa=.6 portada=2.65:#e6dfdb:recta:teja_rojiza adorno
+t 3.6 muro 2.65 #e6dfdb:aplacado tejadillo=teja_rojiza
+t 5.3 muro 2.65 base=1.1:#e6dfdb:aplacado encima=cristal:#a9c4b4 tejadillo=teja_rojiza
+t 5.7 muro 2.65 #e6dfdb:aplacado tejadillo=teja_rojiza
+c contador 5.0 .1 .4x.35 #3d5a5a
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Sigue el mismo muro de losa blanca y teja; aquí las ventanas llevan marco verde y cristal.
+
+## 3178615 .9 igual
+f A
+L 61.21,-329.81 56.19,-326.49
+t .45 pilar 2.55 #d3aa98:ladrillo remate=plano
+t 2.2 muro 2.4 base=1.1:#d3aa98:ladrillo encima=reja:negro adorno
+t 2.8 pilar 2.55 #d3aa98:ladrillo remate=plano
+t 3.65 puerta 2.35 negro hoja=barrotes adorno
+t 4.15 pilar 2.55 #d3aa98:ladrillo remate=plano
+t 5.75 muro 2.4 base=1.1:#d3aa98:ladrillo encima=reja:negro adorno
+t 6.0 pilar 2.5 #d3aa98:ladrillo remate=plano
+c contador .3 .05 .4x.3 #2a2a2a
+v arbusto .4-1.1 2.0-2.5 f=1 follaje=#9ab03c
+k #ece7e0:liso teja:teja_rojiza remate=blanco petos=blanco zocalo=1.0:#c98a70:ladrillo
+h puerta .9 .1 .85x2.1 f=5 reja marco=negro
+n Ladrillo visto rosado con verja de forja negra; en el patio, losa roja y dos tinajas de barro grandes.
+
+## 3178614 .9 igual
+f A
+L 56.16,-326.48 51.16,-323.19
+t 1.6 muro 1.93 base=.45:#e8e2dc:aplacado encima=balaustrada:.55:#efe6d4,celosia:blanco celosia=aspas
+t 2.15 pilar 2.2 #e8e2dc:aplacado remate=pina
+t 2.9 puerta 2.15 blanco hoja=mixta chapa=.85 dib=rombos arco
+t 3.5 pilar 2.2 #e8e2dc:aplacado remate=pina
+t 5.75 muro 1.93 base=.45:#e8e2dc:aplacado encima=balaustrada:.55:#efe6d4,celosia:blanco celosia=aspas
+t 6.0 pilar 1.1 #e8e2dc:aplacado remate=plano
+c contador 5.0 .05 .4x.3 #a9acae
+lado B muro 1.9 base=.45:#e8e2dc:aplacado encima=balaustrada:.55:#efe6d4,celosia:blanco celosia=aspas
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+o .0 2.35 2.2 #c9a46a rayas=blanco f=4
+n Azulejo blanco, balaustres crema y celosía de plástico blanca; dos piñas de yeso sobre los pilares de la puerta.
+
+## 3178613 .88 reformada
+f A
+L 48.96,-321.76 43.20,-317.95
+t 3.3 muro 2.25 base=1.18:#bfb0a6:aplacado encima=lamas:blanco:vertical
+t 3.4 pilar 2.35 negro
+t 6.5 cochera 2.35 #55514f hoja=mixta chapa=.55 hojas=2 adorno dib=puntas
+t 6.9 muro 2.25 base=1.18:#bfb0a6:aplacado encima=lamas:blanco:vertical
+lado B muro 2.25 base=1.25:#c9b7a4:lajas encima=lamas:blanco:vertical
+h puerta 4.6 .1 .9x2.1 f=6 marco=blanco
+h ventana 5.4 1.0 1.0x1.0 f=6 reja marco=negro
+k #ece7e2:liso teja:teja_rojiza remate=blanco petos=blanco
+n Valla blanca de tablas de pie sobre un murete gris rosado y una cancela negra ancha: se ve el patio entero, con la puerta blanca al fondo.
+
+## 3178612 .92 reformada
+f A
+L 43.17,-317.94 38.65,-314.95
+t .45 muro 2.6 #e3d6bf:aplacado tejadillo=teja_clara
+t 1.75 muro 2.6 base=1.35:#e3d6bf:aplacado encima=reja:negro:blanco dib=rombos tejadillo=teja_clara
+t 2.15 muro 2.6 #e3d6bf:aplacado tejadillo=teja_clara
+t 2.95 puerta 2.4 negro hoja=barrotes forro=blanco portada=2.6:#e3d6bf:recta:teja_clara
+t 3.45 muro 2.6 #e3d6bf:aplacado tejadillo=teja_clara
+t 4.95 muro 2.6 base=1.35:#e3d6bf:aplacado encima=reja:negro:blanco dib=rombos tejadillo=teja_clara
+t 5.4 muro 2.6 #e3d6bf:aplacado tejadillo=teja_clara
+c contador .3 .15 .65x1.05 #526876
+v naranjo .4-1.8 1.5-3.4 f=1.5 follaje=#8c9a34
+v naranjo 3.4-5.0 1.9-2.4 f=1.5 follaje=#8c9a34
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Muro alto de mármol crema con tejadillo de teja y dos ventanas de reja negra con celosía blanca detrás.
+
+## 3178611 .9 igual
+f A
+L 38.62,-314.94 33.47,-311.53
+t 1.5 muro 2.1 base=.5:blanco:liso encima=celosia:.5:blanco,chapa:#2f8f67 dib=puntas
+t 1.6 pilar 2.15 negro
+t 4.4 cochera 2.1 negro hoja=barrotes forro=#2f8f67 forro_delante hojas=2
+t 4.5 pilar 2.15 negro
+t 6.05 muro 2.1 base=.5:blanco:liso encima=celosia:.5:blanco,chapa:#2f8f67 dib=puntas
+t 6.2 pilar 1.9 blanco:liso remate=plano
+c contador .1 .05 .5x.3 #a9acae
+v arbusto .0-1.3 2.1-2.5 f=.6 follaje=#8fae3c
+v arbusto 2.6-4.0 2.0-2.6 f=1 follaje=#a5a040
+k blanco:liso teja:teja_rojiza remate=blanco petos=blanco
+n Toda cerrada con chapa verde viva detrás de los barrotes, sobre celosía blanca; un aro de hierro hace arco sobre la cancela.

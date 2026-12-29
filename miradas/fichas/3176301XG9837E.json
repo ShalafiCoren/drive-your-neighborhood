@@ -1,0 +1,607 @@
+{
+ "id": "3176301XG9837E",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "C": {
+   "tramos": [
+    {
+     "de": 0.09,
+     "a": 1.66,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 0.27,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.83,
+       "color": "#dcc3a2"
+      },
+      {
+       "que": "malla",
+       "color": "#8a9a96"
+      }
+     ]
+    },
+    {
+     "de": 1.66,
+     "a": 2.14,
+     "que": "pilar",
+     "alto": 1.37,
+     "color": "#e0b899",
+     "acabado": "rugoso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.27,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     }
+    },
+    {
+     "de": 2.14,
+     "a": 2.94,
+     "que": "puerta",
+     "alto": 1.28,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.3
+    },
+    {
+     "de": 2.94,
+     "a": 3.44,
+     "que": "pilar",
+     "alto": 1.36,
+     "color": "#e0b899",
+     "acabado": "rugoso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.27,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     }
+    },
+    {
+     "de": 3.44,
+     "a": 5.48,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 0.27,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.83,
+       "color": "#dcc3a2"
+      },
+      {
+       "que": "malla",
+       "color": "#8a9a96"
+      }
+     ]
+    },
+    {
+     "de": 5.48,
+     "a": 6.01,
+     "que": "pilar",
+     "alto": 1.35,
+     "color": "#e0b899",
+     "acabado": "rugoso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.27,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     }
+    },
+    {
+     "de": 6.01,
+     "a": 6.58,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 0.62,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.52,
+       "color": "#dcc3a2"
+      },
+      {
+       "que": "malla",
+       "color": "#8a9a96"
+      }
+     ]
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": -0.74,
+     "ancho": 3.2,
+     "z0": 1.0,
+     "z1": 3.05,
+     "fondo": 1.5,
+     "follaje": "#7d8f3a",
+     "denso": 0.85
+    },
+    {
+     "que": "naranjo",
+     "x": 2.16,
+     "ancho": 3.5,
+     "z0": 1.0,
+     "z1": 2.95,
+     "fondo": 2.0,
+     "follaje": "#56683a"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.26,
+     "z": 0.0,
+     "ancho": 0.4,
+     "alto": 0.22,
+     "color": "#d9d3c4"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.55,
+     9.02,
+     -0.74,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     39.0,
+     -521.94
+    ],
+    [
+     42.94,
+     -516.67
+    ]
+   ]
+  },
+  "D": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 1.76,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 0.62,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.52,
+       "color": "#dcc3a2"
+      },
+      {
+       "que": "malla",
+       "color": "#8a9a96"
+      }
+     ]
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     2.75,
+     11.74,
+     -1.64,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     42.94,
+     -516.67
+    ],
+    [
+     42.55,
+     -514.95
+    ]
+   ]
+  },
+  "A": {
+   "tramos": [
+    {
+     "de": 0.3,
+     "a": 0.95,
+     "que": "pilar",
+     "alto": 1.33,
+     "color": "#e0b899",
+     "acabado": "rugoso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.58,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     }
+    },
+    {
+     "de": 0.95,
+     "a": 4.95,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 0.58,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.56,
+       "color": "#dcc3a2"
+      },
+      {
+       "que": "malla",
+       "color": "#8a9a96"
+      }
+     ]
+    },
+    {
+     "de": 4.95,
+     "a": 5.5,
+     "que": "pilar",
+     "alto": 1.33,
+     "color": "#e0b899",
+     "acabado": "rugoso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.58,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     }
+    },
+    {
+     "de": 5.5,
+     "a": 9.0,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 0.58,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.56,
+       "color": "#dcc3a2"
+      },
+      {
+       "que": "malla",
+       "color": "#8a9a96"
+      }
+     ]
+    },
+    {
+     "de": 9.0,
+     "a": 9.5,
+     "que": "pilar",
+     "alto": 1.33,
+     "color": "#e0b899",
+     "acabado": "rugoso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.58,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     }
+    },
+    {
+     "de": 9.5,
+     "a": 13.0,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 0.58,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.56,
+       "color": "#dcc3a2"
+      },
+      {
+       "que": "malla",
+       "color": "#8a9a96"
+      }
+     ]
+    },
+    {
+     "de": 13.0,
+     "a": 13.5,
+     "que": "pilar",
+     "alto": 1.33,
+     "color": "#e0b899",
+     "acabado": "rugoso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.58,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     }
+    },
+    {
+     "de": 13.5,
+     "a": 17.2,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 0.58,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.56,
+       "color": "#dcc3a2"
+      },
+      {
+       "que": "malla",
+       "color": "#8a9a96"
+      }
+     ]
+    },
+    {
+     "de": 17.2,
+     "a": 17.7,
+     "que": "pilar",
+     "alto": 1.33,
+     "color": "#e0b899",
+     "acabado": "rugoso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.58,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     }
+    },
+    {
+     "de": 17.7,
+     "a": 21.4,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 0.58,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.56,
+       "color": "#dcc3a2"
+      },
+      {
+       "que": "malla",
+       "color": "#8a9a96"
+      }
+     ]
+    },
+    {
+     "de": 21.4,
+     "a": 21.9,
+     "que": "pilar",
+     "alto": 1.33,
+     "color": "#e0b899",
+     "acabado": "rugoso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.58,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     }
+    },
+    {
+     "de": 21.9,
+     "a": 25.6,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 0.6,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.56,
+       "color": "#dcc3a2"
+      },
+      {
+       "que": "lona",
+       "color": "#64807f"
+      }
+     ]
+    },
+    {
+     "de": 25.6,
+     "a": 26.2,
+     "que": "pilar",
+     "alto": 1.65,
+     "color": "#e0b899",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 26.2,
+     "a": 27.9,
+     "que": "puerta",
+     "alto": 1.6,
+     "color": "#4a2f30",
+     "hoja": "chapa"
+    },
+    {
+     "de": 27.9,
+     "a": 28.6,
+     "que": "pilar",
+     "alto": 1.65,
+     "color": "#e0b899",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 28.6,
+     "a": 33.4,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 0.7,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.6,
+       "color": "#dcc3a2"
+      },
+      {
+       "que": "lona",
+       "color": "#64807f"
+      }
+     ]
+    },
+    {
+     "de": 33.4,
+     "a": 33.9,
+     "que": "pilar",
+     "alto": 1.45,
+     "color": "#e0b899",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 33.9,
+     "a": 37.7,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 0.7,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.6,
+       "color": "#dcc3a2"
+      },
+      {
+       "que": "lona",
+       "color": "#64807f"
+      }
+     ]
+    },
+    {
+     "de": 37.7,
+     "a": 38.2,
+     "que": "pilar",
+     "alto": 1.45,
+     "color": "#e0b899",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 38.2,
+     "a": 41.1,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 0.7,
+      "color": "#a89a8e",
+      "acabado": "rugoso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.6,
+       "color": "#dcc3a2"
+      },
+      {
+       "que": "lona",
+       "color": "#64807f"
+      }
+     ]
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbusto",
+     "x": 4.6,
+     "ancho": 3.8,
+     "z0": 1.15,
+     "z1": 2.35,
+     "fondo": 0.6,
+     "follaje": "#5f6f3f"
+    },
+    {
+     "que": "arbusto",
+     "x": 8.8,
+     "ancho": 1.9,
+     "z0": 1.15,
+     "z1": 1.9,
+     "fondo": 0.6,
+     "follaje": "#93a550"
+    },
+    {
+     "que": "arbusto",
+     "x": 10.8,
+     "ancho": 5.8,
+     "z0": 1.15,
+     "z1": 2.2,
+     "fondo": 0.6,
+     "follaje": "#8fa24e"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     16.1,
+     21.89,
+     -9.81,
+     2.105
+    ]
+   ]
+  },
+  "B": {
+   "sin_dato": true
+  }
+ },
+ "casa": {
+  "color": "#e9e2d8",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "#b9a692"
+  },
+  "petos": "#e9e2d8",
+  "hastial": "#e9e2d8"
+ },
+ "nota": "La esquina: murete gris con celosía crema de estrellas entre pilares color salmón, y por encima una valla de alambre con naranjos muy frondosos detrás. Da la vuelta y sigue igual por todo el costado. El porche lleva un tejadillo de chapa ondulada beis."
+}

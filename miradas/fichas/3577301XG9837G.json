@@ -1,0 +1,206 @@
+{
+ "id": "3577301XG9837G",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 51.9,
+     "que": "muro",
+     "alto": 0.95,
+     "color": "blanco",
+     "acabado": "cal"
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": 0.0,
+     "ancho": 51.0,
+     "z0": 0.95,
+     "z1": 3.05,
+     "fondo": 0.15,
+     "follaje": "#465232"
+    },
+    {
+     "que": "seto",
+     "x": -0.6,
+     "ancho": 5.6,
+     "z0": 2.9,
+     "z1": 3.9,
+     "fondo": 0.5,
+     "follaje": "#4c5a36",
+     "denso": 0.6
+    },
+    {
+     "que": "seto",
+     "x": 31.0,
+     "ancho": 20.0,
+     "z0": 2.9,
+     "z1": 3.9,
+     "fondo": 0.5,
+     "follaje": "#4c5a36",
+     "denso": 0.7
+    },
+    {
+     "que": "cipres",
+     "x": 27.9,
+     "ancho": 0.9,
+     "z0": 2.9,
+     "z1": 4.3,
+     "fondo": 0.4,
+     "follaje": "#4c5a36",
+     "denso": 0.6
+    },
+    {
+     "que": "cipres",
+     "x": 29.7,
+     "ancho": 0.7,
+     "z0": 2.9,
+     "z1": 4.5,
+     "fondo": 0.4,
+     "follaje": "#4c5a36",
+     "denso": 0.6
+    },
+    {
+     "que": "cipres",
+     "x": 36.2,
+     "ancho": 1.0,
+     "z0": 3.7,
+     "z1": 4.9,
+     "fondo": 0.4,
+     "follaje": "#4c5a36",
+     "denso": 0.6
+    },
+    {
+     "que": "cipres",
+     "x": 42.9,
+     "ancho": 0.8,
+     "z0": 3.7,
+     "z1": 4.9,
+     "fondo": 0.4,
+     "follaje": "#4c5a36",
+     "denso": 0.6
+    },
+    {
+     "que": "washingtonia",
+     "x": 0.1,
+     "ancho": 1.2,
+     "z0": 4.0,
+     "z1": 5.1,
+     "fondo": 18.0
+    },
+    {
+     "que": "ficus",
+     "x": 6.6,
+     "ancho": 4.1,
+     "z0": 3.0,
+     "z1": 5.4,
+     "fondo": 1.5,
+     "follaje": "#5b6b3f"
+    },
+    {
+     "que": "cipres",
+     "x": 10.6,
+     "ancho": 13.0,
+     "z0": 3.3,
+     "z1": 8.0,
+     "fondo": 4.0,
+     "follaje": "#4d5a35",
+     "denso": 0.55
+    },
+    {
+     "que": "washingtonia",
+     "x": 46.2,
+     "ancho": 2.1,
+     "z0": 4.0,
+     "z1": 5.5,
+     "fondo": 12.0
+    }
+   ],
+   "vista": [
+    [
+     -0.49,
+     4.71,
+     14.03,
+     -3.85,
+     2.29
+    ],
+    [
+     4.73,
+     8.59,
+     13.6,
+     11.67,
+     2.29
+    ],
+    [
+     8.61,
+     8.61,
+     14.03,
+     -3.85,
+     2.29
+    ],
+    [
+     8.64,
+     8.66,
+     13.6,
+     11.67,
+     2.29
+    ],
+    [
+     8.68,
+     23.99,
+     13.6,
+     11.67,
+     2.29
+    ],
+    [
+     24.02,
+     24.02,
+     13.42,
+     26.88,
+     2.29
+    ],
+    [
+     24.04,
+     51.11,
+     13.42,
+     26.88,
+     2.29
+    ],
+    [
+     51.13,
+     52.4,
+     11.69,
+     62.08,
+     2.29
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "cal",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco",
+  "chimeneas": [
+   {
+    "x": 26.35,
+    "z1": 4.25,
+    "ancho": 0.45,
+    "color": "blanco",
+    "fondo": 9.0,
+    "forma": "torre"
+   }
+  ]
+ },
+ "nota": "Cincuenta metros seguidos de seto de ciprés sin recortar, más alto en las puntas, sobre un murete blanco; en medio, un ciprés viejo enorme de ramas abiertas."
+}

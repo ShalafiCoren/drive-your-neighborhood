@@ -1,0 +1,135 @@
+{
+ "id": "3179308XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 1.65,
+     "que": "muro",
+     "alto": 1.95,
+     "base": {
+      "alto": 0.97,
+      "color": "#e2c3ae",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#dcdcd8",
+      "adorno": true
+     }
+    },
+    {
+     "de": 1.65,
+     "a": 2.25,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 2.25,
+     "a": 2.95,
+     "que": "puerta",
+     "alto": 2.05,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.35,
+     "arco": true,
+     "adorno": true
+    },
+    {
+     "de": 2.95,
+     "a": 3.6,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 3.6,
+     "a": 5.9,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 0.97,
+      "color": "#e2c3ae",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#5c544a",
+      "adorno": true
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": -0.6,
+     "ancho": 2.9,
+     "z0": 2.1,
+     "z1": 4.2,
+     "fondo": 2.0,
+     "follaje": "#5f7030"
+    },
+    {
+     "que": "naranjo",
+     "x": 1.9,
+     "ancho": 3.0,
+     "z0": 2.1,
+     "z1": 4.1,
+     "fondo": 2.0,
+     "follaje": "#66742f"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.2,
+     "z": 0.05,
+     "ancho": 0.4,
+     "alto": 0.35,
+     "color": "#a9b0b8"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.9,
+     4.25,
+     10.23,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     4.2,
+     -279.8
+    ],
+    [
+     9.1,
+     -283.1
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Murete de losa rosada con vetas, reja negra con brezo detrás y dos pilares blancos encalados. Los naranjos tapan la casa entera."
+}

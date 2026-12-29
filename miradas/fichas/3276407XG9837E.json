@@ -1,0 +1,110 @@
+{
+ "id": "3276407XG9837E",
+ "calle": "Calle Islas Tabarca",
+ "seguro": 0.4,
+ "cambio": "igual",
+ "frentes": {
+  "F": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.5,
+     "que": "pilar",
+     "alto": 1.85,
+     "color": "#cdb3a4",
+     "acabado": "ladrillo",
+     "remate": "plano"
+    },
+    {
+     "de": 0.5,
+     "a": 3.45,
+     "que": "cochera",
+     "alto": 1.75,
+     "color": "#3a312c",
+     "hoja": "chapa",
+     "hojas": 2
+    },
+    {
+     "de": 3.45,
+     "a": 4.41,
+     "que": "pilar",
+     "alto": 1.85,
+     "color": "#cdb3a4",
+     "acabado": "ladrillo",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "pino",
+     "mapa": [
+      179.9,
+      -560.8
+     ],
+     "x": 0,
+     "ancho": 5.0,
+     "z0": 0,
+     "z1": 7.6,
+     "follaje": "#77824a"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 3.85,
+     "z": 0.13,
+     "ancho": 0.4,
+     "alto": 0.32,
+     "color": "granate"
+    }
+   ],
+   "vista": [
+    [
+     0.0,
+     5.4,
+     10.54,
+     1.94,
+     2.25
+    ]
+   ],
+   "linea": [
+    [
+     190.9,
+     -550.1
+    ],
+    [
+     187.3,
+     -547.55
+    ]
+   ]
+  },
+  "A": {
+   "sin_dato": true
+  },
+  "B": {
+   "sin_dato": true
+  },
+  "C": {
+   "sin_dato": true
+  },
+  "D": {
+   "sin_dato": true
+  },
+  "E": {
+   "sin_dato": true
+  }
+ },
+ "casa": {
+  "color": "#cdb3a4",
+  "acabado": "ladrillo",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "crema"
+  },
+  "petos": "#cdb3a4",
+  "hastial": "#cdb3a4",
+  "persiana": "gris"
+ },
+ "nota": "Solo se ha visto su entrada de atrás, en el rincón de las cancelas rojas: portón corredero de seis paneles marrón casi negro con marco de aluminio claro, entre pilares de ladrillo claro rosado. Detrás, un cobertizo de tejado blanco en dos arcos con pilares granate y la casa de dos plantas del mismo ladrillo, con teja y persianas grises. Falta la fila entera que da a la calle: cuatro dúplex con teja, paños granate en la planta de arriba y pérgolas (así se ve en la foto de 2014)."
+}

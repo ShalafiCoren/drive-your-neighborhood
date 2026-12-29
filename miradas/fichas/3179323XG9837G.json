@@ -1,0 +1,238 @@
+{
+ "id": "3179323XG9837G",
+ "calle": "(sin nombre)",
+ "seguro": 0.88,
+ "cambio": "igual",
+ "frentes": {
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.55,
+     "que": "muro",
+     "alto": 2.55,
+     "color": "#cba98d",
+     "acabado": "liso",
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 0.55,
+     "a": 0.8,
+     "que": "muro",
+     "alto": 2.5,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 0.8,
+     "a": 1.1,
+     "que": "pilar",
+     "alto": 2.4,
+     "color": "#a89373",
+     "acabado": "lajas"
+    },
+    {
+     "de": 1.1,
+     "a": 1.95,
+     "que": "puerta",
+     "alto": 2.25,
+     "color": "#5a4232",
+     "hoja": "madera"
+    },
+    {
+     "de": 1.95,
+     "a": 2.2,
+     "que": "pilar",
+     "alto": 2.4,
+     "color": "#a89373",
+     "acabado": "lajas"
+    },
+    {
+     "de": 2.2,
+     "a": 2.4,
+     "que": "muro",
+     "alto": 2.5,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 2.4,
+     "a": 6.75,
+     "que": "muro",
+     "alto": 2.5,
+     "color": "#cba98d",
+     "acabado": "liso"
+    },
+    {
+     "de": 6.75,
+     "a": 10.1,
+     "que": "muro",
+     "alto": 2.55,
+     "color": "#cba98d",
+     "acabado": "liso",
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 10.1,
+     "a": 10.85,
+     "que": "puerta",
+     "alto": 2.1,
+     "color": "blanco",
+     "hoja": "chapa",
+     "portada": {
+      "alto": 2.7,
+      "color": "#b99c84",
+      "forma": "arco",
+      "tejadillo": "teja_rojiza"
+     }
+    },
+    {
+     "de": 10.85,
+     "a": 11.4,
+     "que": "muro",
+     "alto": 2.7,
+     "color": "#b99c84",
+     "acabado": "liso",
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 11.4,
+     "a": 13.8,
+     "que": "cochera",
+     "alto": 2.3,
+     "color": "blanco",
+     "hoja": "barrotes",
+     "hojas": 2,
+     "arco": true,
+     "portada": {
+      "alto": 2.7,
+      "color": "#b99c84",
+      "forma": "arco",
+      "tejadillo": "teja_rojiza"
+     }
+    },
+    {
+     "de": 13.8,
+     "a": 14.6,
+     "que": "muro",
+     "alto": 2.7,
+     "color": "#b99c84",
+     "acabado": "liso",
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 14.6,
+     "a": 16.2,
+     "que": "muro",
+     "alto": 2.1,
+     "color": "#dcc09b",
+     "acabado": "rugoso"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 7.05,
+     "z": 0.15,
+     "ancho": 1.45,
+     "alto": 0.9,
+     "color": "#d9c6ac"
+    },
+    {
+     "que": "contador",
+     "x": 9.15,
+     "z": 0.35,
+     "ancho": 0.7,
+     "alto": 0.95,
+     "color": "#d9c6ac"
+    },
+    {
+     "que": "escalon",
+     "x": 0.95,
+     "z": 0.0,
+     "ancho": 1.0,
+     "alto": 0.18,
+     "color": "#e3ddd2"
+    },
+    {
+     "que": "rotulo",
+     "x": 12.3,
+     "z": 2.35,
+     "ancho": 1.0,
+     "alto": 0.14,
+     "color": "#4a4f7a",
+     "texto": "PINADA DEL MAR"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     4.95,
+     7.36,
+     6.02,
+     1.98
+    ],
+    [
+     5.0,
+     17.2,
+     7.36,
+     6.02,
+     1.98
+    ]
+   ],
+   "linea": [
+    [
+     -64.2,
+     -311.75
+    ],
+    [
+     -54.8,
+     -298.55
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 2.2,
+    "z": 3.75,
+    "ancho": 0.95,
+    "alto": 1.05,
+    "fondo": 2.2,
+    "marco": "blanco"
+   },
+   {
+    "que": "ventana",
+    "x": 4.55,
+    "z": 3.75,
+    "ancho": 0.95,
+    "alto": 1.05,
+    "fondo": 2.2,
+    "marco": "blanco"
+   }
+  ],
+  "toldos": [
+   {
+    "x": 1.0,
+    "z": 2.98,
+    "ancho": 5.7,
+    "color": "#e6eaee",
+    "fondo": 0.6,
+    "rayas": "#4b6078"
+   }
+  ],
+  "color": "#dcb695",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "#dcb695",
+  "color2": "blanco",
+  "donde2": "franja"
+ },
+ "nota": "Costado de una urbanización de dúplex color melocotón, de dos pisos, con ventanas blancas recercadas, ventanas redondas y una franja blanca que recorre la fachada. Tapia alta tostada; en medio, una puerta de madera bordeada de piedra y, al final, el portal en arco de los coches con su tejadillo de teja."
+}

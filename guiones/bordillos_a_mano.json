@@ -1,0 +1,282 @@
+[
+ {
+  "que": "Islas Cíes: se aparca a los dos lados",
+  "ruta": "54,-515 223,-253",
+  "lado": "i",
+  "s": [
+   52,
+   88
+  ],
+  "bordillo": 5.8
+ },
+ {
+  "que": "Islas Cíes",
+  "ruta": "54,-515 223,-253",
+  "lado": "d",
+  "s": [
+   52,
+   150
+  ],
+  "bordillo": 5.0
+ },
+ {
+  "que": "Alcalá de Henares",
+  "ruta": "112,-806 189,-1088",
+  "lado": "i",
+  "s": [
+   138,
+   205
+  ],
+  "bordillo": 4.2
+ },
+ {
+  "que": "Alcalá de Henares",
+  "ruta": "112,-806 189,-1088",
+  "lado": "i",
+  "s": [
+   211,
+   233
+  ],
+  "bordillo": 4.2
+ },
+ {
+  "que": "Alcalá de Henares: la tapia está 2 m más adentro que en el Catastro",
+  "ruta": "112,-806 189,-1088",
+  "lado": "d",
+  "s": [
+   271,
+   360
+  ],
+  "bordillo": 5.6,
+  "tapia": 7.0
+ },
+ {
+  "que": "San Raimundo",
+  "ruta": "199,-999 253,-830",
+  "lado": "d",
+  "s": [
+   58,
+   122
+  ],
+  "bordillo": 4.2
+ },
+ {
+  "que": "Academia General del Aire: coches en fila",
+  "ruta": "353,-729 480,-531",
+  "lado": "i",
+  "s": [
+   130,
+   186
+  ],
+  "bordillo": 7.8
+ },
+ {
+  "que": "Academia General del Aire: coches bajo los árboles",
+  "ruta": "353,-729 480,-531",
+  "lado": "d",
+  "s": [
+   33,
+   72
+  ],
+  "bordillo": 9.2
+ },
+ {
+  "que": "Academia General del Aire: coches bajo los árboles",
+  "ruta": "353,-729 480,-531",
+  "lado": "d",
+  "s": [
+   78,
+   123
+  ],
+  "bordillo": 9.2
+ },
+ {
+  "que": "Academia General del Aire: coches bajo los árboles",
+  "ruta": "353,-729 480,-531",
+  "lado": "d",
+  "s": [
+   132,
+   212
+  ],
+  "bordillo": 9.2
+ },
+ {
+  "que": "Academia General del Aire, el trozo del este: la franja de los árboles es de baldosa, se queda como acera",
+  "ruta": "760,-335 1037,-380",
+  "lado": "d",
+  "s": [
+   3,
+   104
+  ],
+  "sin_coches": true
+ },
+ {
+  "que": "Vía de servicio del norte de la avenida: se aparca en fila y la tapia va más adentro",
+  "linea": [
+   [
+    210.0,
+    -207.14
+   ],
+   [
+    225.88,
+    -214.95
+   ],
+   [
+    240.21,
+    -222.68
+   ],
+   [
+    270.92,
+    -237.2
+   ]
+  ],
+  "lado": "i",
+  "s": [
+   0,
+   50
+  ],
+  "bordillo": 4.9,
+  "tapia": 6.2
+ },
+ {
+  "que": "Lavapiés, lado norte",
+  "linea": [
+   [
+    326.68,
+    -217.09
+   ],
+   [
+    319.86,
+    -212.61
+   ],
+   [
+    316.44,
+    -210.19
+   ],
+   [
+    303.34,
+    -200.31
+   ],
+   [
+    297.66,
+    -196.92
+   ],
+   [
+    295.86,
+    -195.97
+   ],
+   [
+    277.56,
+    -187.02
+   ],
+   [
+    232.63,
+    -163.1
+   ],
+   [
+    218.09,
+    -155.76
+   ]
+  ],
+  "lado": "i",
+  "s": [
+   33,
+   62
+  ],
+  "tapia": 5.7
+ },
+ {
+  "que": "Lavapiés, lado norte",
+  "linea": [
+   [
+    326.68,
+    -217.09
+   ],
+   [
+    319.86,
+    -212.61
+   ],
+   [
+    316.44,
+    -210.19
+   ],
+   [
+    303.34,
+    -200.31
+   ],
+   [
+    297.66,
+    -196.92
+   ],
+   [
+    295.86,
+    -195.97
+   ],
+   [
+    277.56,
+    -187.02
+   ],
+   [
+    232.63,
+    -163.1
+   ],
+   [
+    218.09,
+    -155.76
+   ]
+  ],
+  "lado": "i",
+  "s": [
+   62,
+   125
+  ],
+  "tapia": 5.0
+ },
+ {
+  "que": "Lavapiés, lado sur",
+  "linea": [
+   [
+    326.68,
+    -217.09
+   ],
+   [
+    319.86,
+    -212.61
+   ],
+   [
+    316.44,
+    -210.19
+   ],
+   [
+    303.34,
+    -200.31
+   ],
+   [
+    297.66,
+    -196.92
+   ],
+   [
+    295.86,
+    -195.97
+   ],
+   [
+    277.56,
+    -187.02
+   ],
+   [
+    232.63,
+    -163.1
+   ],
+   [
+    218.09,
+    -155.76
+   ]
+  ],
+  "lado": "d",
+  "s": [
+   44,
+   122
+  ],
+  "tapia": 4.9
+ }
+]

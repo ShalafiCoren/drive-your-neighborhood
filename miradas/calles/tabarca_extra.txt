@@ -1,0 +1,18 @@
+#h calle=Calle_Islas_Tabarca trozo=solo_el_cruce_con_Mauricio,_paradas_001_a_004 seguro=.8 de=vista_de_la_calle_y_aérea_de_2025 nota=Medido_con_la_cámara_corregida_(0,72_m_al_oeste_y_2,25_m_sobre_la_acera).
+#l S 192.11,-541.21;193.61,-522.71 0 0
+#l N 195.11,-505.95;197.93,-473.40 0 0
+#l M 194.05,-520.98;172.71,-504.47 0 0
+#c el corte, de la tapia del oeste al solar del este
+#p acera lado=oeste ancho=1.4 material=baldosa_tacos baldosa=.4 color=#b9b1a6 nota=baldosa_de_40_con_pastillas_alargadas_de_4x8_cm
+#p bordillo ancho=.15 alto=.13 pieza=.5 color=#aca295
+#p calzada ancho=6.95 color=#8f8e8c nota=asfalto_viejo_gris_claro,_sin_raya_en_medio
+#p bordillo ancho=.15 alto=.13 pieza=.5 color=#aca295
+#p acera lado=este ancho=1.7 material=baldosa_tacos baldosa=.2 color=#cbb6a8 seguro=.6 nota=rosada,_nueva:_sale_en_la_aérea_de_2025;_en_la_vista_de_la_calle_aún_era_tierra_con_matas
+farola N 11.2 1.33 alto=8 nota=columna_recta_gris,_junto_al_bordillo
+farola M 2.06 .5 alto=8 nota=columna_recta_gris,_junto_a_la_tapia
+letrero_calle N -.87 -3.15 alto=2.8 seguro=.5 nota=poste_gris_pegado_a_la_curva_del_murete;_la_placa_se_ve_de_canto
+arqueta S 6.9 .35 lado=.5 color=#5a3a34
+arqueta S 12.9 .7 lado=.22 color=#3a3836 nota=redonda
+arqueta N 10.5 1.14 lado=.38 color=#c79a86
+arqueta N 11.7 .35 lado=.4 color=#6f6a66
+arqueta M -.2 .8 lado=.4 color=#4a3a38

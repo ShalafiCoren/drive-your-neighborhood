@@ -1,0 +1,197 @@
+#c Avenida del Mirador, segunda tanda: los 100 m siguientes hacia el este, por los dos lados.
+calle Avenida del Mirador
+
+#c ---------------------------------------------------------------- lado sur
+## 3477401 .4 nueva
+f B
+t 16.9 muro 2.0 base=.03:gris:liso encima=malla:galvanizado dib=lisa
+f A
+t 17.7 muro 2.0 base=.03:gris:liso encima=malla:galvanizado dib=lisa
+k blanco:liso plana pretil=.5
+n Solar en obras en la foto aérea de 2025: valla de obra de malla sobre pies de hormigón, tierra anaranjada con matas, un contenedor blanco en la punta y montones de material. Puede que hoy ya haya casa: si la hay, será como las de la finca de al lado (3477402).
+
+## 3477402 .55 nueva
+f B
+L 352.92,-436.60 333.30,-407.39
+t .95 pilar 2.0 blanco:liso remate=plano zocalo=.25:#cfc9c0:liso
+t 4.4 cochera 2.0 #3b3c39 hoja=lamas hojas=1
+t 5.1 pilar 2.0 blanco:liso remate=plano zocalo=.25:#cfc9c0:liso
+t 7.3 muro 2.0 base=1.3:blanco:liso encima=cristal:#a7c3c0 zocalo=.25:#cfc9c0:liso
+t 7.9 pilar 2.0 blanco:liso remate=plano zocalo=.25:#cfc9c0:liso
+t 10.1 muro 2.0 base=1.3:blanco:liso encima=cristal:#a7c3c0 zocalo=.25:#cfc9c0:liso
+t 10.7 pilar 2.0 blanco:liso remate=plano zocalo=.25:#cfc9c0:liso
+t 12.9 muro 2.0 base=1.3:blanco:liso encima=cristal:#a7c3c0 zocalo=.25:#cfc9c0:liso
+t 13.5 pilar 2.0 blanco:liso remate=plano zocalo=.25:#cfc9c0:liso
+t 16.0 muro 2.0 base=1.3:blanco:liso encima=cristal:#a7c3c0 zocalo=.25:#cfc9c0:liso
+t 16.4 pilar 2.0 blanco:liso remate=plano zocalo=.25:#cfc9c0:liso
+t 17.35 puerta 2.0 #3b3c39 hoja=lamas
+t 18.55 pilar 2.0 blanco:liso remate=plano zocalo=.25:#cfc9c0:liso
+t 22.0 cochera 2.0 #3b3c39 hoja=lamas hojas=1
+t 22.7 pilar 2.0 blanco:liso remate=plano zocalo=.25:#cfc9c0:liso
+t 24.9 muro 2.0 base=1.3:blanco:liso encima=cristal:#a7c3c0 zocalo=.25:#cfc9c0:liso
+t 25.5 pilar 2.0 blanco:liso remate=plano zocalo=.25:#cfc9c0:liso
+t 27.7 muro 2.0 base=1.3:blanco:liso encima=cristal:#a7c3c0 zocalo=.25:#cfc9c0:liso
+t 28.3 pilar 2.0 blanco:liso remate=plano zocalo=.25:#cfc9c0:liso
+t 30.5 muro 2.0 base=1.3:blanco:liso encima=cristal:#a7c3c0 zocalo=.25:#cfc9c0:liso
+t 31.1 pilar 2.0 blanco:liso remate=plano zocalo=.25:#cfc9c0:liso
+t 33.6 muro 2.0 base=1.3:blanco:liso encima=cristal:#a7c3c0 zocalo=.25:#cfc9c0:liso
+t 34.0 pilar 2.0 blanco:liso remate=plano zocalo=.25:#cfc9c0:liso
+t 34.95 puerta 2.0 #3b3c39 hoja=lamas
+t 35.2 pilar 2.0 blanco:liso remate=plano zocalo=.25:#cfc9c0:liso
+k blanco:liso plana pretil=.55 carpinteria=antracita
+n Obra nueva de 2025: villas blancas de una planta, cubos lisos sin tejado, con una escalera de peto blanco en diagonal que sube a la azotea. La tapia es como la de su foto del Catastro (blanca, zócalo gris claro, ventanas de cristal mate metidas en el muro y portón corredero de lamas gris oscuro); el sitio exacto de cada puerta en la avenida es supuesto.
+
+## 3477605 .9 nueva
+f A
+e -.55
+t .2 pilar 2.2 #c9ab98:hormigon remate=plano
+t 3.05 cochera 2.2 #c3d2d2 hoja=cristal hojas=3
+t 13.35 muro 2.2 base=1.12:#c9ab98:hormigon encima=cristal:#c3d2d2
+t 13.8 pilar 2.42 #c9ab98:hormigon remate=plano
+t 14.8 puerta 2.2 #c3d2d2 hoja=cristal portada=2.42:#c9ab98:recta
+t 15.3 pilar 2.42 #c9ab98:hormigon remate=plano
+t 22.3 muro 2.2 base=1.12:#c9ab98:hormigon encima=cristal:#c3d2d2
+v washingtonia 7.1-11.1 2.2-6.2 f=2
+v washingtonia 11.4-15.6 2.2-6.3 f=3
+v washingtonia 15.4-20.2 2.2-7.0 f=2
+k blanco:liso plana pretil=.3 color2=#b3a79a donde2=torre carpinteria=antracita
+h ventana 9.85 2.95 1.0x1.95 f=5 marco=antracita
+h ventana 11.0 4.45 .6x.3 f=5 marco=antracita
+h ventana 7.45 2.4 .75x.28 f=5 marco=antracita
+h puerta 13.65 .3 .65x2.6 f=4.6 marco=antracita
+n Casa moderna de dos plantas, cubo blanco liso, con una torre aplacada en piedra gris parda en la esquina derecha y un ventanal alto y estrecho. La valla es murete de hormigón visto rosado con paneles grandes de vidrio mate entre postes dobles de acero (uno cada 2,1 m); la cochera y la puerta son del mismo vidrio. Tres palmeras altas.
+
+## 3477601 .9 nueva
+f A
+L 401.92,-471.67 383.19,-459.58
+t 13.0 muro 2.6 base=1.6:blanco_roto:liso encima=lamas:#2f3742 zocalo=.22:#b3aeac:liso
+t 13.8 pilar 2.75 blanco_roto:aplacado remate=plano
+t 14.75 puerta 2.15 #2f3742 hoja=lamas
+t 18.7 muro 2.25 blanco_roto:liso zocalo=.22:#b3aeac:liso
+t 21.8 cochera 2.2 #2f3742 hoja=lamas hojas=2
+t 22.3 muro 2.3 blanco_roto:liso zocalo=.22:#b3aeac:liso
+v washingtonia 4.1-9.1 2.6-6 f=1.5
+v palmito 4.2-6.4 2.6-3.4 f=5
+v platanera 9.4-12.1 2.6-3.7 f=1.2
+v arbusto 12.0-13.9 2.6-3.5 f=1.5
+k blanco_roto:liso plana pretil=.4 color2=#ddd8cf donde2=torre carpinteria=antracita
+h ventana 10.35 3.1 .4x.75 f=5 marco=antracita
+h ventana 12.25 2.5 .7x.85 f=6 marco=antracita
+h puerta 15.0 .5 .45x3.1 f=6.5 marco=#6b4632
+h ventana 16.3 3.9 .5x1.25 f=6 marco=antracita
+n Casa moderna de varios cubos: unos lisos y otros con ranuras horizontales cada 25 cm, como sillares muy largos; terraza con barandilla de cristal hacia la esquina. Tapia blanca con zócalo gris y, encima, lamas anchas inclinadas de color azul grisáceo oscuro. Entre la acera rosa y la tapia hay una franja de grava gris de un metro.
+
+#c ---------------------------------------------------------------- lado norte
+## 3577301 .9 igual
+f A
+t 51.9 muro .95 blanco:cal
+v seto 0-51 .95-3.05 f=.15 follaje=#465232
+v seto -.6-5 2.9-3.9 f=.5 follaje=#4c5a36 denso=.6
+v seto 31-51 2.9-3.9 f=.5 follaje=#4c5a36 denso=.7
+v cipres 27.9-28.8 2.9-4.3 f=.4 follaje=#4c5a36 denso=.6
+v cipres 29.7-30.4 2.9-4.5 f=.4 follaje=#4c5a36 denso=.6
+v cipres 36.2-37.2 3.7-4.9 f=.4 follaje=#4c5a36 denso=.6
+v cipres 42.9-43.7 3.7-4.9 f=.4 follaje=#4c5a36 denso=.6
+v washingtonia .1-1.3 4-5.1 f=18
+v ficus 6.6-10.7 3-5.4 f=1.5 follaje=#5b6b3f
+v cipres 10.6-23.6 3.3-8 f=4 follaje=#4d5a35 denso=.55
+v washingtonia 46.2-48.3 4-5.5 f=12
+k blanco:cal teja:teja_marron remate=blanco petos=blanco hastial=blanco
+q 26.35 4.25 .45 blanco f=9 forma=torre
+n Cincuenta metros seguidos de seto de ciprés sin recortar, más alto en las puntas, sobre un murete blanco; en medio, un ciprés viejo enorme de ramas abiertas.
+
+## 3577316 .9 retocada
+f A
+t 4.5 muro 2.15 base=.88:blanco:cal encima=brezo:#8a7064
+t 5.9 muro 1.42 blanco:cal
+t 8.35 cochera 2.15 negro hoja=barrotes forro=#85705f hojas=2
+t 9.45 pilar 2.07 blanco:cal remate=redondo
+t 12.6 muro 2.12 base=.9:blanco:cal encima=brezo:#8a7064
+t 13.65 pilar 2.3 blanco:cal remate=redondo
+t 18.7 muro 2.12 base=.95:blanco:cal encima=brezo:#8a7064
+c contador 4.75 .18 .75x.5 negro
+c contador 8.65 .28 .34x.2 negro
+v pimentero -.9-5.2 2.1-5.0 f=1.5 follaje=#8b9a3c
+f B
+t 7.35 muro 2.2 base=1.0:blanco:cal encima=brezo:#8a7064
+t 7.7 pilar 2.05 blanco:cal remate=redondo
+t 8.4 pilar 2.3 blanco:cal remate=redondo
+k blanco:cal teja:teja_marron remate=blanco petos=blanco hastial=blanco
+q 13.65 4.75 .7 blanco f=9 forma=torre
+a 13.8 5.6 f=9
+h ventana 8.05 1.1 .55x1.5 f=5 reja marco=blanco
+h ventana 9.1 1.1 .9x1.5 f=5 reja marco=blanco
+o 13.6 2.95 5.1 #3b2a24 f=2.5
+n Murete blanco encalado con brezo y cancela negra forrada de brezo; a la izquierda, un pimentero grande que vuela sobre la calle; delante de la casa, una pérgola de madera oscura (el «toldo» marrón de la ficha es ese tejadillo de lamas).
+
+## 3577315 .9 retocada
+f A
+L 366.50,-426.24 382.13,-438.73
+e -.3
+t 2.2 muro 2.4 base=1.65:blanco:cal encima=chapa:blanco arco
+t 2.65 pilar 2.2 blanco:cal remate=redondo
+t 5.5 muro 2.4 base=1.65:blanco:cal encima=chapa:blanco arco
+t 6.05 pilar 2.2 blanco:cal remate=redondo
+t 9.15 muro 2.4 base=1.65:blanco:cal encima=chapa:blanco arco
+t 9.65 pilar 2.2 blanco:cal remate=redondo
+t 12.75 muro 2.4 base=1.65:blanco:cal encima=chapa:blanco arco
+t 13.3 pilar 2.2 blanco:cal remate=redondo
+t 16.15 muro 2.4 base=1.65:blanco:cal encima=chapa:blanco arco
+t 16.95 pilar 2.5 blanco:cal remate=plano
+t 18.95 cochera 2.3 blanco hoja=chapa hojas=2 portada=2.6:blanco:recta:teja_marron
+t 19.9 pilar 2.3 blanco:cal remate=plano
+t 20.6 muro 1.25 blanco:cal
+c contador 16.35 .2 .3x.2 granate
+c contador 19.95 .1 .45x.45 granate
+v arbol 3.9-5.9 2.3-4.6 f=2.5 follaje=#4f5e38 denso=.8
+v arbol 5.6-7.9 2.3-4.6 f=2.5 follaje=#4f5e38 denso=.8
+v limonero 2.0-3.5 2.2-3.0 f=2
+v arbusto 14.4-16.4 2.3-3.0 f=2.5 denso=.7
+k #d9cfc4:cal teja:teja_marron remate=blanco_sucio petos=#d9cfc4 hastial=#d9cfc4
+q 3.95 4.8 .7 #d9cfc4 f=8 forma=torre
+a 4.3 5.4 f=8
+o 0 2.62 8.4 #b5414b f=4.5
+h ventana 9.3 1.2 .9x1.3 f=8 reja marco=blanco
+n Tapia blanca alta con cinco paños de chapa blanca en arco, metidos entre pilares; portón blanco ancho con un tejadillo de vigas blancas y teja. Detrás asoma un toldo rojo largo.
+
+## 3577314 .9 igual
+f A
+e .45
+t 3.0 cochera 1.22 #5d86b8 hoja=barrotes dib=lisa hojas=2
+t 4.1 pilar 1.72 blanco:cal remate=redondo
+t 19.6 muro 1.7 base=.85:blanco_sucio:rugoso encima=reja:#5d86b8 dib=lisa
+t 20.7 pilar 1.65 blanco:cal remate=redondo
+c contador 3.2 .05 .42x.32 blanco
+v washingtonia 1.6-3.0 2.4-4.2 f=25
+v seto 12-16.2 1.0-1.95 f=5 follaje=#4a5a36
+v washingtonia 16.6-19.8 .7-13 f=2.5
+v washingtonia 17.6-20.0 .7-13.5 f=5
+k #dcd5c9:cal teja:teja_marron remate=blanco_sucio petos=#dcd5c9 hastial=#dcd5c9
+q 9.45 4.4 .75 blanco_sucio f=8 forma=torre
+h ventana 3.25 1.65 .5x.65 f=7 reja marco=blanco
+h ventana 4.05 1.65 .75x.65 f=7 reja marco=blanco
+h ventana 8.75 1.35 1.85x.85 f=8 marco=marron
+h cochera 1.15 1.2 1.0x.85 f=9 marco=#46564f
+n Está como de fábrica y algo dejada: murete bajo desconchado, reja y cancela azules de barrotes redondeados, porche con zócalo de azulejo pequeño gris; se ve toda la casa desde la calle. Dos troncos de palmera altísimos a la derecha.
+
+## 3577313 .9 igual
+f A
+L 400.25,-449.02 416.73,-459.47
+t 15.3 muro .85 blanco:cal
+t 16.25 pilar 2.1 blanco:cal remate=redondo
+t 18.65 cochera 1.4 granate hoja=barrotes forro=#7d453c hojas=2
+t 20.0 muro 1.5 blanco:cal
+c contador 15.65 .3 .32x.2 granate
+c contador 19.0 .1 .75x1.05 #cfc6b6
+v seto 0-15.4 .85-2.02 f=0 recortada follaje=#56652f
+v araucaria 2.4-7.8 .9-10 f=2.5
+v arbusto 7.6-10 1.9-3.0 f=1.5 denso=.6
+v washingtonia 8.6-11.4 2-13 f=9
+v washingtonia 11.6-14.2 1-13.5 f=1.8
+v arbusto 13.4-14.9 1.9-2.7 f=1.5 denso=.7
+v seto 17.3-19.5 1.5-2.15 f=.6 follaje=#4a5a2c
+v olivo 17.8-21.5 2.1-4.9 f=2 follaje=#66704a
+k blanco:cal teja:teja_marron remate=blanco petos=blanco hastial=blanco
+q 9.0 4.45 .7 blanco f=8 forma=torre
+h ventana 14.7 1.2 .45x1.35 f=8 reja marco=blanco
+n La casa mejor cuidada del tramo: murete blanco con seto de ciprés cortado a escuadra, pilar de cabeza redonda, cancela granate; una araucaria joven a la izquierda y un tronco de palmera delante de la casa.

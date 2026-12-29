@@ -1,0 +1,88 @@
+{
+ "id": "3279108XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 5.4,
+     "que": "muro",
+     "alto": 2.25,
+     "base": {
+      "alto": 1.5,
+      "color": "#c79a88",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "dibujo": "puntas"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": -1.2,
+     "ancho": 3.8,
+     "z0": 2.0,
+     "z1": 4.1,
+     "fondo": 1.2,
+     "follaje": "#6a7a38"
+    },
+    {
+     "que": "naranjo",
+     "x": 2.4,
+     "ancho": 6.9,
+     "z0": 2.1,
+     "z1": 4.1,
+     "fondo": 1.4,
+     "follaje": "#6a7a38"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.1,
+     6.85,
+     -2.28,
+     2.12
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "lados": {
+  "B": {
+   "muro": {
+    "de": 0.0,
+    "a": 1.0,
+    "que": "muro",
+    "alto": 2.1,
+    "base": {
+     "alto": 1.5,
+     "color": "#c79a88",
+     "acabado": "aplacado"
+    },
+    "encima": {
+     "que": "reja",
+     "color": "negro",
+     "dibujo": "puntas"
+    }
+   }
+  }
+ },
+ "nota": "Tapia de plaqueta estrecha rojiza con reja negra; dos naranjos grandes tapan la casa y vuelan sobre la acera."
+}

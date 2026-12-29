@@ -1,0 +1,93 @@
+#h calle=Calle_Navalcarnero trozo=entera,_de_la_avenida_a_Móstoles,_y_la_acera_ancha_de_la_esquina_con_la_avenida seguro=.85 de=vista_de_la_calle nota=Las_medidas_salen_de_la_tapia_que_hay_detrás.
+#l E 96.68,-191.66;26.94,-293.55 0 -.6
+#l O 18.37,-287.41;84.5,-191.3 0 0
+#l B 3179306:A 0 -.6
+#l Q 84.5,-191.3;56.43,-175.06 -.9 .8
+#c el corte, de la tapia del este a la del oeste
+#p acera lado=este ancho=1.0 material=baldosa_tacos baldosa=.2 color=#b4ada1
+#p bordillo ancho=.15 alto=.13 pieza=.5 color=#a9a298
+#p rigola ancho=.7 color=#a9a9a4 nota=franja_de_hormigón_a_ras_del_asfalto,_con_una_junta_oscura_y_hierba_en_su_borde
+#p calzada ancho=7.2 color=#8f8e8c nota=asfalto_viejo_gris_claro,_sin_raya_en_medio,_con_grietas_largas_en_zigzag_y_remiendos
+#p bordillo ancho=.15 alto=.13 pieza=.5 color=#a9a298
+#p acera lado=oeste ancho=1.2 material=baldosa_tacos baldosa=.2 color=#b4ada1 nota=menos_delante_del_bloque_rosa
+#c farolas y postes
+farola E 33.7 2.05 alto=8 nota=columna_recta_gris_con_luminaria_plana_hacia_la_calzada
+farola E 60.3 2.05 alto=8
+farola E 84.2 2.1 alto=8
+farola E 110.9 1.95 alto=8
+farola B 6.3 2.0 alto=8
+farola B 40.3 2.1 alto=8
+poste E 60.15 .75 alto=6.6 nota=de_madera,_pegado_a_la_tapia
+poste E 93.1 .75 alto=6.6 nota=de_madera,_pegado_a_la_tapia
+poste O 79.4 .25 alto=6.6 nota=de_madera,_pegado_a_la_tapia
+cable O 79.4,.25,6.3;60,9.8,6.3 color=#2b2b2b hebras=4 seguro=.6
+cable E 60.15,.75,6.3;93.1,.75,6.3 color=#2b2b2b hebras=4 seguro=.6
+senal:stop E .2 1.25 alto=2.3 nota=el_poste_está_torcido
+letrero_calle E 1.6 1.25 alto=2.9 texto=CALLE|NAVALCARNERO
+bolardo E 30.9 .9 alto=1.0 color=#2f7a55 color2=#e8e8e4 nota=a_la_entrada_del_callejón_de_tierra seguro=.6
+#c la acera se ensancha en punta alrededor de cada farola del este, con su bordillo
+oreja E poli 32.2,1.55;33.2,2.35;34.7,2.35;35.3,1.55 color=#b4ada1
+oreja E poli 58.2,1.55;59.0,2.4;61.3,2.4;62.0,1.55 color=#b4ada1
+oreja E poli 82.4,1.6;83.4,2.4;85.0,2.4;85.6,1.6 color=#b4ada1
+oreja E poli 109.0,1.55;109.8,2.35;112.6,2.35;113.2,1.55 color=#b4ada1
+#c tapas de hierro
+arqueta E 11.9 .75 lado=.38 color=#8d5a48
+arqueta E 24.3 .85 lado=.36 color=#3d3a38
+arqueta E 34.5 1.95 lado=.36 color=#8d5a48
+arqueta E 38.8 .9 lado=.36 color=#7a5a4a
+arqueta E 51.1 .95 lado=.38 color=#8d6a58
+arqueta E 61.1 1.95 lado=.36 color=#8d5a48
+arqueta E 72.6 1.2 lado=.38 color=#8c8c88
+arqueta E 84.5 1.0 lado=.36 color=#8d5a48
+arqueta E 84.6 2.1 lado=.36 color=#8d5a48
+arqueta E 86.1 1.55 lado=.4 color=#a5624a
+arqueta E 99.9 .95 lado=.36 color=#8c8c88
+arqueta E 105.7 1.0 lado=.36 color=#6d6a66
+arqueta E 111.4 1.85 lado=.36 color=#8d5a48
+arqueta O 84.4 .65 lado=.36 color=#7a5a4a
+arqueta O 103.6 .5 lado=.36 color=#7a5a4a
+#c remiendos
+parche E poli 65.7,4.0;68.2,4.0;68.2,5.0;65.7,5.0 color=#6b6b6c nota=asfalto_más_oscuro
+parche E poli 84.2,3.0;86.0,3.0;86.0,4.5;84.2,4.5 color=#b5b3ad nota=hormigón_claro
+#c delante del bloque rosa: acera de losa salmón y aparcamiento en batería de hormigón
+baldosa B poli .7,0;45,0;45,2.5;20,2.45;1.95,2.25;1.95,6.9;.7,6.9 color=#c98d7f pieza=.6x.4 nota=losa_lisa_color_salmón;_un_brazo_baja_junto_al_callejón
+aparcamiento B poli 1.95,2.25;20,2.45;45,2.6;45,8.3;1.95,8.3 color=#b3b0aa forma=batería ocupado=.9 nota=hormigón_beis_a_ras,_sin_rayas_pintadas;_coches_de_morro_contra_la_acera
+coche B 3.9 4.0 forma=furgoneta_pequeña color=#a4a9ae
+coche B 13.6 4.0 forma=compacto color=#c2303a
+coche B 17.0 4.0 forma=remolque_cerrado color=#e9e9e6
+coche B 20.3 4.0 forma=monovolumen color=#c5c9cc
+coche B 23.2 4.0 forma=compacto color=#c8243a
+coche B 25.4 4.0 forma=compacto color=#c8243a
+coche B 27.6 4.0 forma=berlina color=#dfe3e6
+coche B 30.2 4.0 forma=berlina color=#26282c
+coche B 32.6 4.0 forma=monovolumen color=#5b6067
+coche B 35.7 3.4 forma=mini color=#cf3b33
+coche B 38.3 4.0 forma=berlina color=#aeb6bd
+#c los que aparcan en fila, al otro lado
+coche E 21.2 2.75 forma=compacto color=#c2303a en=fila
+coche E 66.6 2.75 forma=compacto color=#2c3a4c en=fila
+coche E 115.2 2.75 forma=berlina color=#8b9096 en=fila
+coche O 95.0 2.4 forma=berlina color=#23272b en=fila
+#c esquinas de baldosa rosa
+baldosa E poli -1.0,.3;1.7,.3;1.7,1.6;-1.0,1.6 color=#c99a9b
+baldosa O poli 23.3,-.3;25.3,-.3;25.3,1.0;23.3,1.5 color=#c99a9b
+baldosa O poli 116.5,-.4;121.7,-.4;121.7,1.1;116.5,1.1 color=#c99a9b
+#c la acera ancha de la esquina con la avenida: banda naranja junto a la tapia y banda rosa hasta el bordillo
+baldosa Q poli .2,-1.0;26.9,-1.0;26.9,2.95;20,3.1;11,3.4;.2,4.0 color=#cfa390 pieza=.6x.4 nota=banda_naranja_pálido
+baldosa Q poli .2,4.0;11,3.4;20,3.1;26.9,2.95;26.9,6.6;.2,7.4 color=#c9979c pieza=.6x.4 nota=banda_rosa
+baldosa Q poli -.9,4.1;-.35,4.1;-.35,7.0;-.9,7.0 color=#979fa3 pieza=.2 nota=rebaje_gris_del_paso_de_cebra
+baldosa Q poli -.3,4.95;.5,4.95;.5,5.8;-.3,5.8 color=#979fa3 pieza=.2
+adoquin Q poli 26.9,-1.0;33.4,-1.0;33.4,6.5;26.9,6.6 color=#a98a83 mezcla=#bf9f74 pieza=.2x.1 nota=adoquín_rosado_con_piezas_amarillas_salteadas
+alcorque Q poli 4.0,-.6;6.1,-.6;6.1,1.1;4.0,1.1 color=#5d4c3c
+alcorque Q poli 11.7,-.6;13.5,-.6;13.5,1.1;11.7,1.1 color=#5d4c3c
+alcorque Q poli 19.7,-.6;21.9,-.6;21.9,.95;19.7,.95 color=#5d4c3c
+arbol:washingtonia Q 4.6 .3 alto=8.2 copa=4.4 tronco=.45 tronco_libre=5.2 nota=tronco_gordo_con_escamas;_debajo_de_la_copa,_una_falda_corta_de_hojas_secas
+arbol:washingtonia Q 5.7 .3 alto=7.6 copa=4.2 tronco=.42 tronco_libre=4.7
+arbol:washingtonia Q 12.1 .3 alto=8.0 copa=4.4 tronco=.45 tronco_libre=5.0
+arbol:washingtonia Q 13.1 .3 alto=8.4 copa=4.2 tronco=.45 tronco_libre=5.4
+arbol:washingtonia Q 20.2 .3 alto=7.8 copa=4.4 tronco=.45 tronco_libre=5.0
+arbol:washingtonia Q 21.3 .3 alto=8.3 copa=4.3 tronco=.42 tronco_libre=5.3
+banco Q 9.55 .8 largo=2.1 fondo=.5 alto=.45 color=#d9d8d3 nota=de_hormigón_blanco:_un_asiento_sobre_dos_costados
+banco Q 16.5 .75 largo=2.1 fondo=.5 alto=.45 color=#d9d8d3
+papelera Q 13.6 1.9 alto=1.1 color=#2c2d2f nota=negra,_colgada_de_un_poste
+contenedor Q 34.6 4.6 alto=1.35 ancho=1.35 fondo=1.05 color=#6f757b color_tapa=#6f757b seguro=.6

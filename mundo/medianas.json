@@ -1,0 +1,7 @@
+{"nota": "Medianas pintadas, medidas en las fotos de calle (barrio-miradas, 23-dic). `en`: un punto de dentro o de al lado. `arriba`: color de la parte de arriba, si va pintada. `borde`: color de los bloques que alternan con blanco en el bordillo; `bloque`: metros de cada uno. Si `aceras` trae `pintura` con estos campos, manda esa.",
+ "medianas": [
+  {"en": [175, -219], "arriba": "#7fb0d2", "borde": "#27306b", "bloque": 1.1},
+  {"en": [231, -261.5], "arriba": "#cfcbc0", "borde": "#3f79c4", "bloque": 1.25},
+  {"en": [244.5, -269], "arriba": "#cfcbc0", "borde": "#3f79c4", "bloque": 1.25},
+  {"en": [255, -275], "arriba": "#cfcbc0", "borde": "#3f79c4", "bloque": 1.25}
+ ]}

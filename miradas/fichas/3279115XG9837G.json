@@ -1,0 +1,129 @@
+{
+ "id": "3279115XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.4,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#e4e3e6",
+     "acabado": "aplacado",
+     "remate": "piramide"
+    },
+    {
+     "de": 0.4,
+     "a": 1.05,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 1.25,
+      "color": "#e4e3e6",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#3c8d7c"
+     }
+    },
+    {
+     "de": 1.05,
+     "a": 1.7,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#e4e3e6",
+     "acabado": "aplacado",
+     "remate": "piramide"
+    },
+    {
+     "de": 1.7,
+     "a": 2.45,
+     "que": "puerta",
+     "alto": 1.95,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.8,
+     "adorno": true,
+     "arco": true
+    },
+    {
+     "de": 2.45,
+     "a": 3.0,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#e4e3e6",
+     "acabado": "aplacado",
+     "remate": "piramide"
+    },
+    {
+     "de": 3.0,
+     "a": 5.2,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 1.25,
+      "color": "#e4e3e6",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#3c8d7c"
+     }
+    },
+    {
+     "de": 5.2,
+     "a": 6.0,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#e4e3e6",
+     "acabado": "aplacado",
+     "remate": "piramide"
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 2.6,
+     "ancho": 3.8,
+     "z0": 2.2,
+     "z1": 3.8,
+     "fondo": 2.2,
+     "follaje": "#5f7436"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     0.2,
+     4.47,
+     -6.96,
+     2.175
+    ],
+    [
+     0.25,
+     6.8,
+     5.18,
+     13.08,
+     2.1
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Pilares blancos rematados en pirámide, reja negra con malla verde y un naranjo grande que pasa por encima."
+}

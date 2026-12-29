@@ -1,0 +1,301 @@
+{
+ "id": "3577310XG9837H",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.92,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.15,
+     "a": 0.75,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 0.75,
+     "a": 2.8,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 0.78,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#8b6149"
+     }
+    },
+    {
+     "de": 2.8,
+     "a": 3.4,
+     "que": "pilar",
+     "alto": 2.3,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 3.4,
+     "a": 5.35,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 0.85,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#8b6149"
+     }
+    },
+    {
+     "de": 5.35,
+     "a": 5.85,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 5.85,
+     "a": 7.8,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 0.85,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#8b6149"
+     }
+    },
+    {
+     "de": 7.8,
+     "a": 8.3,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 8.3,
+     "a": 10.3,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 0.85,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#8b6149"
+     }
+    },
+    {
+     "de": 10.3,
+     "a": 10.8,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 10.8,
+     "a": 11.95,
+     "que": "puerta",
+     "alto": 2.25,
+     "color": "#9c7153",
+     "hoja": "madera"
+    },
+    {
+     "de": 11.95,
+     "a": 12.4,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 12.4,
+     "a": 14.7,
+     "que": "muro",
+     "alto": 2.25,
+     "base": {
+      "alto": 0.9,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#8b6149"
+     }
+    },
+    {
+     "de": 14.7,
+     "a": 15.15,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 15.15,
+     "a": 17.45,
+     "que": "muro",
+     "alto": 2.25,
+     "base": {
+      "alto": 0.9,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#8b6149"
+     }
+    },
+    {
+     "de": 17.45,
+     "a": 17.95,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 17.95,
+     "a": 20.2,
+     "que": "muro",
+     "alto": 2.25,
+     "base": {
+      "alto": 0.9,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#8b6149"
+     }
+    },
+    {
+     "de": 20.2,
+     "a": 20.7,
+     "que": "pilar",
+     "alto": 2.4,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 20.7,
+     "a": 21.65,
+     "que": "muro",
+     "alto": 1.72,
+     "color": "blanco",
+     "acabado": "cal"
+    },
+    {
+     "de": 21.65,
+     "a": 23.85,
+     "que": "cochera",
+     "alto": 1.75,
+     "color": "#9c7153",
+     "hoja": "madera",
+     "hojas": 1
+    },
+    {
+     "de": 23.85,
+     "a": 24.75,
+     "que": "pilar",
+     "alto": 1.75,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "olivo",
+     "x": 7.55,
+     "ancho": 3.7,
+     "z0": 1.9,
+     "z1": 3.6,
+     "fondo": 0.6,
+     "follaje": "#787b62",
+     "denso": 0.7
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 21.1,
+     "z": 0.05,
+     "ancho": 0.3,
+     "alto": 0.2,
+     "color": "granate"
+    }
+   ],
+   "linea": [
+    [
+     450.66,
+     -482.5
+    ],
+    [
+     471.71,
+     -495.82
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "cal",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco",
+  "chimeneas": [
+   {
+    "x": 10.5,
+    "z1": 4.75,
+    "ancho": 0.75,
+    "color": "blanco",
+    "fondo": 8.0,
+    "forma": "torre"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 14.95,
+    "z1": 4.5,
+    "fondo": 10.0
+   }
+  ]
+ },
+ "medianeras": [
+  {
+   "con": "3577309XG9837H",
+   "alto": 3.0,
+   "color": "#b9bfc6",
+   "acabado": "liso"
+  }
+ ],
+ "nota": "Muy reformada y muy blanca: tapia de cal con siete ventanas de lamas anchas de madera tumbadas, la puerta y el portón de la misma madera y un olivo que asoma por encima. Detrás, la casa blanca de fábrica con su chimenea cuadrada; en la linde de la derecha, una pantalla de chapa gris claro de 3 m."
+}

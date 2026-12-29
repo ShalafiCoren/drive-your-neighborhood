@@ -1,0 +1,173 @@
+{
+ "id": "3178614XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 1.6,
+     "que": "muro",
+     "alto": 1.93,
+     "base": {
+      "alto": 0.45,
+      "color": "#e8e2dc",
+      "acabado": "aplacado"
+     },
+     "encima": [
+      {
+       "que": "balaustrada",
+       "alto": 0.55,
+       "color": "#efe6d4"
+      },
+      {
+       "que": "celosia",
+       "color": "blanco",
+       "dibujo": "aspas"
+      }
+     ]
+    },
+    {
+     "de": 1.6,
+     "a": 2.15,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "#e8e2dc",
+     "acabado": "aplacado",
+     "remate": "pina"
+    },
+    {
+     "de": 2.15,
+     "a": 2.9,
+     "que": "puerta",
+     "alto": 2.15,
+     "color": "blanco",
+     "hoja": "mixta",
+     "chapa": 0.85,
+     "arco": true,
+     "dibujo": "rombos"
+    },
+    {
+     "de": 2.9,
+     "a": 3.5,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "#e8e2dc",
+     "acabado": "aplacado",
+     "remate": "pina"
+    },
+    {
+     "de": 3.5,
+     "a": 5.75,
+     "que": "muro",
+     "alto": 1.93,
+     "base": {
+      "alto": 0.45,
+      "color": "#e8e2dc",
+      "acabado": "aplacado"
+     },
+     "encima": [
+      {
+       "que": "balaustrada",
+       "alto": 0.55,
+       "color": "#efe6d4"
+      },
+      {
+       "que": "celosia",
+       "color": "blanco",
+       "dibujo": "aspas"
+      }
+     ]
+    },
+    {
+     "de": 5.75,
+     "a": 6.0,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "#e8e2dc",
+     "acabado": "aplacado",
+     "remate": "plano"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.0,
+     "z": 0.05,
+     "ancho": 0.4,
+     "alto": 0.3,
+     "color": "#a9acae"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.95,
+     5.48,
+     -0.37,
+     2.145
+    ]
+   ],
+   "linea": [
+    [
+     56.16,
+     -326.48
+    ],
+    [
+     51.16,
+     -323.19
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "toldos": [
+   {
+    "x": 0.0,
+    "z": 2.35,
+    "ancho": 2.2,
+    "color": "#c9a46a",
+    "fondo": 4.0,
+    "rayas": "blanco"
+   }
+  ]
+ },
+ "lados": {
+  "B": {
+   "muro": {
+    "de": 0.0,
+    "a": 1.0,
+    "que": "muro",
+    "alto": 1.9,
+    "base": {
+     "alto": 0.45,
+     "color": "#e8e2dc",
+     "acabado": "aplacado"
+    },
+    "encima": [
+     {
+      "que": "balaustrada",
+      "alto": 0.55,
+      "color": "#efe6d4"
+     },
+     {
+      "que": "celosia",
+      "color": "blanco",
+      "dibujo": "aspas"
+     }
+    ]
+   }
+  }
+ },
+ "nota": "Azulejo blanco, balaustres crema y celosía de plástico blanca; dos piñas de yeso sobre los pilares de la puerta."
+}

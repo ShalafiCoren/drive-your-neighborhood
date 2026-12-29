@@ -1,0 +1,399 @@
+{
+ "id": "3579919XG9837G",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 10.83,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 0.93,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "canizo",
+      "color": "#8d8680"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "canaria",
+     "x": 2.0,
+     "ancho": 4.9,
+     "z0": 0.0,
+     "z1": 3.1,
+     "fondo": -0.6
+    },
+    {
+     "que": "cipres",
+     "mapa": [
+      300.6,
+      -284.2
+     ],
+     "x": 0,
+     "ancho": 2.6,
+     "z0": 0,
+     "z1": 11.5,
+     "follaje": "#33402a"
+    },
+    {
+     "que": "cipres",
+     "mapa": [
+      302.4,
+      -285.7
+     ],
+     "x": 0,
+     "ancho": 2.3,
+     "z0": 0,
+     "z1": 10.0,
+     "follaje": "#33402a"
+    },
+    {
+     "que": "cipres",
+     "x": 5.6,
+     "ancho": 1.8,
+     "z0": 2.2,
+     "z1": 4.8,
+     "fondo": 2.5,
+     "follaje": "#33402a",
+     "denso": 0.6
+    },
+    {
+     "que": "pino",
+     "mapa": [
+      302.0,
+      -289.8
+     ],
+     "x": 0,
+     "ancho": 12.0,
+     "z0": 0,
+     "z1": 11.2,
+     "tronco_libre": 6.2,
+     "follaje": "#5c6b34"
+    }
+   ],
+   "vista": [
+    [
+     -0.5,
+     11.32,
+     16.44,
+     10.07,
+     2.29
+    ]
+   ]
+  },
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 29.45,
+     "que": "muro",
+     "alto": 2.12,
+     "base": {
+      "alto": 0.97,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "canizo",
+      "color": "#8d8680"
+     }
+    },
+    {
+     "de": 29.45,
+     "a": 30.0,
+     "que": "pilar",
+     "alto": 2.5,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 30.0,
+     "a": 32.6,
+     "que": "cochera",
+     "alto": 2.05,
+     "color": "galvanizado",
+     "hoja": "barrotes",
+     "forro": "#7d7168",
+     "hojas": 2
+    },
+    {
+     "de": 32.6,
+     "a": 33.1,
+     "que": "pilar",
+     "alto": 2.45,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 33.1,
+     "a": 43.87,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.2,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#a9b8b8"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "cipres",
+     "mapa": [
+      309.8,
+      -292.8
+     ],
+     "x": 0,
+     "ancho": 1.8,
+     "z0": 0,
+     "z1": 10.4,
+     "follaje": "#3a4630",
+     "denso": 0.7
+    },
+    {
+     "que": "cipres",
+     "mapa": [
+      311.5,
+      -293.8
+     ],
+     "x": 0,
+     "ancho": 1.7,
+     "z0": 0,
+     "z1": 10.2,
+     "follaje": "#3a4630",
+     "denso": 0.7
+    },
+    {
+     "que": "cipres",
+     "mapa": [
+      313.8,
+      -295.1
+     ],
+     "x": 0,
+     "ancho": 2.3,
+     "z0": 0,
+     "z1": 10.3,
+     "follaje": "#3a4630",
+     "denso": 0.8
+    },
+    {
+     "que": "cipres",
+     "mapa": [
+      315.7,
+      -296.2
+     ],
+     "x": 0,
+     "ancho": 2.9,
+     "z0": 0,
+     "z1": 11.6,
+     "follaje": "#3a4630",
+     "denso": 0.8
+    },
+    {
+     "que": "cipres",
+     "mapa": [
+      318.6,
+      -297.9
+     ],
+     "x": 0,
+     "ancho": 2.5,
+     "z0": 0,
+     "z1": 11.2,
+     "follaje": "#35422c"
+    },
+    {
+     "que": "cipres",
+     "mapa": [
+      320.9,
+      -299.3
+     ],
+     "x": 0,
+     "ancho": 2.8,
+     "z0": 0,
+     "z1": 12.4,
+     "follaje": "#35422c"
+    },
+    {
+     "que": "cipres",
+     "mapa": [
+      324.3,
+      -301.3
+     ],
+     "x": 0,
+     "ancho": 3.8,
+     "z0": 0,
+     "z1": 15.5,
+     "follaje": "#35422c"
+    },
+    {
+     "que": "washingtonia",
+     "mapa": [
+      331.0,
+      -303.4
+     ],
+     "x": 0,
+     "ancho": 3.0,
+     "z0": 0,
+     "z1": 9.2
+    },
+    {
+     "que": "washingtonia",
+     "mapa": [
+      334.3,
+      -307.2
+     ],
+     "x": 0,
+     "ancho": 3.5,
+     "z0": 0,
+     "z1": 9.3
+    },
+    {
+     "que": "pimentero",
+     "x": 8.0,
+     "ancho": 4.2,
+     "z0": 2.0,
+     "z1": 4.9,
+     "fondo": 1.5,
+     "follaje": "#93a03f"
+    },
+    {
+     "que": "naranjo",
+     "x": 26.8,
+     "ancho": 2.8,
+     "z0": 2.4,
+     "z1": 3.6,
+     "fondo": 3.0
+    },
+    {
+     "que": "parra",
+     "x": 33.8,
+     "ancho": 10.2,
+     "z0": 2.3,
+     "z1": 3.5,
+     "fondo": 2.5
+    }
+   ],
+   "vista": [
+    [
+     -0.49,
+     11.06,
+     16.13,
+     3.28,
+     2.29
+    ],
+    [
+     11.08,
+     37.0,
+     15.55,
+     34.78,
+     2.29
+    ],
+    [
+     37.02,
+     44.36,
+     15.87,
+     50.1,
+     2.29
+    ]
+   ]
+  },
+  "D": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 9.1,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 1.35,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#a9b8b8"
+     }
+    },
+    {
+     "de": 9.1,
+     "a": 9.4,
+     "que": "pilar",
+     "alto": 2.4,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "olivo",
+     "x": 3.7,
+     "ancho": 5.6,
+     "z0": 2.3,
+     "z1": 4.5,
+     "fondo": 3.0
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     9.45,
+     16.97,
+     -1.69,
+     2.36
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco",
+  "chimeneas": [
+   {
+    "x": 30.85,
+    "z1": 4.3,
+    "ancho": 0.55,
+    "color": "blanco",
+    "fondo": 5.0,
+    "forma": "torre"
+   },
+   {
+    "x": 36.1,
+    "z1": 4.55,
+    "ancho": 0.3,
+    "color": "crema",
+    "fondo": 6.0,
+    "forma": "tubo"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 35.7,
+    "z1": 5.8,
+    "fondo": 7.0
+   }
+  ]
+ },
+ "nota": "Murete blanco largo con cañizo gris por encima y, en la segunda mitad, cristal mate verdoso entre postes; cancela de tubo galvanizado; detrás, en la punta del cruce, un pino ancho de dos troncos con dos cipreses pegados y una fila de siete cipreses que va hacia dentro por la linde, cada uno más alto que el anterior, escalera metálica gris al piso de arriba y una parra sobre el patio."
+}

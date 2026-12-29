@@ -1,0 +1,241 @@
+{
+ "id": "3576323XG9837F",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.92,
+ "cambio": "nueva",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.65,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 1.45,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#1d2023"
+     }
+    },
+    {
+     "de": 0.65,
+     "a": 1.57,
+     "que": "puerta",
+     "alto": 2.3,
+     "color": "#2a2a2e",
+     "hoja": "lamas"
+    },
+    {
+     "de": 1.57,
+     "a": 2.25,
+     "que": "pilar",
+     "alto": 2.3,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 2.25,
+     "a": 9.8,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 1.47,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#1d2023"
+     }
+    },
+    {
+     "de": 9.8,
+     "a": 13.75,
+     "que": "casa",
+     "alto": 4.3,
+     "color": "blanco",
+     "acabado": "liso"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "escalon",
+     "x": 0.6,
+     "z": 0.0,
+     "ancho": 1.05,
+     "alto": 0.12,
+     "color": "#a9a39c"
+    },
+    {
+     "que": "contador",
+     "x": -0.65,
+     "z": 0.3,
+     "ancho": 0.35,
+     "alto": 0.25,
+     "color": "#9a9a98"
+    },
+    {
+     "que": "contador",
+     "x": 12.65,
+     "z": 0.2,
+     "ancho": 0.75,
+     "alto": 0.5,
+     "color": "blanco"
+    }
+   ],
+   "linea": [
+    [
+     441.85,
+     -497.34
+    ],
+    [
+     429.93,
+     -489.87
+    ]
+   ]
+  },
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 4.26,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 1.45,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#1d2023"
+     }
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     5.25,
+     4.55,
+     8.83,
+     2.08
+    ]
+   ]
+  },
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 29.4,
+     "que": "muro",
+     "alto": 2.25,
+     "base": {
+      "alto": 1.35,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#1d2023"
+     }
+    },
+    {
+     "de": 29.4,
+     "a": 33.3,
+     "que": "cochera",
+     "alto": 2.45,
+     "color": "#2a2a2e",
+     "hoja": "lamas",
+     "hojas": 1
+    },
+    {
+     "de": 33.3,
+     "a": 33.8,
+     "que": "pilar",
+     "alto": 2.6,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 33.8,
+     "a": 37.0,
+     "que": "cochera",
+     "alto": 2.45,
+     "color": "#2a2a2e",
+     "hoja": "lamas",
+     "hojas": 1
+    },
+    {
+     "de": 37.0,
+     "a": 38.6,
+     "que": "muro",
+     "alto": 2.6,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 38.6,
+     "a": 45.52,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 1.35,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#1d2023"
+     }
+    }
+   ],
+   "vista": [
+    [
+     22.65,
+     46.5,
+     11.8,
+     54.55,
+     1.765
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "plana",
+   "pretil": 0.95
+  },
+  "carpinteria": "antracita",
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 1.1,
+    "z": 2.3,
+    "ancho": 0.75,
+    "alto": 0.6,
+    "fondo": 4.0,
+    "persiana": "negro",
+    "baja": 1.0
+   },
+   {
+    "que": "ventana",
+    "x": 2.2,
+    "z": 2.3,
+    "ancho": 0.35,
+    "alto": 0.6,
+    "fondo": 4.0,
+    "persiana": "negro",
+    "baja": 1.0
+   }
+  ]
+ },
+ "nota": "Casa nueva blanca de cubos: azotea con barandilla de cristal y una pérgola de vigas negras que se ve desde lejos, y la tapia blanca lisa con una cinta de cristal negro como un espejo. A la derecha, la pared de la casa llega hasta la acera, ciega y más alta que todo. Detrás, en hilera por la calle de al lado, otras iguales, cada una con un cajón inclinado gris antracita en la azotea."
+}

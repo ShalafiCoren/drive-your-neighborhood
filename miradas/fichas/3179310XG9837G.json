@@ -1,0 +1,161 @@
+{
+ "id": "3179310XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.88,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.15,
+     "que": "pilar",
+     "alto": 1.45,
+     "color": "#eceae4",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 0.15,
+     "a": 1.8,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 1.1,
+      "color": "#eceae4",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "#c9ccce"
+     }
+    },
+    {
+     "de": 1.8,
+     "a": 2.35,
+     "que": "pilar",
+     "alto": 1.45,
+     "color": "#eceae4",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 2.35,
+     "a": 3.1,
+     "que": "puerta",
+     "alto": 1.95,
+     "color": "#c9ccce",
+     "hoja": "barrotes",
+     "adorno": true
+    },
+    {
+     "de": 3.1,
+     "a": 3.65,
+     "que": "pilar",
+     "alto": 1.45,
+     "color": "#eceae4",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 3.65,
+     "a": 5.75,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 1.1,
+      "color": "#eceae4",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "#c9ccce"
+     }
+    },
+    {
+     "de": 5.75,
+     "a": 6.13,
+     "que": "pilar",
+     "alto": 1.45,
+     "color": "#eceae4",
+     "acabado": "aplacado",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "limonero",
+     "x": 1.2,
+     "ancho": 2.7,
+     "z0": 1.4,
+     "z1": 3.2,
+     "fondo": 1.8,
+     "fruta": 0.3,
+     "follaje": "#7d8a3c",
+     "denso": 0.7
+    },
+    {
+     "que": "naranjo",
+     "x": 3.9,
+     "ancho": 1.4,
+     "z0": 1.4,
+     "z1": 2.7,
+     "fondo": 2.5,
+     "follaje": "#5f7030"
+    },
+    {
+     "que": "cica",
+     "x": 5.2,
+     "ancho": 0.8,
+     "z0": 1.2,
+     "z1": 1.8,
+     "fondo": 1.2,
+     "follaje": "#9aa040"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.1,
+     3.55,
+     6.79,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     -5.73,
+     -272.95
+    ],
+    [
+     -0.63,
+     -276.35
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "#c9a24a"
+ },
+ "lados": {
+  "B": {
+   "muro": {
+    "de": 0.0,
+    "a": 1.0,
+    "que": "muro",
+    "alto": 1.9,
+    "color": "blanco",
+    "acabado": "liso"
+   }
+  }
+ },
+ "nota": "Murete bajo de mármol blanco con barrotes finos gris claro: se ve todo el patio, con un limonero cargado. El piñón de la casa está pintado de amarillo ocre."
+}

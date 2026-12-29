@@ -1,0 +1,44 @@
+{
+ "id": "3376302XG9837E",
+ "calle": "Calle Islas Tabarca",
+ "seguro": 0.8,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 33.67,
+     "que": "hueco"
+    }
+   ],
+   "vista": [
+    [
+     27.6,
+     34.65,
+     6.56,
+     33.33,
+     2.5
+    ]
+   ]
+  },
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 17.69,
+     "que": "hueco"
+    }
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "plana",
+   "pretil": 0.5
+  }
+ },
+ "nota": "El mismo solar de tierra que el de al lado: no hay nada que los separe."
+}

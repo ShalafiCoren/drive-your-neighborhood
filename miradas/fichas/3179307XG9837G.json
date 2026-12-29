@@ -1,0 +1,440 @@
+{
+ "id": "3179307XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -1.6,
+     "a": 0.75,
+     "que": "muro",
+     "alto": 1.05,
+     "base": {
+      "alto": 0.58,
+      "color": "#e4d6c0",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 0.75,
+     "a": 1.15,
+     "que": "pilar",
+     "alto": 1.12,
+     "color": "#e4d6c0",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 1.15,
+     "a": 3.4,
+     "que": "muro",
+     "alto": 1.05,
+     "base": {
+      "alto": 0.58,
+      "color": "#e4d6c0",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 3.4,
+     "a": 3.85,
+     "que": "pilar",
+     "alto": 1.12,
+     "color": "#e4d6c0",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 3.85,
+     "a": 6.2,
+     "que": "muro",
+     "alto": 1.05,
+     "base": {
+      "alto": 0.58,
+      "color": "#e4d6c0",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 6.2,
+     "a": 6.65,
+     "que": "pilar",
+     "alto": 1.12,
+     "color": "#e4d6c0",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 6.65,
+     "a": 10.2,
+     "que": "muro",
+     "alto": 1.05,
+     "base": {
+      "alto": 0.58,
+      "color": "#e4d6c0",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 10.2,
+     "a": 18.95,
+     "que": "muro",
+     "alto": 1.02,
+     "color": "#e4d6c0",
+     "acabado": "liso"
+    },
+    {
+     "de": 18.95,
+     "a": 24.9,
+     "que": "muro",
+     "alto": 2.98,
+     "color": "blanco",
+     "acabado": "rugoso",
+     "zocalo": {
+      "alto": 0.9,
+      "color": "blanco",
+      "acabado": "liso"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": -1.7,
+     "ancho": 11.9,
+     "z0": 1.0,
+     "z1": 2.15,
+     "fondo": 0.1,
+     "recortada": true,
+     "follaje": "#6b6a3a"
+    },
+    {
+     "que": "seto",
+     "x": 10.2,
+     "ancho": 8.7,
+     "z0": 1.0,
+     "z1": 2.15,
+     "fondo": 0.1,
+     "recortada": true,
+     "follaje": "#636a34"
+    },
+    {
+     "que": "limonero",
+     "x": 0.8,
+     "ancho": 3.4,
+     "z0": 2.1,
+     "z1": 4.3,
+     "fondo": 2.5,
+     "fruta": 0.4,
+     "follaje": "#8f8f3c"
+    },
+    {
+     "que": "arbol",
+     "x": -2.4,
+     "ancho": 3.1,
+     "z0": 2.1,
+     "z1": 4.6,
+     "fondo": 2.5,
+     "denso": 0.2,
+     "follaje": "#a9b25a"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     0.85,
+     3.73,
+     1.4,
+     2.09
+    ],
+    [
+     0.9,
+     9.4,
+     3.73,
+     1.4,
+     2.09
+    ],
+    [
+     9.45,
+     14.95,
+     4.96,
+     15.78,
+     2.075
+    ],
+    [
+     15.0,
+     26.0,
+     4.96,
+     15.78,
+     2.075
+    ]
+   ],
+   "linea": [
+    [
+     18.37,
+     -287.41
+    ],
+    [
+     32.67,
+     -266.9
+    ]
+   ]
+  },
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.15,
+     "que": "muro",
+     "alto": 0.95,
+     "base": {
+      "alto": 0.48,
+      "color": "#eedfc0",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 2.15,
+     "a": 2.65,
+     "que": "pilar",
+     "alto": 2.3,
+     "color": "#eedfc0",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 2.65,
+     "a": 3.45,
+     "que": "puerta",
+     "alto": 2.2,
+     "color": "#cfd8e2",
+     "hoja": "chapa",
+     "arco": true,
+     "adorno": true
+    },
+    {
+     "de": 3.45,
+     "a": 3.95,
+     "que": "pilar",
+     "alto": 2.3,
+     "color": "#eedfc0",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 3.95,
+     "a": 6.1,
+     "que": "muro",
+     "alto": 0.95,
+     "base": {
+      "alto": 0.48,
+      "color": "#eedfc0",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 6.1,
+     "a": 6.65,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "#eedfc0",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 6.65,
+     "a": 9.7,
+     "que": "muro",
+     "alto": 0.95,
+     "base": {
+      "alto": 0.48,
+      "color": "#eedfc0",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 9.7,
+     "a": 10.07,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "#eedfc0",
+     "acabado": "liso",
+     "remate": "redondo"
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": -0.4,
+     "ancho": 2.6,
+     "z0": 0.5,
+     "z1": 2.5,
+     "fondo": 0.1,
+     "recortada": true,
+     "seca": true,
+     "follaje": "#8d755c"
+    },
+    {
+     "que": "seto",
+     "x": 3.9,
+     "ancho": 6.0,
+     "z0": 0.5,
+     "z1": 2.45,
+     "fondo": 0.1,
+     "recortada": true,
+     "follaje": "#7a7440"
+    },
+    {
+     "que": "arbusto",
+     "x": 1.6,
+     "ancho": 2.2,
+     "z0": 2.1,
+     "z1": 3.1,
+     "fondo": 0.4
+    },
+    {
+     "que": "arbol",
+     "x": 2.3,
+     "ancho": 3.6,
+     "z0": 2.7,
+     "z1": 4.5,
+     "fondo": 1.5,
+     "denso": 0.4,
+     "follaje": "#6e4a3c"
+    },
+    {
+     "que": "limonero",
+     "x": 5.3,
+     "ancho": 2.1,
+     "z0": 2.3,
+     "z1": 3.8,
+     "fondo": 2.0,
+     "fruta": 0.4,
+     "follaje": "#8f8f3c"
+    },
+    {
+     "que": "arbol",
+     "x": 6.2,
+     "ancho": 4.6,
+     "z0": 2.3,
+     "z1": 5.3,
+     "fondo": 2.0,
+     "denso": 0.2,
+     "follaje": "#a9b25a"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.3,
+     "z": 0.0,
+     "ancho": 0.45,
+     "alto": 0.35,
+     "color": "#9aa3ab"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     3.45,
+     4.29,
+     4.28,
+     2.11
+    ],
+    [
+     3.5,
+     11.05,
+     4.29,
+     4.28,
+     2.11
+    ]
+   ],
+   "linea": [
+    [
+     9.12,
+     -283.06
+    ],
+    [
+     17.52,
+     -288.61
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "rugoso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco",
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 12.4,
+    "z": 1.2,
+    "ancho": 0.9,
+    "alto": 1.0,
+    "fondo": 2.8,
+    "reja": true,
+    "marco": "blanco"
+   }
+  ],
+  "chimeneas": [
+   {
+    "x": 17.8,
+    "z1": 3.05,
+    "ancho": 0.4,
+    "color": "blanco",
+    "fondo": 2.0,
+    "forma": "torre"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 5.1,
+    "z1": 4.3,
+    "fondo": 6.0
+   },
+   {
+    "x": 12.2,
+    "z1": 4.4,
+    "fondo": 6.0
+   }
+  ]
+ },
+ "nota": "Seto de ciprés marrón verdoso cortado a escuadra sobre murete crema con celosía; detrás, un piñón blanco de relieve muy marcado y, a la derecha, un cuerpo blanco sin ventanas que llega hasta la acera."
+}

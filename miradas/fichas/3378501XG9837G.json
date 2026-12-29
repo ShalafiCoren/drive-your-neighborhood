@@ -1,0 +1,181 @@
+{
+ "id": "3378501XG9837G",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.9,
+ "cambio": "retocada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.67,
+     "que": "cochera",
+     "alto": 1.9,
+     "color": "blanco",
+     "hoja": "chapa",
+     "hojas": 1
+    },
+    {
+     "de": 2.67,
+     "a": 3.4,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 3.4,
+     "a": 19.6,
+     "que": "muro",
+     "alto": 0.87,
+     "color": "blanco",
+     "acabado": "cal"
+    },
+    {
+     "de": 19.6,
+     "a": 20.09,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    }
+   ],
+   "verde": [
+    {
+     "que": "hiedra",
+     "x": 3.35,
+     "ancho": 16.4,
+     "z0": 0.87,
+     "z1": 2.1,
+     "fondo": 0.0,
+     "recortada": true,
+     "follaje": "#5d6b37"
+    },
+    {
+     "que": "pindo",
+     "x": 8.9,
+     "ancho": 2.4,
+     "z0": 2.1,
+     "z1": 4.2,
+     "fondo": 2.5,
+     "follaje": "#8a9a4a"
+    },
+    {
+     "que": "cheflera",
+     "x": 11.0,
+     "ancho": 2.2,
+     "z0": 2.1,
+     "z1": 4.2,
+     "fondo": 2.0,
+     "follaje": "#5f7a3a"
+    },
+    {
+     "que": "olivo",
+     "x": 13.4,
+     "ancho": 6.4,
+     "z0": 2.1,
+     "z1": 4.3,
+     "fondo": 2.5,
+     "follaje": "#8f957f"
+    },
+    {
+     "que": "buganvilla",
+     "x": 16.8,
+     "ancho": 3.2,
+     "z0": 2.1,
+     "z1": 3.0,
+     "fondo": 1.0,
+     "flores": 0.05,
+     "follaje": "#6b4a42"
+    },
+    {
+     "que": "yuca",
+     "x": 1.9,
+     "ancho": 0.85,
+     "z0": 2.0,
+     "z1": 2.85,
+     "fondo": 4.0
+    }
+   ],
+   "vista": [
+    [
+     -0.49,
+     0.1,
+     9.97,
+     1.06,
+     2.29
+    ],
+    [
+     0.11,
+     20.57,
+     9.97,
+     1.06,
+     2.29
+    ]
+   ],
+   "linea": [
+    [
+     264.28,
+     -287.7
+    ],
+    [
+     246.55,
+     -278.26
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "cal",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco",
+  "chimeneas": [
+   {
+    "x": 8.1,
+    "z1": 4.35,
+    "ancho": 0.62,
+    "color": "blanco",
+    "fondo": 9.0,
+    "forma": "torre"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 7.3,
+    "z1": 4.9,
+    "fondo": 9.0
+   }
+  ],
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 2.85,
+    "z": 1.35,
+    "ancho": 0.45,
+    "alto": 0.75,
+    "fondo": 8.0,
+    "reja": true,
+    "marco": "blanco"
+   },
+   {
+    "que": "ventana",
+    "x": 3.55,
+    "z": 1.35,
+    "ancho": 0.75,
+    "alto": 0.75,
+    "fondo": 8.0,
+    "reja": true,
+    "marco": "blanco"
+   }
+  ]
+ },
+ "nota": "Portón blanco de chapa acanalada, pilar encalado de cabeza redonda y un seto de hiedra cortado a escuadra sobre el murete; detrás, la casa blanca con su chimenea alta."
+}

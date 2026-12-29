@@ -1,0 +1,144 @@
+{
+ "id": "3178646XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.88,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.03,
+     "a": 1.25,
+     "que": "muro",
+     "alto": 1.6,
+     "base": {
+      "alto": 0.87,
+      "color": "piedra_clara",
+      "acabado": "piedra_irregular",
+      "material": "irregular_parda"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     }
+    },
+    {
+     "de": 1.25,
+     "a": 3.65,
+     "que": "cochera",
+     "alto": 2.0,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.35,
+     "hojas": 3,
+     "arco": true
+    },
+    {
+     "de": 3.65,
+     "a": 5.76,
+     "que": "muro",
+     "alto": 1.75,
+     "base": {
+      "alto": 0.83,
+      "color": "piedra_clara",
+      "acabado": "piedra_irregular",
+      "material": "irregular_parda"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "buganvilla",
+     "x": 0.85,
+     "ancho": 2.9,
+     "z0": 1.85,
+     "z1": 2.3,
+     "fondo": 0.1,
+     "flores": 0.0,
+     "follaje": "#7a5a48",
+     "denso": 0.8,
+     "seca": true
+    },
+    {
+     "que": "buganvilla",
+     "x": 3.55,
+     "ancho": 2.1,
+     "z0": 0.95,
+     "z1": 2.15,
+     "fondo": 0.1,
+     "flores": 0.0,
+     "follaje": "#86705a",
+     "denso": 0.45,
+     "seca": true
+    },
+    {
+     "que": "naranjo",
+     "x": 0.55,
+     "ancho": 2.1,
+     "z0": 1.6,
+     "z1": 2.4,
+     "fondo": 2.5
+    },
+    {
+     "que": "naranjo",
+     "x": 1.65,
+     "ancho": 1.6,
+     "z0": 0.9,
+     "z1": 2.0,
+     "fondo": 2.5
+    },
+    {
+     "que": "naranjo",
+     "x": 4.35,
+     "ancho": 1.4,
+     "z0": 2.0,
+     "z1": 2.9,
+     "fondo": 1.5
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.2,
+     "z": 0.05,
+     "ancho": 0.35,
+     "alto": 0.2,
+     "color": "gris"
+    }
+   ],
+   "vista": [
+    [
+     0.36,
+     5.67,
+     5.27,
+     -1.84
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_naranja",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "antenas": [
+   {
+    "x": 1.45,
+    "z1": 3.55
+   },
+   {
+    "x": 2.65,
+    "z1": 3.4
+   }
+  ]
+ },
+ "nota": "Cancela negra de tres hojas en arco, con la buganvilla seca trepando por encima."
+}

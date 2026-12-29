@@ -1,0 +1,222 @@
+{
+ "id": "3576902XG9837F",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.8,
+     "que": "muro",
+     "alto": 1.75,
+     "color": "#cdb3a0",
+     "acabado": "rugoso"
+    },
+    {
+     "de": 0.8,
+     "a": 11.1,
+     "que": "muro",
+     "alto": 1.62,
+     "base": {
+      "alto": 0.55,
+      "color": "#dccbb8",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "#d3c8bb"
+     },
+     "zocalo": {
+      "alto": 0.12,
+      "color": "#8f8a80",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 11.1,
+     "a": 11.7,
+     "que": "pilar",
+     "alto": 1.78,
+     "color": "#dccbb8",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 11.7,
+     "a": 19.4,
+     "que": "muro",
+     "alto": 1.58,
+     "base": {
+      "alto": 0.45,
+      "color": "#dccbb8",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "#d3c8bb"
+     },
+     "zocalo": {
+      "alto": 0.12,
+      "color": "#8f8a80",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 19.4,
+     "a": 20.0,
+     "que": "pilar",
+     "alto": 1.72,
+     "color": "#dccbb8",
+     "acabado": "rugoso",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": 0.4,
+     "ancho": 4.6,
+     "z0": 1.55,
+     "z1": 2.55,
+     "fondo": 0.3,
+     "follaje": "#6f7a5c"
+    },
+    {
+     "que": "seto",
+     "x": 6.2,
+     "ancho": 6.2,
+     "z0": 1.55,
+     "z1": 2.45,
+     "fondo": 0.5,
+     "follaje": "#6f7a5c",
+     "denso": 0.45
+    },
+    {
+     "que": "adelfa",
+     "x": 16.0,
+     "ancho": 3.8,
+     "z0": 1.55,
+     "z1": 2.7,
+     "fondo": 0.4,
+     "follaje": "#66733f",
+     "denso": 0.7
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     2.6,
+     6.55,
+     4.87,
+     2.08
+    ],
+    [
+     2.65,
+     14.55,
+     6.55,
+     4.87,
+     2.08
+    ],
+    [
+     14.6,
+     19.0,
+     5.91,
+     19.27,
+     2.19
+    ],
+    [
+     19.05,
+     20.35,
+     5.91,
+     19.27,
+     2.19
+    ]
+   ],
+   "linea": [
+    [
+     469.77,
+     -516.26
+    ],
+    [
+     453.86,
+     -505.16
+    ]
+   ]
+  },
+  "D": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.02,
+     "que": "muro",
+     "alto": 1.58,
+     "base": {
+      "alto": 0.45,
+      "color": "#dccbb8",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "#d3c8bb"
+     }
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     3.0,
+     4.8,
+     -3.94,
+     2.08
+    ]
+   ]
+  },
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 14.0,
+     "que": "muro",
+     "alto": 1.58,
+     "base": {
+      "alto": 0.45,
+      "color": "#dccbb8",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "#d3c8bb"
+     }
+    },
+    {
+     "de": 14.0,
+     "a": 30.0,
+     "que": "muro",
+     "alto": 2.1,
+     "color": "#d9cdc4",
+     "acabado": "bloque"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     23.55,
+     12.98,
+     -7.87,
+     2.08
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#e6d9c6",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron"
+  }
+ },
+ "nota": "Jardín de una urbanización con piscina, y la tapia que cualquiera del barrio reconoce: murete crema desconchado y, encima, celosía de hormigón de círculos grandes con rombitos alrededor. Dentro, pinos altos de tronco doble que dan sombra a media calle, y un ficus enorme y redondo."
+}

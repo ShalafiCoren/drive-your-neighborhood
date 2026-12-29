@@ -1,0 +1,168 @@
+{
+ "id": "3176919XG9837E",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.5,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.1,
+     "que": "muro",
+     "alto": 1.0,
+     "base": {
+      "alto": 0.44,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "balaustrada",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 2.1,
+     "a": 2.6,
+     "que": "pilar",
+     "alto": 1.05,
+     "color": "blanco",
+     "acabado": "azulejo",
+     "remate": "plano"
+    },
+    {
+     "de": 2.6,
+     "a": 3.48,
+     "que": "puerta",
+     "alto": 1.0,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.28,
+     "adorno": true
+    },
+    {
+     "de": 3.48,
+     "a": 3.98,
+     "que": "pilar",
+     "alto": 1.05,
+     "color": "blanco",
+     "acabado": "azulejo",
+     "remate": "plano"
+    },
+    {
+     "de": 3.98,
+     "a": 5.25,
+     "que": "muro",
+     "alto": 1.0,
+     "base": {
+      "alto": 0.44,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "balaustrada",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 5.25,
+     "a": 5.79,
+     "que": "pilar",
+     "alto": 1.03,
+     "color": "blanco",
+     "acabado": "azulejo",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbusto",
+     "x": 0.5,
+     "ancho": 1.5,
+     "z0": 1.0,
+     "z1": 1.9,
+     "fondo": 1.5,
+     "flor": "blanca",
+     "flores": 0.05,
+     "follaje": "#4f5a48",
+     "denso": 0.7
+    },
+    {
+     "que": "hibisco",
+     "x": 3.4,
+     "ancho": 2.6,
+     "z0": 0.95,
+     "z1": 2.3,
+     "fondo": 1.0,
+     "flor": "roja",
+     "flores": 0.03,
+     "follaje": "#55702f"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.05,
+     "z": 0.05,
+     "ancho": 0.28,
+     "alto": 0.2,
+     "color": "#dfe3e4"
+    }
+   ],
+   "linea": [
+    [
+     48.24,
+     -535.63
+    ],
+    [
+     44.8,
+     -540.29
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 1.95,
+    "z": 1.05,
+    "ancho": 0.68,
+    "alto": 0.75,
+    "fondo": 4.0,
+    "reja": true,
+    "marco": "negro",
+    "persiana": "blanco",
+    "baja": 1.0
+   },
+   {
+    "que": "puerta",
+    "x": 2.9,
+    "z": 0.55,
+    "ancho": 0.45,
+    "alto": 1.25,
+    "fondo": 4.0,
+    "marco": "marron_oscuro"
+   }
+  ],
+  "toldos": [
+   {
+    "x": 1.5,
+    "z": 2.05,
+    "ancho": 4.2,
+    "color": "verde",
+    "fondo": 3.5,
+    "rayas": "blanco"
+   }
+  ]
+ },
+ "nota": "Murete de azulejo blanco con balaustres blancos bajos y una puerta negra a la cintura bajo un arco fino de hierro; a la derecha, un hibisco grande y redondo. Vista solo en la foto de 2014: desde las paradas de esta calle no se alcanza."
+}

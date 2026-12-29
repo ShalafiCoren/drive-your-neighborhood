@@ -1,0 +1,185 @@
+#c Calle Islas Cíes entre la avenida y Majadahonda. Lado este (casas), de norte a sur; luego el lado oeste (parque, solar y casas).
+calle Calle Islas Cíes
+
+## 3378516 .9 retocada
+f A
+e -1.0
+t -.1 pilar 1.95 blanco:cal remate=redondo
+t 14.0 muro 1.93 base=.5:blanco:cal encima=lona:#46524e
+t 15.25 pilar 2.3 blanco:cal remate=plano
+t 18.0 cochera 2.07 #2b3c78 hoja=barrotes forro=#a2704c hojas=2
+t 19.3 pilar 2.3 blanco:cal remate=plano
+c contador 18.35 .15 .68x.5 granate
+c contador 14.75 .25 .35x.2 granate
+v pimentero 4.5-9.2 2.0-5.6 f=3 follaje=#9aa84e denso=.6
+v pino 8.7-12.7 2.6-8 f=7
+v adelfa 9.8-14.2 1.9-2.9 f=1 flores=.1 follaje=#66764a
+v limonero 3.1-4.6 1.9-3.0 f=3
+k blanco:cal teja:teja_marron remate=blanco petos=blanco hastial=blanco
+q .55 3.9 .7 blanco f=6 forma=torre
+q 4.65 3.4 .35 #cdbfa9 f=8 forma=torre
+o -.7 2.45 3.5 #7a5236 f=3
+h ventana 1.8 1.3 .8x.8 f=5 marco=#8a5a34
+h ventana 4.85 1.2 1.3x.9 f=7 marco=negro
+h ventana 7.25 1.2 .75x.9 f=7 reja marco=blanco
+n Murete blanco encalado muy bajo y una tela tensada gris verdosa hasta 1,9 m; cancela azul marino forrada de caña rojiza. Detrás, un pimentero que cuelga y un pino grande. Una pérgola de madera marrón (el «toldo» marrón) en el porche.
+
+## 3378515 .9 reformada
+f B
+e -1.25
+t -.4 pilar 2.65 blanco:liso remate=plano
+t 1.9 cochera 2.1 granate hoja=barrotes forro=#8e6058 portada=2.9:blanco:recta:teja_roja hojas=2
+t 2.75 pilar 2.65 blanco:liso remate=plano
+t 18.6 muro .97 blanco:liso
+v seto 2.7-18.4 .95-2.35 f=.1 recortada follaje=#45542c
+c contador 2.2 .2 .33x.2 granate
+k blanco:liso teja:teja_marron remate=blanco petos=blanco hastial=blanco
+q 5.4 3.7 .6 blanco f=7 forma=torre
+q 15.2 3.7 .35 blanco f=7
+a 4.6 4.7 f=8
+n Portada blanca con su tejadillo de teja roja a dos aguas y cancela granate; luego, seto de ciprés cortado a escuadra sobre murete blanco, con la esquina en curva.
+
+## 3277512 .85 retocada
+f B
+L 183.39,-331.17 170.33,-351.39
+e -1.0
+t 1.3 cochera 1.75 blanco hoja=chapa hojas=2
+t 4.7 muro 1.75 base=1.02:#8f776c:aplacado encima=chapa:blanco
+t 5.75 pilar 1.75 blanco:liso remate=bola
+t 6.6 puerta 1.75 #6f5343 hoja=barrotes forro=#6f5343 forro_delante
+t 8.85 muro 1.55 base=1.15:blanco:liso encima=celosia:blanco celosia=aspas
+t 11.1 cochera 1.7 #6f5343 hoja=barrotes forro=#6f5343 forro_delante hojas=2
+t 11.7 muro 1.55 base=1.15:blanco:liso encima=celosia:blanco celosia=aspas
+t 14.1 cochera 1.85 blanco hoja=chapa hojas=2 arco
+t 16.1 muro 1.55 base=1.12:#a09d99:rugoso encima=celosia:blanco celosia=aspas
+t 17.25 puerta 1.9 blanco hoja=chapa arco
+t 18.35 muro 1.55 base=1.12:#a09d99:rugoso encima=celosia:blanco celosia=aspas
+t 19.35 puerta 1.65 #6f9a92 hoja=mixta chapa=.5 forro=#6f9a92 arco
+t 21.75 muro 1.6 base=1.15:#c6b19a:aplacado encima=celosia:blanco celosia=aspas
+t 24.6 cochera 1.8 #6f9a92 hoja=mixta chapa=.5 forro=#6f9a92 arco hojas=2
+t 25.0 pilar 1.75 #c6b19a:aplacado remate=bola
+c contador 17.35 .1 .75x1.15 blanco
+v buganvilla 17.2-18.8 1.35-2.15 f=.2 flor=fucsia flores=.6
+V -.3-4.95 duplex_balaustrada eje=3.1 pared=#8f776c canto=#b9a58e teja=#5e5954 toldo=#a98d80:blanco antena aire
+V 4.95-10.2 duplex_balaustrada eje=8.9 pared=#a39f9c canto=#b9a58e teja=#5e5954 contraventana=#6f5343 antena
+V 12.5-18.05 duplex_balaustrada eje=15.6 mete=1.2 pared=#a5a19d canto=#d6c08f teja=#55504c contraventana=blanco antena
+V 18.05-23.6 duplex_balaustrada eje=20.6 mete=1.2 pared=#c6b19a canto=blanco teja=#55504c contraventana=blanco toldo=#d9c7a8:blanco parabolica
+k #a39f9c:rugoso teja:#5e5954 remate=#b9a58e petos=blanco
+o 9 2.5 3.8 blanco f=1.5
+o 15.4 2.35 2.2 #f0c419 f=1.2
+n Cuatro dúplex de la misma obra, cada uno pintado a su manera: piedra marrón rojiza, blanco, gris y piedra clara. Los cuatro con balcón corrido de balaustres blancos en la planta de arriba, tejado de teja gris oscura y una buhardilla en punta. En la calle, una vela de sombra blanca y otra amarilla. La celosía de la tapia es de abanicos.
+
+## 3277511 .9 reformada
+f A
+t .4 muro 1.7 blanco:liso
+t .95 pilar 2.25 blanco:liso remate=redondo
+t 3.4 muro 2.17 base=1.27:blanco:liso encima=lamas:#353d49
+t 3.9 pilar 2.25 blanco:liso remate=redondo
+t 6.35 muro 2.17 base=1.27:blanco:liso encima=lamas:#353d49
+t 6.9 pilar 2.25 blanco:liso remate=redondo
+t 9.3 muro 2.17 base=1.27:blanco:liso encima=lamas:#353d49
+t 9.9 pilar 2.25 blanco:liso remate=redondo
+t 12.25 muro 2.17 base=1.27:blanco:liso encima=lamas:#353d49
+t 12.8 pilar 2.25 blanco:liso remate=redondo
+t 13.5 puerta 2.2 #353d49 hoja=lamas
+t 14.45 pilar 2.25 blanco:liso remate=redondo
+t 16.65 muro 2.17 base=1.27:blanco:liso encima=lamas:#353d49
+t 17.2 pilar 2.25 blanco:liso remate=redondo
+t 19.5 muro 2.17 base=1.27:blanco:liso encima=lamas:#353d49
+t 20.05 pilar 2.25 blanco:liso remate=redondo
+t 22.65 cochera 2.2 #353d49 hoja=lamas hojas=1
+t 24.1 pilar 2.25 blanco:liso remate=redondo
+c contador 23.05 .05 .65x1.05 blanco
+v pino 2.8-7.0 2.2-8 f=4
+v pimentero 9-17 2.2-7.5 f=3 follaje=#77803f
+v pimentero 17-22 2.2-5.8 f=3 follaje=#8a9448
+v washingtonia 15.4-18.8 2.0-12 f=1.8
+v washingtonia 16.8-20.6 2.0-12 f=2.2
+v washingtonia 20.8-22.2 2.4-4.7 f=14
+k #d3c6b4:liso teja:teja_marron remate=blanco petos=blanco
+q 21.6 3.9 .8 #9a7663 f=9 forma=torre
+n Tapia blanca nueva de cantos redondos con paños de lamas finas gris antracita metidos entre pilares, todos iguales; puerta y portón de las mismas lamas. Detrás no se ve casi casa: un pimentero enorme, un pino y dos palmeras de tronco grueso.
+
+## 3277510 .9 reformada
+f A
+t 3.55 cochera 1.97 #3f4a59 hoja=lamas hojas=1
+t 5.65 muro 2.12 blanco:liso
+t 8.1 puerta 2.45 blanco hoja=chapa portada=2.65:blanco:recta
+t 8.8 pilar 2.15 #b39a86:piedra_irregular remate=plano
+t 9.4 pilar 2.15 blanco:liso remate=redondo
+t 23.4 muro 2.1 base=1.1:blanco:liso encima=lamas:#3f4a59
+v pindo 3.3-7.9 1.9-3.9 f=1.5 follaje=#8fa24a
+v washingtonia 5.2-7 2.4-4.7 f=14
+v pindo 8.9-13.2 2.1-4.7 f=2.5 follaje=#5f7040
+v arbol 12.5-17.4 2.0-5.6 f=1.2 follaje=#a3b83f denso=.7
+v arbol 15.3-18.5 2.1-5.3 f=3 follaje=#7f8a3c denso=.7
+v pindo 17.6-19.2 2.1-2.8 f=1.5 follaje=#9aa84a
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+h ventana .65 2.5 .25x.35 f=7 marco=antracita
+h ventana 1.95 2.5 .25x.35 f=7 marco=antracita
+n Tapia blanca con cancela y lamas anchas azul grisáceo; entrada en hueco bajo una losa blanca volada, con un pilar de piedra irregular rojiza al lado (la «puerta» blanca de la ficha es ese hueco). Un árbol verde lima muy llamativo vuela por encima.
+
+## 3277508 .85 igual
+f A
+t 21.3 muro .32 blanco:liso
+t 24.47 muro 1.85 base=.03:gris:liso encima=malla:#1f6b58 dib=lisa
+v hiedra -.5-21.5 .25-2.02 f=0 recortada follaje=#55652f
+v adelfa -1-1 1.2-3.8 f=.8 flor=blanca flores=.25
+v hibisco 9.6-11.9 2-3.6 f=1.5 flor=rosa flores=.12
+v ficus 12.4-20.6 2.0-5.6 f=1.5 follaje=#4a5236
+v washingtonia 20-23.4 0-11 f=.6 tronco=.75
+v washingtonia 21.4-24.8 0-11 f=.9 tronco=.75
+v palmito 22-24 .2-2.1 f=.4
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+h ventana 20.9 1.35 1.1x.9 f=8.5 reja marco=negro
+q 16.1 5.3 .8 blanco f=8.5 forma=torre
+q 21.5 4.55 .6 blanco f=11 forma=torre
+i 20.2 3.9 f=8.5
+i 20.2 3.4 f=8.5
+n Seto de hiedra cortado a escuadra, de punta a punta, sobre un murete blanco muy bajo; al final, dos troncos de palmera gordísimos juntos y una valla de malla verde. Detrás, un piñón blanco con una chimenea alta.
+
+#c ---------------------------------------------------------------- lado oeste, de norte a sur
+## 3279102 .9 igual
+f B
+t 37.3 muro 1.8 base=.02:gris:liso encima=malla:galvanizado dib=rombos
+t 39.5 hueco
+f A
+L 100.39,-346.42 137.53,-371.51
+t 44.8 muro 1.8 base=.02:gris:liso encima=malla:galvanizado dib=rombos
+k blanco:liso plana pretil=.5
+n Solar vallado con malla de rombos y postes grises, uno cada 2,3 m; dentro, hierba seca alta y matas verdes sueltas. Al fondo se ve la residencia de piedra rosada.
+
+## 3178628 .85 retocada
+f A
+e -.95
+t 2.25 muro 2.68 #b9b1a8:aplacado zocalo=1.0:#8f7768:mosaico
+t 4.75 cochera 2.2 negro hoja=mixta chapa=.65 forro=blanco arco adorno hojas=2
+t 5.2 pilar 2.0 #b9b1a8:aplacado remate=plano zocalo=1.0:#8f7768:mosaico
+t 7.85 muro 1.95 base=1.0:#8f7768:mosaico encima=celosia:.6:blanco,chapa:blanco
+t 8.3 pilar 2.0 #b9b1a8:aplacado remate=plano zocalo=1.0:#8f7768:mosaico
+t 10.7 muro 1.95 base=1.0:#8f7768:mosaico encima=celosia:.6:blanco,chapa:blanco
+t 11.15 pilar 2.0 #b9b1a8:aplacado remate=plano zocalo=1.0:#8f7768:mosaico
+t 13.7 muro 1.95 base=1.0:#8f7768:mosaico encima=celosia:.6:blanco,chapa:blanco
+t 14.15 pilar 2.0 #b9b1a8:aplacado remate=plano zocalo=1.0:#8f7768:mosaico
+t 16.55 muro 1.95 base=1.0:#8f7768:mosaico encima=celosia:.6:blanco,chapa:blanco
+t 17.2 pilar 2.0 #b9b1a8:aplacado remate=plano zocalo=1.0:#8f7768:mosaico
+t 19.75 muro 1.95 base=1.0:#8f7768:mosaico encima=celosia:.6:blanco,chapa:blanco
+t 20.2 pilar 2.0 #b9b1a8:aplacado remate=plano zocalo=1.0:#8f7768:mosaico
+v arbol 8-12 1.95-3.9 f=2 follaje=#56663f
+v enredadera 12.4-15.6 1.7-3.1 f=.5 follaje=#4f5d42 denso=.7
+v arbusto 16.6-20 1.8-3.2 f=1 follaje=#6a7d3c
+f B
+t .4 pilar 2.1 #e3d5c6:aplacado remate=plano
+t 4.2 muro 1.8 base=1.05:#8f7768:mosaico encima=muro_calado:.25:#e3d5c6,celosia:#e6dcc4
+t 4.75 pilar 2.45 #e3d5c6:aplacado zocalo=1.05:#8f7768:mosaico
+t 5.5 puerta 2.15 negro hoja=barrotes forro=#2b2b2b portada=2.6:#e3d5c6:recta:teja_rojiza
+t 6.0 pilar 2.45 #e3d5c6:aplacado zocalo=1.05:#8f7768:mosaico
+t 7.7 muro 1.8 base=1.05:#8f7768:mosaico encima=muro_calado:.25:#e3d5c6,celosia:#e6dcc4
+t 8.1 pilar 2.1 #e3d5c6:aplacado remate=plano
+c contador 7.1 .05 .35x.25 #a9a7a2
+v buganvilla -.4-4.6 1.75-3.4 f=.2 flor=fucsia flores=.45 follaje=#4a4038
+v buganvilla 3.6-8.0 2.5-3.9 f=.4 flor=fucsia flores=.45 follaje=#5a4c3c
+v arbusto 6.1-8.4 1.8-3.3 f=.3 denso=.5 follaje=#6a5c44
+k #d8ccc2:liso teja:teja_marron remate=#d8ccc2 petos=#d8ccc2 hastial=#d8ccc2
+o 11.1 2.75 2.2 #1f9b78 f=2
+n Tapia de mosaico pequeño marrón hasta un metro, celosía blanca de estrellas entre pilares grises y cancela negra en arco con medallones; detrás, el piñón ciego y liso de la casa. Por Calle Móstoles, una buganvilla fucsia enorme cubre toda la tapia y salta por encima de la puerta.

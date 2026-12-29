@@ -1,0 +1,121 @@
+{
+ "id": "3178638XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.04,
+     "a": 2.23,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 0.95,
+      "color": "piedra_gris",
+      "acabado": "piedra",
+      "material": "pizarra_ocre"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     },
+     "albardilla": "blanco_sucio"
+    },
+    {
+     "de": 2.23,
+     "a": 4.75,
+     "que": "cochera",
+     "alto": 2.25,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.4,
+     "hojas": 3,
+     "arco": true,
+     "adorno": true
+    },
+    {
+     "de": 4.75,
+     "a": 6.27,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 0.95,
+      "color": "piedra_gris",
+      "acabado": "piedra",
+      "material": "pizarra_ocre"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     },
+     "albardilla": "blanco_sucio"
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 0.3,
+     "ancho": 2.2,
+     "z0": 1.2,
+     "z1": 2.7,
+     "fondo": 1.5
+    },
+    {
+     "que": "naranjo",
+     "x": 2.5,
+     "ancho": 3.4,
+     "z0": 1.9,
+     "z1": 2.7,
+     "fondo": 2.0
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.66,
+     "z": 0.0,
+     "ancho": 0.36,
+     "alto": 0.24,
+     "color": "gris_claro"
+    }
+   ],
+   "vista": [
+    [
+     0.01,
+     0.37,
+     5.96,
+     1.3
+    ],
+    [
+     0.38,
+     5.94,
+     5.96,
+     1.3
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "arena",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "antenas": [
+   {
+    "x": 1.75,
+    "z1": 3.6
+   },
+   {
+    "x": 4.65,
+    "z1": 4.2
+   }
+  ]
+ },
+ "nota": "Pizarra gris con piezas ocres y cancela negra en arco abierta de barrotes; dos naranjos a los lados."
+}

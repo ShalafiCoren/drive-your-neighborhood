@@ -1,0 +1,123 @@
+{
+ "id": "3179314XG9837G",
+ "calle": "(sin nombre)",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.55,
+     "que": "muro",
+     "alto": 1.95,
+     "base": {
+      "alto": 0.7,
+      "color": "#ead2b0",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco",
+      "vertical": true
+     },
+     "zocalo": {
+      "alto": 0.2,
+      "color": "#cfcdc8",
+      "acabado": "aplacado"
+     }
+    },
+    {
+     "de": 0.55,
+     "a": 1.1,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "#e9e4da",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 1.1,
+     "a": 1.95,
+     "que": "puerta",
+     "alto": 1.7,
+     "color": "blanco",
+     "hoja": "lamas",
+     "vertical": true
+    },
+    {
+     "de": 1.95,
+     "a": 2.5,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "#e9e4da",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 2.5,
+     "a": 3.9,
+     "que": "muro",
+     "alto": 1.95,
+     "base": {
+      "alto": 0.7,
+      "color": "#ead2b0",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco",
+      "vertical": true
+     },
+     "zocalo": {
+      "alto": 0.2,
+      "color": "#cfcdc8",
+      "acabado": "aplacado"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbol",
+     "x": -0.2,
+     "ancho": 3.4,
+     "z0": 2.0,
+     "z1": 5.4,
+     "fondo": 2.0,
+     "denso": 0.5,
+     "follaje": "#5f6139"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     4.9,
+     7.02,
+     4.56,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     -26.8,
+     -259.35
+    ],
+    [
+     -23.5,
+     -261.45
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Rincón de la esquina: puertecita blanca de tablas entre dos pilares de losa clara, paños color crema y un aro de hierro por encima. Detrás, un árbol alto a medio pelar."
+}

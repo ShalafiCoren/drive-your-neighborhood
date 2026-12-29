@@ -1,0 +1,156 @@
+{
+ "id": "3178654XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.88,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.05,
+     "a": 1.3,
+     "que": "muro",
+     "alto": 1.95,
+     "base": {
+      "alto": 0.53,
+      "color": "blanco_roto",
+      "acabado": "rugoso",
+      "material": "tirolesa_gruesa"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.46,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "negro",
+       "adorno": true
+      }
+     ]
+    },
+    {
+     "de": 1.3,
+     "a": 1.75,
+     "que": "pilar",
+     "alto": 1.15,
+     "color": "blanco_roto",
+     "acabado": "rugoso",
+     "material": "tirolesa_gruesa",
+     "remate": "redondo"
+    },
+    {
+     "de": 1.75,
+     "a": 2.57,
+     "que": "puerta",
+     "alto": 1.95,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.35,
+     "adorno": true
+    },
+    {
+     "de": 2.57,
+     "a": 3.0,
+     "que": "pilar",
+     "alto": 1.15,
+     "color": "blanco_roto",
+     "acabado": "rugoso",
+     "material": "tirolesa_gruesa",
+     "remate": "redondo"
+    },
+    {
+     "de": 3.0,
+     "a": 5.32,
+     "que": "muro",
+     "alto": 1.95,
+     "base": {
+      "alto": 0.53,
+      "color": "blanco_roto",
+      "acabado": "rugoso",
+      "material": "tirolesa_gruesa"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.46,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "negro",
+       "adorno": true
+      }
+     ]
+    },
+    {
+     "de": 5.32,
+     "a": 5.53,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "blanco_roto",
+     "acabado": "rugoso",
+     "material": "tirolesa_gruesa",
+     "remate": "redondo"
+    }
+   ],
+   "verde": [
+    {
+     "que": "limonero",
+     "x": 0.35,
+     "ancho": 1.6,
+     "z0": 1.95,
+     "z1": 3.4,
+     "fondo": 2.0
+    },
+    {
+     "que": "limonero",
+     "x": 2.05,
+     "ancho": 1.5,
+     "z0": 1.95,
+     "z1": 3.7,
+     "fondo": 2.0
+    },
+    {
+     "que": "naranjo",
+     "x": 3.55,
+     "ancho": 1.7,
+     "z0": 1.3,
+     "z1": 3.6,
+     "fondo": 1.8,
+     "fruta": 0.2
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 4.9,
+     "z": 0.0,
+     "ancho": 0.38,
+     "alto": 0.22,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     0.36,
+     5.33,
+     5.9,
+     6.25
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "crema"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Dos limoneros y un naranjo por encima de la reja; la casa casi no se ve."
+}

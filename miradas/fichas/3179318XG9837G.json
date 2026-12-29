@@ -1,0 +1,131 @@
+{
+ "id": "3179318XG9837G",
+ "calle": "(sin nombre)",
+ "seguro": 0.88,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.3,
+     "que": "muro",
+     "alto": 2.0,
+     "color": "#cdb9a3",
+     "acabado": "piedra_irregular"
+    },
+    {
+     "de": 0.3,
+     "a": 2.1,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.08,
+      "color": "#cdb9a3",
+      "acabado": "piedra_irregular"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 2.1,
+     "a": 2.8,
+     "que": "muro",
+     "alto": 2.0,
+     "color": "#cdb9a3",
+     "acabado": "piedra_irregular"
+    },
+    {
+     "de": 2.8,
+     "a": 3.5,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "blanco",
+     "hoja": "lamas"
+    },
+    {
+     "de": 3.5,
+     "a": 4.1,
+     "que": "muro",
+     "alto": 2.0,
+     "color": "#cdb9a3",
+     "acabado": "piedra_irregular"
+    },
+    {
+     "de": 4.1,
+     "a": 5.6,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.08,
+      "color": "#cdb9a3",
+      "acabado": "piedra_irregular"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 5.6,
+     "a": 6.15,
+     "que": "muro",
+     "alto": 2.0,
+     "color": "#cdb9a3",
+     "acabado": "piedra_irregular"
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 1.9,
+     "ancho": 4.0,
+     "z0": 2.0,
+     "z1": 3.8,
+     "fondo": 1.8,
+     "fruta": 0.15,
+     "follaje": "#86903e"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     0.05,
+     2.7,
+     -3.28,
+     2.1
+    ],
+    [
+     0.1,
+     7.15,
+     2.85,
+     6.65,
+     2.18
+    ]
+   ],
+   "linea": [
+    [
+     -40.6,
+     -278.65
+    ],
+    [
+     -37.0,
+     -273.65
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Tapia de piedra rosada en relieve con dos ventanas de lamas blancas y puerta blanca igual."
+}

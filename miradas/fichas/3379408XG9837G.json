@@ -1,0 +1,443 @@
+{
+ "id": "3379408XG9837G",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.85,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.6,
+     "a": 1.1,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "blanco",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 1.1,
+     "a": 4.3,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.5,
+      "color": "blanco",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#4c3830"
+     }
+    },
+    {
+     "de": 4.3,
+     "a": 4.85,
+     "que": "pilar",
+     "alto": 2.3,
+     "color": "blanco",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 4.85,
+     "a": 7.05,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.5,
+      "color": "blanco",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#4c3830"
+     }
+    },
+    {
+     "de": 7.05,
+     "a": 7.5,
+     "que": "pilar",
+     "alto": 2.4,
+     "color": "blanco",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 7.5,
+     "a": 8.6,
+     "que": "puerta",
+     "alto": 2.1,
+     "color": "#4c3830",
+     "hoja": "lamas",
+     "portada": {
+      "alto": 2.55,
+      "color": "blanco",
+      "forma": "recta"
+     }
+    },
+    {
+     "de": 8.6,
+     "a": 9.05,
+     "que": "pilar",
+     "alto": 2.3,
+     "color": "blanco",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 9.05,
+     "a": 11.2,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.5,
+      "color": "blanco",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#4c3830"
+     }
+    },
+    {
+     "de": 11.2,
+     "a": 11.65,
+     "que": "pilar",
+     "alto": 2.3,
+     "color": "blanco",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 11.65,
+     "a": 15.4,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.5,
+      "color": "blanco",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#4c3830"
+     }
+    },
+    {
+     "de": 15.4,
+     "a": 15.85,
+     "que": "pilar",
+     "alto": 2.3,
+     "color": "blanco",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 15.85,
+     "a": 19.7,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.5,
+      "color": "blanco",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#4c3830"
+     }
+    },
+    {
+     "de": 19.7,
+     "a": 20.05,
+     "que": "pilar",
+     "alto": 2.3,
+     "color": "blanco",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 20.05,
+     "a": 24.25,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.5,
+      "color": "blanco",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#4c3830"
+     }
+    },
+    {
+     "de": 24.25,
+     "a": 24.85,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "blanco",
+     "acabado": "rugoso",
+     "remate": "plano"
+    }
+   ],
+   "vista": [
+    [
+     -0.49,
+     15.55,
+     13.53,
+     14.83,
+     2.29
+    ],
+    [
+     15.57,
+     25.76,
+     13.53,
+     14.83,
+     2.29
+    ]
+   ],
+   "linea": [
+    [
+     263.09,
+     -259.25
+    ],
+    [
+     284.09,
+     -273.29
+    ]
+   ]
+  },
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 3.45,
+     "que": "muro",
+     "alto": 2.25,
+     "base": {
+      "alto": 1.45,
+      "color": "#8f8c87",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#2e2623"
+     }
+    },
+    {
+     "de": 3.45,
+     "a": 3.95,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "blanco_sucio",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 3.95,
+     "a": 5.8,
+     "que": "muro",
+     "alto": 2.25,
+     "base": {
+      "alto": 1.45,
+      "color": "#8f8c87",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#2e2623"
+     }
+    },
+    {
+     "de": 5.8,
+     "a": 10.98,
+     "que": "muro",
+     "alto": 2.4,
+     "color": "#a5a29d",
+     "acabado": "bloque"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.55,
+     21.53,
+     -18.73,
+     2.09
+    ]
+   ]
+  },
+  "D": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 4.1,
+     "que": "muro",
+     "alto": 1.95,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 4.1,
+     "a": 6.7,
+     "que": "cochera",
+     "alto": 2.0,
+     "color": "#2b2d33",
+     "hoja": "barrotes",
+     "forro": "#2b2d33",
+     "forro_delante": true,
+     "hojas": 1
+    },
+    {
+     "de": 6.7,
+     "a": 7.14,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "rugoso",
+     "remate": "plano"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     8.1,
+     13.93,
+     9.93,
+     2.03
+    ]
+   ],
+   "linea": [
+    [
+     257.4,
+     -255.0
+    ],
+    [
+     262.84,
+     -259.62
+    ]
+   ]
+  },
+  "E": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 14.6,
+     "que": "muro",
+     "alto": 1.95,
+     "color": "blanco",
+     "acabado": "liso"
+    }
+   ],
+   "vista": [
+    [
+     5.9,
+     15.6,
+     9.16,
+     31.3,
+     1.72
+    ]
+   ],
+   "linea": [
+    [
+     266.0,
+     -243.2
+    ],
+    [
+     257.4,
+     -255.0
+    ]
+   ]
+  },
+  "F": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 6.43,
+     "que": "muro",
+     "alto": 1.95,
+     "color": "blanco",
+     "acabado": "liso"
+    }
+   ],
+   "linea": [
+    [
+     270.5,
+     -238.6
+    ],
+    [
+     266.0,
+     -243.2
+    ]
+   ]
+  },
+  "G": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 3.31,
+     "que": "muro",
+     "alto": 1.95,
+     "color": "blanco",
+     "acabado": "liso"
+    }
+   ],
+   "linea": [
+    [
+     273.5,
+     -237.2
+    ],
+    [
+     270.5,
+     -238.6
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "rugoso",
+  "cubierta": {
+   "tipo": "plana",
+   "pretil": 1.0
+  },
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 2.35,
+    "z": 2.25,
+    "ancho": 1.2,
+    "alto": 0.42,
+    "fondo": 1.5,
+    "marco": "gris_claro"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 11.15,
+    "z1": 4.6,
+    "fondo": 8.0
+   },
+   {
+    "x": 15.35,
+    "z1": 4.6,
+    "fondo": 8.0
+   }
+  ]
+ },
+ "lados": {
+  "B": {
+   "muro": {
+    "de": 0.0,
+    "a": 1.0,
+    "que": "muro",
+    "alto": 2.1,
+    "color": "blanco",
+    "acabado": "liso"
+   }
+  }
+ },
+ "nota": "Casa blanca de cubos sin tejado, revocada con piedra pintada de blanco de relieve en la mitad de arriba; tapia blanca con pilares y tablero imitando madera oscura; delante, la marquesina azul marino del autobús."
+}

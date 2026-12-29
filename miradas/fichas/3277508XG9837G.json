@@ -1,0 +1,165 @@
+{
+ "id": "3277508XG9837G",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 21.3,
+     "que": "muro",
+     "alto": 0.32,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 21.3,
+     "a": 24.47,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 0.03,
+      "color": "gris",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "#1f6b58",
+      "dibujo": "lisa"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "hiedra",
+     "x": -0.5,
+     "ancho": 22.0,
+     "z0": 0.25,
+     "z1": 2.02,
+     "fondo": 0.0,
+     "recortada": true,
+     "follaje": "#55652f"
+    },
+    {
+     "que": "adelfa",
+     "x": -1.0,
+     "ancho": 2.0,
+     "z0": 1.2,
+     "z1": 3.8,
+     "fondo": 0.8,
+     "flor": "blanca",
+     "flores": 0.25
+    },
+    {
+     "que": "hibisco",
+     "x": 9.6,
+     "ancho": 2.3,
+     "z0": 2.0,
+     "z1": 3.6,
+     "fondo": 1.5,
+     "flor": "rosa",
+     "flores": 0.12
+    },
+    {
+     "que": "ficus",
+     "x": 12.4,
+     "ancho": 8.2,
+     "z0": 2.0,
+     "z1": 5.6,
+     "fondo": 1.5,
+     "follaje": "#4a5236"
+    },
+    {
+     "que": "washingtonia",
+     "x": 20.0,
+     "ancho": 3.4,
+     "z0": 0.0,
+     "z1": 11.0,
+     "fondo": 0.6,
+     "tronco": 0.75
+    },
+    {
+     "que": "washingtonia",
+     "x": 21.4,
+     "ancho": 3.4,
+     "z0": 0.0,
+     "z1": 11.0,
+     "fondo": 0.9,
+     "tronco": 0.75
+    },
+    {
+     "que": "palmito",
+     "x": 22.0,
+     "ancho": 2.0,
+     "z0": 0.2,
+     "z1": 2.1,
+     "fondo": 0.4
+    }
+   ],
+   "vista": [
+    [
+     -1,
+     25,
+     17.5,
+     31.9,
+     2.08
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 20.9,
+    "z": 1.35,
+    "ancho": 1.1,
+    "alto": 0.9,
+    "fondo": 8.5,
+    "reja": true,
+    "marco": "negro"
+   }
+  ],
+  "chimeneas": [
+   {
+    "x": 16.1,
+    "z1": 5.3,
+    "ancho": 0.8,
+    "color": "blanco",
+    "fondo": 8.5,
+    "forma": "torre"
+   },
+   {
+    "x": 21.5,
+    "z1": 4.55,
+    "ancho": 0.6,
+    "color": "blanco",
+    "fondo": 11.0,
+    "forma": "torre"
+   }
+  ],
+  "aires": [
+   {
+    "x": 20.2,
+    "z": 3.9,
+    "fondo": 8.5
+   },
+   {
+    "x": 20.2,
+    "z": 3.4,
+    "fondo": 8.5
+   }
+  ]
+ },
+ "nota": "Seto de hiedra cortado a escuadra, de punta a punta, sobre un murete blanco muy bajo; al final, dos troncos de palmera gordísimos juntos y una valla de malla verde. Detrás, un piñón blanco con una chimenea alta."
+}

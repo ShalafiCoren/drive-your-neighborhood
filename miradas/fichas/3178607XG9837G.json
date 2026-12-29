@@ -1,0 +1,156 @@
+{
+ "id": "3178607XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.35,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#ad8678",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 0.35,
+     "a": 1.25,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.25,
+      "color": "#ad8678",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "blanco",
+      "dibujo": "rombos"
+     }
+    },
+    {
+     "de": 1.25,
+     "a": 1.85,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#ad8678",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 1.85,
+     "a": 3.55,
+     "que": "cochera",
+     "alto": 2.0,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.4,
+     "forro": "blanco",
+     "hojas": 2,
+     "dibujo": "rombos"
+    },
+    {
+     "de": 3.55,
+     "a": 4.25,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#ad8678",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 4.25,
+     "a": 5.75,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.35,
+      "color": "#ad8678",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "blanco",
+      "dibujo": "rombos"
+     }
+    },
+    {
+     "de": 5.75,
+     "a": 6.1,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#ad8678",
+     "acabado": "liso",
+     "remate": "redondo"
+    }
+   ],
+   "verde": [
+    {
+     "que": "limonero",
+     "x": 5.4,
+     "ancho": 1.6,
+     "z0": 2.3,
+     "z1": 4.0,
+     "fondo": 2.0,
+     "follaje": "#7c8a45",
+     "denso": 0.7
+    },
+    {
+     "que": "buganvilla",
+     "x": 1.7,
+     "ancho": 2.7,
+     "z0": 2.1,
+     "z1": 2.7,
+     "fondo": 0.4,
+     "flor": "fucsia",
+     "flores": 0.5
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 4.6,
+     "z": 0.3,
+     "ancho": 0.65,
+     "alto": 0.95,
+     "color": "#b9bbbb"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.05,
+     5.69,
+     10.71,
+     2.28
+    ]
+   ],
+   "linea": [
+    [
+     15.91,
+     -299.96
+    ],
+    [
+     10.84,
+     -296.59
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Tapia lisa de color rosa pardo, pilares redondeados, reja negra con celosía blanca de rombos detrás."
+}

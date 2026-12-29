@@ -1,0 +1,371 @@
+{
+ "id": "3178656XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.9,
+ "cambio": "retocada",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 3.4,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 1.7,
+      "color": "salmon",
+      "acabado": "azulejo",
+      "material": "azulejo_rombos"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 3.4,
+     "a": 3.83,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "salmon",
+     "acabado": "azulejo",
+     "material": "azulejo_rombos"
+    },
+    {
+     "de": 3.83,
+     "a": 5.88,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 1.03,
+      "color": "salmon",
+      "acabado": "azulejo",
+      "material": "azulejo_rombos"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "forro": "lona_blanca"
+     }
+    },
+    {
+     "de": 5.88,
+     "a": 6.35,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "salmon",
+     "acabado": "azulejo",
+     "material": "azulejo_rombos"
+    },
+    {
+     "de": 6.35,
+     "a": 7.1,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "blanco",
+     "hoja": "malla",
+     "arco": true
+    },
+    {
+     "de": 7.1,
+     "a": 7.57,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "salmon",
+     "acabado": "azulejo",
+     "material": "azulejo_rombos"
+    },
+    {
+     "de": 7.57,
+     "a": 9.02,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 1.03,
+      "color": "salmon",
+      "acabado": "azulejo",
+      "material": "azulejo_rombos"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "forro": "lona_blanca"
+     }
+    },
+    {
+     "de": 9.02,
+     "a": 9.36,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "salmon",
+     "acabado": "azulejo",
+     "material": "azulejo_rombos"
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 7.7,
+     "ancho": 2.0,
+     "z0": 2.0,
+     "z1": 3.65,
+     "fondo": 2.0,
+     "fruta": 0.15
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 8.95,
+     "z": 0.0,
+     "ancho": 0.36,
+     "alto": 0.22,
+     "color": "gris"
+    }
+   ],
+   "vista": [
+    [
+     0.01,
+     6.85,
+     5.53,
+     6.43
+    ],
+    [
+     6.87,
+     9.53,
+     5.53,
+     6.43
+    ]
+   ]
+  },
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.5,
+     "que": "muro",
+     "alto": 3.1,
+     "base": {
+      "alto": 2.8,
+      "color": "salmon",
+      "acabado": "azulejo",
+      "material": "azulejo_rombos"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 0.5,
+     "a": 2.85,
+     "que": "cochera",
+     "alto": 2.5,
+     "color": "blanco",
+     "hoja": "chapa",
+     "vertical": true,
+     "portada": {
+      "alto": 3.1,
+      "color": "salmon",
+      "forma": "recta"
+     }
+    },
+    {
+     "de": 2.85,
+     "a": 3.9,
+     "que": "muro",
+     "alto": 3.1,
+     "base": {
+      "alto": 2.8,
+      "color": "salmon",
+      "acabado": "azulejo",
+      "material": "azulejo_rombos"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 3.9,
+     "a": 4.35,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "salmon",
+     "acabado": "azulejo",
+     "material": "azulejo_rombos",
+     "remate": "plano"
+    },
+    {
+     "de": 4.35,
+     "a": 7.2,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.55,
+      "color": "salmon",
+      "acabado": "azulejo",
+      "material": "azulejo_rombos"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "puntas"
+     }
+    },
+    {
+     "de": 7.2,
+     "a": 7.65,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "salmon",
+     "acabado": "azulejo",
+     "material": "azulejo_rombos",
+     "remate": "plano"
+    },
+    {
+     "de": 7.65,
+     "a": 10.6,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.55,
+      "color": "salmon",
+      "acabado": "azulejo",
+      "material": "azulejo_rombos"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "puntas"
+     }
+    },
+    {
+     "de": 10.6,
+     "a": 11.05,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "salmon",
+     "acabado": "azulejo",
+     "material": "azulejo_rombos",
+     "remate": "plano"
+    },
+    {
+     "de": 11.05,
+     "a": 13.6,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.55,
+      "color": "salmon",
+      "acabado": "azulejo",
+      "material": "azulejo_rombos"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "puntas"
+     }
+    },
+    {
+     "de": 13.6,
+     "a": 14.3,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "salmon",
+     "acabado": "azulejo",
+     "material": "azulejo_rombos",
+     "remate": "plano"
+    },
+    {
+     "de": 14.3,
+     "a": 16.75,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.55,
+      "color": "salmon",
+      "acabado": "azulejo",
+      "material": "azulejo_rombos"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "puntas"
+     }
+    },
+    {
+     "de": 16.75,
+     "a": 17.5,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "salmon",
+     "acabado": "azulejo",
+     "material": "azulejo_rombos",
+     "remate": "plano"
+    },
+    {
+     "de": 17.5,
+     "a": 20.5,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.55,
+      "color": "salmon",
+      "acabado": "azulejo",
+      "material": "azulejo_rombos"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "puntas"
+     }
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     5.7,
+     6.2,
+     6.65,
+     2.165
+    ],
+    [
+     5.75,
+     21.45,
+     6.2,
+     6.65,
+     2.165
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "crema",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_roja",
+   "remate": "blanco",
+   "aguas": "cuatro"
+  },
+  "hastial": "#ebcdbb",
+  "chimeneas": [
+   {
+    "x": 6.8,
+    "z1": 3.34,
+    "ancho": 0.25,
+    "color": "galvanizado",
+    "fondo": 4.0,
+    "forma": "tubo"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 5.6,
+    "z1": 3.4
+   }
+  ]
+ },
+ "nota": "Casa de esquina con toda la tapia forrada de azulejo salmón en rombos; tejado rojo a cuatro aguas con cenefa blanca."
+}

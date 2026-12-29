@@ -1,0 +1,157 @@
+{
+ "id": "3177907XG9837E",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.9,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.41,
+     "a": 0.64,
+     "que": "pilar",
+     "alto": 1.98,
+     "color": "#cbb39c",
+     "acabado": "bloque",
+     "remate": "plano"
+    },
+    {
+     "de": 0.64,
+     "a": 1.69,
+     "que": "muro",
+     "alto": 1.78,
+     "color": "#cbb39c",
+     "acabado": "bloque"
+    },
+    {
+     "de": 1.69,
+     "a": 2.66,
+     "que": "puerta",
+     "alto": 1.78,
+     "color": "blanco",
+     "hoja": "chapa"
+    },
+    {
+     "de": 2.66,
+     "a": 3.09,
+     "que": "pilar",
+     "alto": 2.38,
+     "color": "#cbb39c",
+     "acabado": "bloque",
+     "remate": "plano"
+    },
+    {
+     "de": 3.09,
+     "a": 5.72,
+     "que": "cochera",
+     "alto": 2.15,
+     "color": "blanco",
+     "hoja": "lamas",
+     "vertical": true,
+     "portada": {
+      "alto": 2.38,
+      "color": "#bda99a",
+      "forma": "recta"
+     }
+    },
+    {
+     "de": 5.72,
+     "a": 6.39,
+     "que": "muro",
+     "alto": 2.38,
+     "color": "#bda99a",
+     "acabado": "liso"
+    }
+   ],
+   "verde": [
+    {
+     "que": "yuca",
+     "x": 0.59,
+     "ancho": 0.85,
+     "z0": 1.75,
+     "z1": 2.35,
+     "fondo": 0.5,
+     "follaje": "#93a860"
+    },
+    {
+     "que": "seto",
+     "x": 0.49,
+     "ancho": 1.4,
+     "z0": 2.0,
+     "z1": 2.58,
+     "fondo": 2.5,
+     "recortada": true,
+     "follaje": "#2b3a24"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.89,
+     "z": 0.0,
+     "ancho": 0.5,
+     "alto": 0.25,
+     "color": "#bda99a"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.2,
+     9.34,
+     0.48,
+     2.08
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "#da8d78",
+   "remate": "#b8674f"
+  },
+  "petos": "#b8674f",
+  "toldos": [
+   {
+    "x": 0.54,
+    "z": 2.5,
+    "ancho": 5.9,
+    "color": "blanco",
+    "fondo": 1.2
+   }
+  ],
+  "chimeneas": [
+   {
+    "x": 2.64,
+    "z1": 3.22,
+    "ancho": 0.66,
+    "color": "blanco",
+    "fondo": 11.0,
+    "forma": "torre"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 1.31,
+    "z1": 3.55,
+    "fondo": 11.0
+   },
+   {
+    "x": 4.34,
+    "z1": 3.45,
+    "fondo": 11.0
+   }
+  ],
+  "parabolicas": [
+   {
+    "x": 1.31,
+    "z": 3.25,
+    "fondo": 11.0
+   }
+  ]
+ },
+ "nota": "Reformada: tapia de bloque de piedra partida beis rosado con puerta blanca ciega, y al lado un garaje entero pegado a la acera, con portón blanco de nervios de pie y cubierta de chapa blanca (es lo que en la ficha va como toldo). Por el hueco se ve un paño de seto artificial casi negro y el costado del garaje pintado de verde lima. El tejado de la casa está pintado de rojo salmón a manchas, con una caja blanca calada encima."
+}

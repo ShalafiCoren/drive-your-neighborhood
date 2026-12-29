@@ -1,0 +1,247 @@
+#c Avenida del Mirador, el tramo del oeste. Lado norte de este a oeste y luego lado sur.
+calle Avenida del Mirador
+
+## 3379410 .9 igual
+f C
+t .3 pilar 2.0 #e8caa6:liso remate=plano
+t 2.9 cochera 1.97 blanco hoja=chapa hojas=2
+t 3.24 pilar 2.0 #e8caa6:liso remate=plano
+f A
+L 122.76,-184.07 164.94,-206.43
+e -.05
+t 4.35 muro 2.2 #b3765f:ladrillo zocalo=.95:#e8caa6:liso
+t 5.02 puerta 2.15 blanco hoja=chapa
+t 6.25 muro 2.2 #b3765f:ladrillo zocalo=.95:#e8caa6:liso
+t 8.3 muro 2.1 base=1.7:#b3765f:ladrillo zocalo=.95:#e8caa6:liso encima=lamas:blanco:vertical
+t 10.35 muro 2.15 #b3765f:ladrillo zocalo=.95:#e8caa6:liso
+t 12.5 muro 2.1 base=1.72:#b3765f:ladrillo zocalo=.95:#e8caa6:liso encima=lamas:blanco:vertical
+t 13.6 muro 2.15 #b3765f:ladrillo zocalo=.95:#e8caa6:liso
+t 14.3 pilar 2.1 #e8caa6:liso remate=plano
+t 17.05 muro 2.25 base=1.02:#e8caa6:liso encima=lamas:blanco:vertical arco
+t 17.4 pilar 2.1 #e8caa6:liso remate=plano
+t 19.65 cochera 2.25 blanco hoja=lamas hojas=2 arco vertical
+t 20.25 pilar 2.1 #e8caa6:liso remate=plano
+t 20.6 muro 2.05 base=1.1:#e8caa6:liso encima=lamas:blanco:vertical
+t 23.1 cochera 2.2 blanco hoja=lamas hojas=2 arco vertical
+t 25.85 muro 2.25 base=1.05:#e8caa6:liso encima=lamas:blanco:vertical arco
+t 28.1 muro 2.3 base=1.02:#e8caa6:liso encima=reja:blanco:#33363a dib=puntas
+t 28.5 pilar 1.25 #e8caa6:liso remate=plano
+t 30.8 cochera 2.25 blanco hoja=barrotes forro=#33363a hojas=2 arco dib=puntas
+t 31.2 muro 2.3 base=1.2:#e8caa6:liso encima=reja:blanco:#33363a dib=puntas
+t 31.7 pilar 2.15 #cdb692:piedra_irregular remate=plano
+t 34.2 cochera 2.1 #dfab73 hoja=lamas hojas=2 vertical
+t 34.75 pilar 2.2 #cdb692:piedra_irregular remate=plano
+t 36.45 muro 2.08 base=1.42:#cdb692:piedra_irregular encima=lamas:#dfab73:vertical
+t 37.05 pilar 2.15 #cdb692:piedra_irregular remate=plano
+t 39.5 muro 1.72 base=1.05:#e8caa6:liso encima=chapa:blanco:vertical
+t 41.95 cochera 1.72 blanco hoja=chapa hojas=2 vertical
+t 42.75 muro 1.18 #e8caa6:liso
+t 45.1 cochera 2.12 blanco hoja=chapa hojas=2 vertical
+t 47.72 muro 2.12 base=1.1:#e8caa6:liso encima=chapa:blanco:vertical
+c contador 9.35 .02 .85x1.0 #a7a39a
+c contador 13.38 .35 .62x1.05 blanco
+c contador 25.55 .4 .62x.95 blanco
+c contador 46.5 .4 .58x.95 blanco
+v limonero -.2-3.1 2.1-3.6 f=5 follaje=#5b7a3a
+v arbol 9.2-14.6 2.0-5.4 f=2.5 follaje=#49573f
+v naranjo 20.5-23.5 2.1-3.9 f=2.5 follaje=#4c6338
+v naranjo 22.6-27.0 2.1-4.1 f=2.5 follaje=#4c6338
+v yuca 11.5-13.6 2.1-4.6 f=4
+v arbusto 47.0-47.8 2.0-2.7 f=2
+k #d9bea6:liso teja:#c9ab8d remate=#d2b596 petos=#d9bea6
+h ventana 5.2 1.75 1.28x1.0 f=4.4 marco=blanco arriba=arco
+h ventana 6.85 1.75 1.28x1.0 f=4.4 marco=blanco arriba=arco
+h ventana 14.75 1.3 .9x1.3 f=6.8 reja marco=negro
+h ventana 32.7 1.3 1.25x1.3 f=6 reja marco=blanco
+h ventana 39.3 1.3 1.25x1.3 f=6 reja marco=blanco
+o 5.0 2.95 1.9 #3b423e rayas=blanco f=4
+q 6.2 4.65 .32 #86776a f=11 forma=tubo
+q 7.0 4.45 .3 #86776a f=12 forma=tubo
+q 8.6 4.3 .3 #86776a f=13 forma=tubo
+q 14.2 4.4 .3 #86776a f=13 forma=tubo
+q 16.05 4.35 .3 #86776a f=13 forma=tubo
+q 18.75 4.45 .3 #86776a f=13 forma=tubo
+q 22.05 4.4 .3 #86776a f=13 forma=tubo
+q 26.2 4.5 .3 #86776a f=13 forma=tubo
+q 29.5 4.45 .3 #86776a f=13 forma=tubo
+q 33.35 5.15 .32 #cfae95 f=13 forma=tejadillo
+q 34.95 4.4 .3 #86776a f=13 forma=tubo
+q 39.0 4.35 .3 #86776a f=13 forma=tubo
+q 42.3 4.95 .32 #cfae95 f=13 forma=tejadillo
+q 44.55 4.25 .3 #86776a f=13 forma=tubo
+a 3.9 4.9 f=8
+a 4.7 4.7 f=8
+n Hilera de casas bajas con tejado de teja clara, una pegada a otra, con dos torres de un piso más hacia el este. La tapia cambia en cada casa: primero ladrillo rojo sobre zócalo crema tostado, con empalizada blanca en los huecos; luego paños y cancelas blancas de lamas en arco; una reja blanca con puntas; una cancela de madera color miel entre pilares de piedra; y al final chapa blanca. En el tejado, una fila de chimeneas bajas con sombrerete de tubo.
+
+## 3381908 .8 retocada
+f A
+L 67.1,-154.74 103.75,-173.98
+e 2.05
+t 6.6 muro 1.87 base=.75:blanco:rugoso encima=lamas:blanco:vertical
+t 7.0 muro 1.87 base=1.02:blanco:rugoso encima=lamas:blanco:vertical
+t 9.2 cochera 1.87 blanco hoja=lamas hojas=1 vertical
+t 9.85 muro 1.87 base=1.02:blanco:rugoso encima=lamas:blanco:vertical
+t 14.45 muro 1.87 base=.75:blanco:rugoso encima=lamas:blanco:vertical
+t 15.55 puerta 1.87 blanco hoja=lamas vertical
+t 15.95 muro 1.87 base=1.02:blanco:rugoso encima=lamas:blanco:vertical
+t 18.1 muro 1.87 base=.75:blanco:rugoso encima=lamas:blanco:vertical
+t 18.8 muro 1.3 #e2b594:liso
+t 19.3 pilar 1.25 #e2b594:liso remate=bola
+t 21.4 cochera 1.25 blanco hoja=barrotes hojas=2
+t 21.95 pilar 1.25 #e2b594:liso remate=bola
+t 23.45 muro 2.75 base=1.1:#e2b594:liso encima=chapa:#4a5753
+t 25.3 muro 1.1 #e2b594:liso
+t 25.7 pilar 1.25 #e2b594:liso remate=bola
+t 28.1 cochera 1.35 blanco hoja=malla hojas=2
+t 28.45 pilar 1.25 #e2b594:liso remate=bola
+t 29.15 muro 1.4 #e2b594:liso
+t 41.2 muro .9 #e2b594:liso
+c contador 28.5 .3 .6x1.0 blanco
+c contador 40.1 .1 .55x.75 #d8d6cf
+v seto 19.6-22.0 1.2-2.6 f=1.2 follaje=#46562f
+v palmito 23.4-26.2 .9-2.9 f=1.2
+v arbusto 25.4-26.6 .9-2.6 f=1.5
+v arbusto 13.2-15.4 1.8-3.1 f=3.5 denso=.5 follaje=#6e5a4c
+v seto 27.9-41.4 .85-3.1 f=.45 follaje=#3f4b2b
+f D
+L 103.75,-173.98 107.5,-173.8
+t .35 pilar 1.3 #e2b594:liso remate=plano
+t 3.3 cochera 2.2 blanco hoja=mixta chapa=1.15 color_chapa=#d5d3cb forro=blanco hojas=2
+t 3.75 pilar 1.3 #e2b594:liso remate=plano
+f B
+L 107.50,-173.74 127.94,-158.75
+r 7.3
+e 7.3
+t 11.15 muro 1.0 #e2b594:liso
+t 12.1 puerta 2.0 blanco hoja=mixta chapa=1.0 color_chapa=#d5d3cb forro=blanco
+t 12.45 pilar 1.2 #e2b594:liso remate=plano
+t 16.3 muro .9 #e2b594:liso
+t 18.7 cochera 1.25 blanco hoja=barrotes hojas=2
+t 19.2 pilar 1.3 #e2b594:liso remate=plano
+t 20.0 puerta 1.25 blanco hoja=barrotes
+t 22.3 muro 1.1 #e2b594:liso
+t 23.0 pilar 1.35 #e2b594:liso remate=plano
+t 25.7 muro 2.75 base=1.7:#aeaba6:liso encima=chapa:#7a4c39
+t 26.0 pilar 2.8 #aeaba6:liso remate=plano
+t 26.8 puerta 2.7 #4a4442 hoja=chapa
+t 27.1 pilar 2.8 #aeaba6:liso remate=plano
+t 29.4 muro 2.75 base=1.7:#aeaba6:liso encima=chapa:#7a4c39
+t 29.9 pilar 2.85 #aeaba6:liso remate=plano
+t 32.1 cochera 2.75 #7a4c39 hoja=chapa hojas=2
+t 32.63 pilar 2.85 #aeaba6:liso remate=plano
+v seto 6.4-11.2 1.0-3.0 f=.45 recortada follaje=#3f4b2b
+v seto 12.3-16.2 .9-2.95 f=.45 recortada follaje=#4a5d2f
+v enredadera 18.4-22.4 1.0-2.7 f=.4 follaje=#4f6b38
+k #e4c4a8:liso teja:#c9ab8d remate=#d8bfa6 petos=#e4c4a8
+h ventana 8.95 1.05 .5x.6 f=4.5 reja marco=blanco
+h ventana 9.9 1.05 .55x.55 f=4.5 reja marco=blanco
+h ventana 27.5 1.75 .7x.9 f=6 reja marco=blanco
+q 8.3 4.35 .45 #86776a f=9 forma=tubo
+q 9.55 4.15 .35 #86776a f=10 forma=tubo
+q 13.4 4.2 .45 #86776a f=9 forma=tubo
+q 20.5 4.4 .35 #86776a f=9 forma=tubo
+q 23.6 4.55 .35 #86776a f=9 forma=tubo
+q 27.5 4.5 .3 #86776a f=9 forma=tubo
+q 31.6 4.45 .35 #86776a f=9 forma=tubo
+q 32.8 4.75 .4 #86776a f=9 forma=tubo
+q 34.8 4.4 .35 #86776a f=9 forma=tubo
+a 16.3 4.7 f=9
+a 28.9 4.7 f=9
+o 33.4 2.95 6 blanco f=2.2
+n Tres casas bajas pegadas, con porche de arcos y tejado de teja clara. La de la izquierda, toda blanca, con valla de lamas blancas; las otras dos, color salmón claro, con pilares rematados en jarrón o bola blanca, cancela de rombos y, en la última, un seto de ciprés alto y sin recortar que da la vuelta a la esquina. En la esquina, una cancela blanca en chaflán.
+
+## 3279121 .9 retocada
+f A
+L 120.67,-205.78 96.43,-192.15
+e .55
+t 27.4 muro 1.95 blanco:liso
+v washingtonia -3.2-1.2 0-5.2 f=-.9
+v arbol 9-11.8 1.9-3.4 f=2 follaje=#4d5f3e denso=.7
+v canaria 6.4-10.2 0-9.5 f=3 podado
+f B
+e .65
+t .95 pilar 2.0 #c7ab92:aplacado
+t 1.2 muro 2.0 blanco:liso zocalo=1.3:#c7ab92:aplacado
+t 8.6 muro 2.0 blanco:liso zocalo=1.3:#c7ab92:aplacado
+t 9.15 pilar 2.2 #8a5f4a:ladrillo
+t 10.2 puerta 2.2 negro hoja=chapa
+t 10.65 pilar 2.2 #8a5f4a:ladrillo
+t 12.3 muro 2.2 base=2.0:blanco:liso encima=brezo:#a8876a zocalo=1.3:#c7ab92:aplacado
+t 12.65 muro 2.0 blanco:liso zocalo=1.3:#c7ab92:aplacado
+k #e3d9c8:liso teja:teja_rojiza remate=blanco petos=#e3d9c8 hastial=#7f96c8
+a 11.3 4.7 f=9
+a 9.4 4.1 f=9
+a 12.6 4.2 f=9
+q 8.95 3.35 .22 #3a3a3c f=12 forma=tubo
+q 9.3 3.4 .22 #3a3a3c f=12 forma=tubo
+q 9.65 3.4 .22 #3a3a3c f=12 forma=tubo
+n Tapia blanca lisa y seguida, sin nada encima. Por detrás asoma un piñón a dos aguas pintado de azul violeta en la mitad de arriba y crema en la de abajo: es lo que más llama la atención de esta esquina. Junto a la tapia, por dentro, una palmera alta de tronco grueso. A la izquierda, un camino de tierra que entra al pinar, con una palmera washingtonia baja y ancha y unas cicas.
+
+## 3179301 .88 retocada
+f A
+L 84.5,-191.3 56.43,-175.06
+e -.6
+t -.1 pilar 2.3 #dccabf:liso remate=plano zocalo=.8:#b89a8c:liso
+t 2.1 muro 2.3 base=1.92:#dccabf:liso zocalo=.8:#b89a8c:liso encima=cristal:#eef2f2
+t 2.55 pilar 2.3 #dccabf:liso remate=plano zocalo=.8:#b89a8c:liso
+t 5.0 muro 2.3 base=1.92:#dccabf:liso zocalo=.8:#b89a8c:liso encima=cristal:#eef2f2
+t 5.4 pilar 2.3 #dccabf:liso remate=plano zocalo=.8:#b89a8c:liso
+t 7.75 muro 2.3 base=1.92:#dccabf:liso zocalo=.8:#b89a8c:liso encima=cristal:#eef2f2
+t 8.2 pilar 2.3 #dccabf:liso remate=plano zocalo=.8:#b89a8c:liso
+t 10.6 muro 2.3 base=1.92:#dccabf:liso zocalo=.8:#b89a8c:liso encima=cristal:#eef2f2
+t 11.0 pilar 2.3 #dccabf:liso remate=plano zocalo=.8:#b89a8c:liso
+t 13.4 muro 2.3 base=1.92:#dccabf:liso zocalo=.8:#b89a8c:liso encima=cristal:#eef2f2
+t 13.9 pilar 2.3 #dccabf:liso remate=plano zocalo=.8:#b89a8c:liso
+t 16.6 muro 2.3 base=1.92:#dccabf:liso zocalo=.8:#b89a8c:liso encima=cristal:#eef2f2
+t 17.1 pilar 2.3 #dccabf:liso remate=plano zocalo=.8:#b89a8c:liso
+t 19.35 muro 2.3 base=1.92:#dccabf:liso zocalo=.8:#b89a8c:liso encima=cristal:#eef2f2
+t 26.0 muro 2.3 #dccabf:liso zocalo=.8:#b89a8c:liso
+t 28.7 cochera 2.1 #4e3f37 hoja=chapa hojas=1
+t 30.6 muro 2.3 #dccabf:liso zocalo=.8:#b89a8c:liso
+f B
+L 77.53,-201.59 84.5,-191.3
+t 1.6 muro 2.2 base=1.2:#e4e3e6:aplacado encima=reja:negro:#2c5f4c
+t 2.05 pilar 2.25 #e4e3e6:aplacado remate=piramide
+t 2.9 puerta 2.15 negro hoja=mixta chapa=.6 forro=#2c5f4c adorno
+t 3.4 pilar 2.25 #e4e3e6:aplacado remate=piramide
+t 5.6 muro 2.2 base=1.27:#e4e3e6:aplacado encima=reja:negro:#2c5f4c
+t 5.95 pilar 2.2 #e4e3e6:aplacado remate=plano
+t 8.75 muro 1.22 base=.67:blanco:cal encima=celosia:blanco
+t 9.3 pilar 1.32 blanco:cal remate=redondo
+t 11.9 muro 1.22 base=.67:blanco:cal encima=celosia:blanco
+t 12.43 pilar 1.32 blanco:cal remate=redondo
+v cipres 5.6-9.0 1.2-5.4 f=1.2 follaje=#5d6440
+v seto 8.7-12.3 1.2-4.0 f=.6 follaje=#5a6338
+k #efe6d2:liso teja:teja_rojiza remate=#e2c4b0 petos=#efe6d2 hastial=#efe6d2
+n Tapia de dos rosas grisáceos con tres rayas hundidas en el zócalo y paños de cristal blanco arriba, entre pilares; detrás, un piñón crema grande. Delante hay un ensanche de acera con tres parejas de palmeras washingtonia gordas, dos bancos blancos de hormigón y una papelera negra.
+
+#c ---------------------------------------------------------------- donde acaban las casas: el olivar (acera norte) y el solar (acera sur)
+## 30035A01100046 .75 igual
+f B
+L 54.20,-153.10 64.20,-157.70
+t .95 puerta 1.65 #d8cfc4 hoja=barrotes
+t 11.0 muro 1.7 base=.03:gris:liso encima=lona:#2f8f74
+f C
+L 28.00,-140.50 54.20,-153.10
+t 29.07 muro 1.3 base=.03:gris:liso encima=malla:#7a5a44 dib=rombos
+P olivo 53.5,-144.5 5.5 9 follaje=#7a8168
+P olivo 44.5,-147.0 4.5 6 follaje=#7a8168
+P olivo 68.0,-148.5 5.5 8 follaje=#7a8168
+P olivo 60.5,-150.5 4.2 4 follaje=#7a8168
+P olivo 64.0,-154.0 3.6 3.4 follaje=#7a8168
+P olivo 34.0,-141.0 6 9 follaje=#7a8168
+P cipres 50.4,-141.8 10 2.2
+P cipres 48.3,-142.8 8 1.8
+P cactus 50.5,-150.5 1.8 4 follaje=#8a9a62
+P cactus 47.0,-148.6 1.6 3.5 follaje=#8a9a62
+k blanco:liso plana
+n Olivar pegado a la carretera, sin acera: valla de postes oxidados tapada con malla de sombreo verde, una cancela blanca con óxido y, dentro, olivos redondos, chumberas y dos cipreses. Tierra naranja y hierbajos al pie.
+
+## 30035A01100047 .8 igual
+f A
+t 88.95 muro 1.6 base=.03:gris:liso encima=malla:galvanizado dib=rombos
+f B
+t 35.13 muro 1.6 base=.12:#b9b4aa:liso encima=malla:galvanizado dib=rombos
+c contador 33.4 0 1.0x1.5 #b5aa98
+k blanco:liso plana
+n Solar grande con matas secas y hierba alta, cerrado con malla de rombos de postes grises. Delante, por la avenida, sigue la acera rosa.

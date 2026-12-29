@@ -1,0 +1,390 @@
+#c Calle Navalcarnero, de la avenida a Móstoles. Lado este (casitas de 6 m con patio delante) de norte a sur; luego el lado oeste.
+#c En la foto la regla sale 0,3 m baja: aquí las alturas ya van sobre la acera.
+calle Calle Navalcarnero
+
+## 3279120 .9 retocada
+f A
+t 1.4 muro 2.5 base=1.4:#e6ccae:liso encima=reja:negro:#2b2c30 dib=puntas
+t 1.8 pilar 1.5 #e6ccae:liso remate=plano
+t 2.6 puerta 2.15 negro hoja=barrotes adorno
+t 3.4 pilar 1.5 #e6ccae:liso remate=plano
+t 5.0 muro 2.5 base=1.4:#e6ccae:liso encima=reja:negro:#2b2c30 dib=puntas
+c contador .1 .2 .5x.35 blanco
+k #efb987:liso teja:#54595f remate=blanco petos=blanco
+n Murete crema con reja negra forrada de chapa y puntas arriba; dos farolillos negros dentro del patio. La casa, naranja claro con teja gris oscura.
+
+## 3279119 .9 reformada
+f A
+t 2.6 muro 2.2 blanco:liso panel=1.88-2.12:#8d8277 zocalo=.15:#8d6c55:aplacado
+t 5.2 cochera 2.15 blanco hoja=lamas hojas=2
+t 6.4 muro 2.2 blanco:liso panel=1.88-2.12:#8d8277 zocalo=.15:#8d6c55:aplacado
+c contador 1.0 .3 .8x.95 blanco
+k blanco:liso teja:teja_roja remate=blanco petos=blanco
+n Tapia blanca nueva y lisa con una franja marrón grisácea en el remate y cancela blanca de lamas anchas.
+
+## 3279118 .9 reformada
+f A
+t 2.5 muro 2.45 blanco:liso zocalo=.15:#8d6c55:aplacado
+t 3.05 pilar 2.45 #b98a63:aplacado remate=plano
+t 3.7 puerta 2.25 blanco hoja=chapa
+t 4.3 pilar 2.45 #b98a63:aplacado remate=plano
+t 6.1 muro 2.4 blanco:liso zocalo=.15:#8d6c55:aplacado
+v arbusto .1-2.9 2.3-3.9 f=1.8 follaje=#76803a
+lado B muro 2.35 blanco:liso
+k #ead2be:liso teja:teja_marron remate=blanco petos=blanco
+n Tapia blanca lisa con la puerta entre dos franjas de cerámica que imita madera. Asoma un arbusto grande y redondo.
+
+## 3279117 .9 igual
+f B
+t .5 pilar 2.15 #e4e3e6:aplacado remate=plano
+t 2.35 muro 2.35 base=1.25:#e4e3e6:aplacado encima=reja:negro dib=puntas
+t 2.95 pilar 2.15 #e4e3e6:aplacado remate=plano
+t 3.85 puerta 2.0 negro hoja=mixta chapa=1.05 arco
+t 4.4 pilar 2.15 #e4e3e6:aplacado remate=plano
+t 6.55 muro 2.35 base=1.25:#e4e3e6:aplacado encima=reja:negro dib=puntas
+t 6.85 pilar 2.15 #e4e3e6:aplacado remate=plano
+v limonero .5-2.5 1.3-3.1 f=1.2 follaje=#6f7d3c denso=.7
+v limonero 2.3-4.4 1.4-3.3 f=2 follaje=#74843c denso=.8
+v limonero 4.4-6.6 1.3-3.1 f=1.5 follaje=#6f7d3c denso=.7
+lado B muro 2.35 blanco:liso
+k blanco:liso teja:teja_rojiza remate=blanco petos=blanco
+n Murete forrado de azulejo grande blanco azulado, pilares cuadrados, reja negra y puerta negra con un arco de hierro fino por encima. El patio es un huerto de limoneros.
+
+## 3279116 .9 igual
+f A
+t .3 pilar 2.15 #e4e3e6:aplacado remate=plano
+t 2.3 muro 2.3 base=1.25:#e4e3e6:aplacado encima=reja:negro:#3c7d6b
+t 2.95 pilar 2.15 #e4e3e6:aplacado remate=plano
+t 3.75 puerta 2.0 negro hoja=mixta chapa=1.0 adorno arco
+t 4.45 pilar 2.15 #e4e3e6:aplacado remate=plano
+t 5.85 muro 2.3 base=1.25:#e4e3e6:aplacado encima=reja:negro:#3c7d6b
+v limonero .3-2.6 2.2-2.9 f=2 follaje=#74843c
+v limonero 3.6-5.9 2.2-3.4 f=2 follaje=#66763a
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Igual que la de al lado, con tela verde detrás de la reja.
+
+## 3279115 .9 igual
+f A
+t .4 pilar 2.15 #e4e3e6:aplacado remate=piramide
+t 1.05 muro 2.3 base=1.25:#e4e3e6:aplacado encima=reja:negro:#3c8d7c
+t 1.7 pilar 2.15 #e4e3e6:aplacado remate=piramide
+t 2.45 puerta 1.95 negro hoja=mixta chapa=.8 adorno arco
+t 3.0 pilar 2.15 #e4e3e6:aplacado remate=piramide
+t 5.2 muro 2.3 base=1.25:#e4e3e6:aplacado encima=reja:negro:#3c8d7c
+t 6.0 pilar 2.15 #e4e3e6:aplacado remate=piramide
+v naranjo 2.6-6.4 2.2-3.8 f=2.2 follaje=#5f7436
+k blanco:liso teja:teja_rojiza remate=blanco petos=blanco
+n Pilares blancos rematados en pirámide, reja negra con malla verde y un naranjo grande que pasa por encima.
+
+## 3279114 .9 igual
+f A
+t 1.6 muro 2.3 base=1.25:#e4e3e6:aplacado encima=reja:negro
+t 2.2 pilar 2.15 #e4e3e6:aplacado remate=bola
+t 3.05 puerta 2.15 negro hoja=mixta chapa=.7 dib=puntas
+t 3.55 pilar 2.15 #e4e3e6:aplacado remate=bola
+t 5.7 muro 2.2 base=1.25:#e4e3e6:aplacado encima=reja:negro dib=ondas
+t 6.4 pilar 2.15 #e4e3e6:aplacado remate=bola
+v naranjo -.4-3.4 2.2-4.0 f=2.2 follaje=#5f7436
+v arbusto 4.6-5.9 1.5-2.6 f=2 follaje=#74843c denso=.7
+lado B muro 2.35 blanco:liso
+k blanco:liso teja:teja_rojiza remate=blanco petos=blanco
+h ventana 4.6 1.3 .54x.65 f=6 reja marco=negro
+i 6.0 2.5 f=6
+n Pilares rematados en bola blanca. Se ve el porche: casa blanca con teja roja, macetas en la reja de la ventana.
+
+## 3279113 .85 igual
+f Z
+L 64.6,-238.6 63.2,-240.8
+t 2.6 cochera 2.2 blanco hoja=mixta chapa=.85 hojas=2
+f A
+t .55 pilar 2.15 blanco:cal remate=redondo
+t 1.15 pilar 1.9 blanco:cal remate=redondo
+t 2.4 muro 1.95 base=.45:blanco:cal encima=celosia:.6:blanco,reja:negro:#2f8550
+t 3.0 pilar 1.95 blanco:cal remate=redondo
+t 3.7 puerta 1.2 blanco hoja=barrotes
+t 4.35 pilar 1.95 blanco:cal remate=redondo
+t 5.7 muro 1.95 base=.45:blanco:cal encima=celosia:.6:blanco,reja:negro:#2f8550
+v limonero -.9-1.3 2.1-4.0 f=2 follaje=#7c8a3e
+v arbusto 1.7-2.8 1.9-2.6 f=1.5 follaje=#7c8a3e
+v arbol 3.4-7.9 2.0-4.2 f=1.8 follaje=#76803c
+lado B muro 2.2 blanco:liso
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+o 1.3 2.7 1.2 blanco f=5
+n Pilares blancos encalados y redondeados, celosía blanca abajo y tela verde viva arriba. A la izquierda, la cancela blanca que cierra el paso entre las dos filas de casas.
+
+## 3279112 .85 igual
+f A
+t 2.3 muro .45 #dccab8:liso
+t 2.4 pilar 1.2 #dccab8:liso remate=plano
+t 3.55 puerta 1.9 gris_claro hoja=mixta chapa=.75 forro=#8a6b4f
+t 6.5 muro .45 #dccab8:liso
+v hiedra -.3-2.6 .3-3.0 f=.1 follaje=#4f6a34
+v hiedra 3.35-6.6 .25-3.05 f=.1 follaje=#4f6a34
+v hiedra 2.3-3.8 2.1-2.9 f=.1 follaje=#5b763a
+v arbol 5.6-8 2.4-3.4 f=2 follaje=#8a9440
+k #eadfca:liso teja:teja_marron remate=#e6d3bb petos=#eadfca
+n Una sola masa de hiedra verde brillante, desbordada, que cubre toda la tapia y pasa por encima de la puerta de caña.
+
+## 3279111 .9 igual
+f A
+t 2.7 muro 2.15 base=1.15:blanco:liso encima=reja:negro:#456f61 dib=rombos
+t 3.25 pilar 2.35 blanco:liso remate=tejadillo
+t 4.05 puerta 2.15 #2d2927 hoja=chapa
+t 4.6 pilar 2.35 blanco:liso remate=tejadillo
+t 5.8 muro 2.15 base=1.15:blanco:liso encima=reja:negro:#456f61 dib=rombos
+c contador .65 .1 .75x1.05 #c2c4c6
+c escalon 3.25 0 .8x.18 blanco
+v cardon 3.4-5.1 2.4-4.95 f=2.4 follaje=#7d8a68
+v arbusto 1.9-3.9 2.2-3.5 f=1.6 follaje=#5d6e35
+v arbusto 4.9-6.6 2.2-3.5 f=1.8 follaje=#75803f
+k #eadfca:liso teja:teja_marron remate=blanco petos=blanco
+n Tapia blanca con chapa verde y adornos blancos en la reja; pilares con sombrerete de teja, puerta marrón muy oscura y, detrás, un cactus candelabro altísimo que se ve desde toda la calle.
+
+## 3279110 .85 reformada
+f A
+t 1.2 muro 2.55 base=.65:#b99c8c:aplacado encima=balaustrada:.8:blanco,muro_calado:#b99c8c tejadillo=#e6decf
+t 1.75 pilar 2.55 #b99c8c:aplacado remate=tejadillo
+t 2.55 puerta 2.45 negro hoja=barrotes portada=2.55:#b99c8c:recta:#e6decf
+t 3.3 pilar 2.55 #b99c8c:aplacado remate=tejadillo
+t 5.4 muro 2.55 base=.65:#b99c8c:aplacado encima=balaustrada:.8:blanco,muro_calado:#b99c8c tejadillo=#e6decf
+t 5.9 pilar 2.55 #b99c8c:aplacado remate=tejadillo
+v cardon 3.3-6.1 3.0-4.9 f=2.4 follaje=#7d8f45
+v arbusto 1.0-6.4 2.6-3.4 f=1.6 follaje=#7a8440 denso=.7
+v seto 4.3-5.4 1.3-2.5 f=.6 follaje=#5b6e38
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Un porche de piedra rosada con tejadillo de teja crema de punta a punta, huecos con balaustres blancos y una puerta de barrotes negros. No se parece a ninguna otra de la calle.
+
+## 3279109 .9 reformada
+f A
+t 3.05 muro 2.3 base=1.4:#cbb596:lajas encima=reja:negro:#43806a
+t 3.35 pilar 2.55 #cbb596:lajas remate=plano
+t 4.3 puerta 2.35 #7a7a7d hoja=mixta chapa=1.4 adorno
+t 4.65 pilar 2.55 #cbb596:lajas remate=plano
+t 6.6 muro 2.3 base=1.4:#cbb596:lajas encima=reja:negro:#4f7a5f
+v buganvilla 5.0-6.9 1.2-2.75 f=.1 flor=fucsia flores=.18
+v naranjo .3-3.9 2.3-3.4 f=2.2 follaje=#7b8a3e
+v arbusto 4.3-6.6 2.3-3.4 f=1.8 follaje=#6f8038
+lado B muro 2.0 base=1.4:#cbb596:lajas encima=reja:blanco
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+o 3.4 2.65 1 #2f62a8 rayas=blanco f=5
+n Tapia de lajas de piedra crema, reja con tela verde y, en la esquina, una buganvilla roja que cae hacia la calle.
+
+## 3279108 .9 igual
+f A
+t 5.4 muro 2.25 base=1.5:#c79a88:aplacado encima=reja:negro dib=puntas
+v naranjo -1.2-2.6 2.0-4.1 f=1.2 follaje=#6a7a38
+v naranjo 2.4-9.3 2.1-4.1 f=1.4 follaje=#6a7a38
+lado B muro 2.1 base=1.5:#c79a88:aplacado encima=reja:negro dib=puntas
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Tapia de plaqueta estrecha rojiza con reja negra; dos naranjos grandes tapan la casa y vuelan sobre la acera.
+
+## 3279107 .9 igual
+f A
+t .7 pilar 2.2 #ece2d6:aplacado remate=tejadillo
+t 1.95 muro 2.2 base=.55:#ece2d6:aplacado encima=celosia:.6:blanco,reja:negro dib=puntas
+t 2.65 pilar 2.2 #ece2d6:aplacado remate=tejadillo
+t 3.4 puerta 2.4 negro hoja=barrotes arco adorno
+t 4.1 pilar 2.2 #ece2d6:aplacado remate=tejadillo
+t 6.25 muro 2.2 base=.55:#ece2d6:aplacado encima=celosia:.6:blanco,reja:negro dib=puntas
+c escalon 2.6 0 .85x.12 #d9d9d6
+v naranjo .7-3.9 2.1-4.0 f=1.6 follaje=#6a7a38
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+o 1.0 2.9 1.2 verde_oscuro rayas=blanco f=6
+o 2.4 2.9 2.4 #8d5a48 rayas=blanco f=6
+n Pilares crema con sombrerete, celosía blanca de estrellas, reja negra con puntas y puerta de forja en arco. Se ve el patio de grava y el porche con toldos de rayas.
+
+## 3279106 .9 reformada
+f A
+t .6 pilar 2.2 blanco:liso remate=plano
+t 2.85 muro 2.15 base=1.2:blanco:liso encima=cristal:#b7c3c6
+t 3.35 pilar 2.2 blanco:liso remate=plano
+t 4.15 puerta 2.15 blanco hoja=lamas
+t 4.8 pilar 2.25 blanco:liso remate=plano
+t 6.2 muro 2.15 base=1.2:blanco:liso encima=cristal:#b7c3c6
+v naranjo 2.8-6.2 2.2-3.4 f=2 follaje=#6a7a38
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Tapia blanca nueva con dos paños grandes de cristal mate y puerta blanca de lamas.
+
+## 3279105 .85 igual
+f A
+t 1.5 muro 2.15 base=.5:blanco:liso encima=balaustrada:.7:blanco,reja:blanco:#4a8a8f
+t 2.0 pilar 1.4 blanco:liso remate=plano
+t 3.1 puerta 2.45 blanco hoja=barrotes forro=#4f8f7a arco adorno
+t 3.55 pilar 1.4 blanco:liso remate=plano
+t 5.85 muro 2.15 base=.5:blanco:liso encima=balaustrada:.7:blanco,reja:blanco:#4a8a8f
+v buganvilla .1-5.1 1.9-4.5 f=.8 flor=fucsia flores=.12 follaje=#7a6a5c seca
+v limonero 4.1-9.1 2.1-4.6 f=1.8 fruta=.6 follaje=#8f8a35
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Balaustres blancos y reja blanca con tela azul verdosa; puerta de forja blanca en arco. Encima, una buganvilla enorme medio seca y un limonero cargado de limones.
+
+## 3279104 .85 igual
+f B
+t .35 pilar 1.35 #e3dcd4:liso remate=plano
+t 1.9 muro .6 #e3dcd4:liso
+t 2.5 pilar 1.65 #e3dcd4:liso remate=plano
+t 3.4 puerta 1.35 negro hoja=barrotes
+t 3.95 pilar 1.65 #e3dcd4:liso remate=plano
+t 6.05 muro 1.2 base=.6:#e3dcd4:liso encima=celosia:blanco
+t 6.6 pilar 1.6 #e3dcd4:liso remate=plano
+v seto .15-2.65 .6-3.0 f=.1 recortada
+v seto 3.45-7.0 1.35-3.0 f=.1 recortada
+f A
+L 25.64,-295.51 48.12,-310.46
+t 23.1 muro 1.85 base=.8:blanco:rugoso encima=malla:#6f8f7c
+t 25.95 cochera 1.65 negro hoja=mixta chapa=.45 hojas=3 dib=puntas adorno
+t 27.0 muro 1.85 base=.8:blanco:rugoso encima=malla:#6f8f7c
+v seto .1-3.6 .85-2.6 f=.2 recortada follaje=#66703a
+v limonero .2-2.3 2.6-3.3 f=1.5 fruta=.3 follaje=#8f9a4a
+h ventana 12.55 1.25 1.05x.95 f=4 reja marco=negro
+f C
+t 5.98 muro 2.75 blanco:rugoso
+k blanco:liso teja:teja_marron remate=blanco petos=blanco hastial=blanco
+n Dos bloques de ciprés recortados a escuadra, gordos, con la puertecita negra en medio; hacen la esquina con Móstoles. Por Móstoles, murete blanco con tela metálica: se ve entero el costado blanco y liso de la casa, con una sola ventana de reja y, al final, una cochera con persiana color crema.
+
+#c ---------------------------------------------------------------- lado oeste, de norte a sur
+## 3179302 .9 reformada
+f A
+L 73.95,-206.77 77.53,-201.59
+t 2.5 muro 2.18 blanco:liso zocalo=.22:#a88e78:piedra
+t 3.3 puerta 2.1 blanco hoja=barrotes forro=blanco
+t 6.3 muro 2.18 blanco:liso zocalo=.22:#a88e78:piedra
+c contador 5.1 0 .75x1.1 blanco
+k blanco:liso teja:teja_rojiza remate=blanco petos=blanco
+n Tapia blanca lisa con un rodapié de piedra marrón y puerta blanca de barrotes.
+
+## 3179303 .85 reformada
+f A
+L 70.55,-211.72 73.95,-206.77
+t .4 pilar 1.3 #c9ccd2:mosaico remate=plano
+t 2.5 muro 2.12 base=1.1:blanco:liso zocalo=.55:#c9ccd2:mosaico encima=lamas:blanco:vertical
+t 3.0 pilar 1.3 #c9ccd2:mosaico remate=plano
+t 3.7 puerta 2.1 blanco hoja=lamas vertical
+t 4.3 pilar 1.3 #c9ccd2:mosaico remate=plano
+t 5.8 muro 2.12 base=1.1:blanco:liso zocalo=.55:#c9ccd2:mosaico encima=lamas:blanco:vertical
+t 6.0 pilar 2.2 #c9ccd2:mosaico remate=plano
+v hibisco .1-4.4 2.1-3.7 f=1.2 flor=roja flores=.06 follaje=#6d7a3c
+v arbusto 4.0-6.4 2.1-2.6 f=1.8 follaje=#7c9040
+k blanco:liso teja:teja_rojiza remate=blanco petos=blanco
+n Empalizada blanca sobre un murete con azulejo de dibujo gris y azul; un hibisco de flor roja muy grande asoma por encima.
+
+## 3179304 .9 reformada
+f A
+L 67.2,-216.57 70.55,-211.72
+t .4 muro 2.3 blanco:rugoso
+t 1.75 muro 2.12 base=1.25:blanco:rugoso encima=lamas:#8a5b49
+t 2.4 muro 2.3 blanco:rugoso
+t 3.15 puerta 2.1 #8a5b49 hoja=lamas
+t 3.95 pilar 2.25 blanco:liso remate=plano
+t 5.55 muro 2.12 base=1.25:blanco:rugoso encima=lamas:#8a5b49
+t 5.9 pilar 2.25 blanco:liso remate=plano
+v arbusto .8-3.0 2.1-3.1 f=1.2 denso=.35 follaje=#8a7a55
+k blanco:liso teja:teja_rojiza remate=blanco petos=blanco
+n Tapia blanca de relieve con ventanas de lamas color chocolate y la puerta igual.
+
+## 3179305 .9 retocada
+f A
+L 62.47,-223.45 67.2,-216.57
+t .2 pilar 2.1 blanco:cal remate=pina
+t 2.2 muro 2.0 base=1.18:blanco:cal encima=lamas:blanco:vertical
+t 2.6 pilar 2.1 blanco:cal remate=pina
+t 4.75 muro 2.0 base=1.18:blanco:cal encima=lamas:blanco:vertical
+t 5.3 pilar 2.0 blanco:cal remate=plano
+t 6.1 puerta 2.0 blanco hoja=lamas vertical
+t 6.6 pilar 2.0 blanco:cal remate=plano
+t 8.15 muro 2.0 base=1.15:blanco:cal encima=lamas:blanco:vertical
+t 8.35 pilar 2.2 blanco:cal remate=pina
+c contador 7.35 .05 .7x.48 #8f959a
+v enredadera .1-2.1 1.2-2.35 f=.1 follaje=#7a8a45 denso=.7
+v enredadera 2.5-4.9 1.2-2.3 f=.1 follaje=#6f8038
+v enredadera 4.9-7.7 2.0-2.75 f=.1 follaje=#7a7a4a denso=.6
+v cardon 7.5-8.2 1.2-2.75 f=.8
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Murete encalado con una faja de piedra crema, empalizada blanca y una enredadera que trepa por ella y hace arco sobre la puerta; unas figuras claras sobre los pilares.
+
+## 3179307 .85 igual
+f A
+L 18.37,-287.41 32.67,-266.9
+e -1.6
+t .75 muro 1.05 base=.58:#e4d6c0:liso encima=celosia:blanco
+t 1.15 pilar 1.12 #e4d6c0:liso remate=redondo
+t 3.4 muro 1.05 base=.58:#e4d6c0:liso encima=celosia:blanco
+t 3.85 pilar 1.12 #e4d6c0:liso remate=redondo
+t 6.2 muro 1.05 base=.58:#e4d6c0:liso encima=celosia:blanco
+t 6.65 pilar 1.12 #e4d6c0:liso remate=redondo
+t 10.2 muro 1.05 base=.58:#e4d6c0:liso encima=celosia:blanco
+t 18.95 muro 1.02 #e4d6c0:liso
+t 24.9 muro 2.98 blanco:rugoso zocalo=.9:blanco:liso
+v seto -1.7-10.2 1.0-2.15 f=.1 recortada follaje=#6b6a3a
+v seto 10.2-18.9 1.0-2.15 f=.1 recortada follaje=#636a34
+v limonero .8-4.2 2.1-4.3 f=2.5 fruta=.4 follaje=#8f8f3c
+v arbol -2.4-.7 2.1-4.6 f=2.5 denso=.2 follaje=#a9b25a
+f B
+L 9.12,-283.06 17.52,-288.61
+t 2.15 muro .95 base=.48:#eedfc0:liso encima=celosia:blanco
+t 2.65 pilar 2.3 #eedfc0:liso remate=redondo
+t 3.45 puerta 2.2 #cfd8e2 hoja=chapa arco adorno
+t 3.95 pilar 2.3 #eedfc0:liso remate=redondo
+t 6.1 muro .95 base=.48:#eedfc0:liso encima=celosia:blanco
+t 6.65 pilar 1.1 #eedfc0:liso remate=redondo
+t 9.7 muro .95 base=.48:#eedfc0:liso encima=celosia:blanco
+t 10.07 pilar 1.1 #eedfc0:liso remate=redondo
+c contador .3 0 .45x.35 #9aa3ab
+v seto -.4-2.2 .5-2.5 f=.1 recortada seca follaje=#8d755c
+v seto 3.9-9.9 .5-2.45 f=.1 recortada follaje=#7a7440
+v arbusto 1.6-3.8 2.1-3.1 f=.4
+v arbol 2.3-5.9 2.7-4.5 f=1.5 denso=.4 follaje=#6e4a3c
+v limonero 5.3-7.4 2.3-3.8 f=2 fruta=.4 follaje=#8f8f3c
+v arbol 6.2-10.8 2.3-5.3 f=2 denso=.2 follaje=#a9b25a
+k blanco:rugoso teja:teja_marron remate=blanco petos=blanco hastial=blanco
+h ventana 12.4 1.2 .9x1.0 f=2.8 reja marco=blanco
+q 17.8 3.05 .4 blanco f=2 forma=torre
+a 5.1 4.3 f=6
+a 12.2 4.4 f=6
+n Seto de ciprés marrón verdoso cortado a escuadra sobre murete crema con celosía; detrás, un piñón blanco de relieve muy marcado y, a la derecha, un cuerpo blanco sin ventanas que llega hasta la acera.
+
+## 3179306 .88 igual
+f A
+L 32.30,-255.70 55.77,-221.74
+t 0.76 pilar 1.38 #cda092:rugoso remate=plano
+t 3.35 cochera 2.05 negro hoja=mixta chapa=1.25 hojas=2 arco adorno dib=puntas
+t 6.33 muro 2.3 base=1.38:#cda092:rugoso encima=brezo:#6d655c
+t 7.04 puerta 2.0 negro hoja=mixta chapa=1.25 arco adorno
+t 7.7 muro 2.25 base=1.38:#cda092:rugoso encima=brezo:#6d655c
+t 8.31 pilar 1.38 #cda092:rugoso remate=plano
+t 11 cochera 1.62 #5e5957 hoja=mixta chapa=.75 forro=#3a5c44 forro_delante hojas=2
+t 12.04 pilar 1.35 #cda092:rugoso remate=plano
+t 14.83 cochera 1.6 #7e7673 hoja=mixta chapa=.75 forro=#8f8272 hojas=2 arco
+t 17.66 muro 1.38 #cda092:rugoso
+t 18.51 puerta 1.65 #8a8583 hoja=mixta chapa=.9
+t 19.41 pilar 1.35 #cda092:rugoso remate=plano
+t 22.29 cochera 1.45 #8a8583 hoja=mixta chapa=.75 forro=#8f8272 hojas=2 arco
+t 23.33 muro 1.38 #cda092:rugoso
+t 26.07 cochera 1.62 #5e5957 hoja=mixta chapa=.75 forro=#3a5c44 forro_delante hojas=2
+t 26.92 pilar 1.38 #cda092:rugoso remate=plano
+t 29.94 cochera 1.55 #8a8583 hoja=mixta chapa=.75 forro=#8f8272 hojas=2 arco
+t 30.89 pilar 1.38 #cda092:rugoso remate=plano
+t 33.77 cochera 1.65 #7d8fa0 hoja=mixta chapa=.75 forro=#4a7e9c hojas=2 arco adorno
+t 34.76 pilar 1.38 #cda092:rugoso remate=plano
+t 35.42 puerta 1.4 #7e7673 hoja=mixta chapa=.75
+t 36.75 pilar 1.38 #cda092:rugoso remate=plano
+t 37.97 muro 1.38 base=.72:#cda092:rugoso encima=reja:negro
+t 39.3 pilar 1.38 #cda092:rugoso remate=plano
+t 40.52 puerta 1.65 #b9907f hoja=barrotes adorno
+t 41.28 muro 1.9 #cda092:rugoso
+c contador 4.39 .15 .65x1.15 blanco
+c contador 11.38 .2 .65x1.15 blanco
+c contador 18.7 .1 .65x1.15 blanco
+c contador 26.17 .2 .65x1.15 blanco
+c contador 34.1 .15 .65x1.05 blanco
+v enredadera 23.52-25.98 .8-1.6 f=.1 follaje=#3f6a4c
+v yuca 37.5-38.45 1.0-2.4 f=1
+o 14.83 2.05 3.78 blanco f=1.5
+o 26.45 2.35 3.78 blanco f=1.6
+o 30.32 2.35 3.40 blanco f=1.6
+o 34.1 2.35 5.10 blanco f=1.6
+V .25-39.25 adosados_rosas
+f B
+L 1.90,-235.90 31.00,-256.10
+t 35.42 muro 1.9 #ecd3a8:rugoso
+k #eac7ab:liso teja:teja_marron remate=#cda092 petos=#cda092
+n Una fila de casas adosadas de tres pisos, color melocotón con petos, balcones y recercados rosa oscuro. El último piso va retranqueado, con un tejadillo de teja volando por delante. Todas con tapia baja rosa rugosa, cancelas grises forradas de brezo o seto artificial y pérgolas blancas en el patio. Es lo más alto de la calle y se ve desde lejos.

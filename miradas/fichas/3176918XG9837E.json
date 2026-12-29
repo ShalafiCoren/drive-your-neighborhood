@@ -1,0 +1,163 @@
+{
+ "id": "3176918XG9837E",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.5,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 1.23,
+     "que": "muro",
+     "alto": 1.03,
+     "color": "#cda183",
+     "acabado": "lajas"
+    },
+    {
+     "de": 1.23,
+     "a": 1.65,
+     "que": "muro",
+     "alto": 0.95,
+     "base": {
+      "alto": 0.47,
+      "color": "#cda183",
+      "acabado": "lajas"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "de": 1.65,
+     "a": 2.15,
+     "que": "pilar",
+     "alto": 1.05,
+     "color": "#cda183",
+     "acabado": "lajas",
+     "remate": "pina"
+    },
+    {
+     "de": 2.15,
+     "a": 2.93,
+     "que": "puerta",
+     "alto": 1.08,
+     "color": "blanco",
+     "hoja": "barrotes",
+     "arco": true
+    },
+    {
+     "de": 2.93,
+     "a": 3.4,
+     "que": "pilar",
+     "alto": 1.05,
+     "color": "#cda183",
+     "acabado": "lajas",
+     "remate": "pina"
+    },
+    {
+     "de": 3.4,
+     "a": 5.4,
+     "que": "muro",
+     "alto": 0.95,
+     "base": {
+      "alto": 0.47,
+      "color": "#cda183",
+      "acabado": "lajas"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "de": 5.4,
+     "a": 5.73,
+     "que": "pilar",
+     "alto": 1.05,
+     "color": "#cda183",
+     "acabado": "lajas",
+     "remate": "plano"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.03,
+     "z": 0.2,
+     "ancho": 0.75,
+     "alto": 0.45,
+     "color": "#c3c9cc"
+    },
+    {
+     "que": "contador",
+     "x": 5.15,
+     "z": 0.05,
+     "ancho": 0.3,
+     "alto": 0.2,
+     "color": "#c9c0b6"
+    }
+   ],
+   "linea": [
+    [
+     44.78,
+     -540.32
+    ],
+    [
+     41.38,
+     -544.93
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 2.1,
+    "z": 1.05,
+    "ancho": 0.55,
+    "alto": 0.75,
+    "fondo": 4.0,
+    "reja": true,
+    "marco": "negro",
+    "persiana": "blanco",
+    "baja": 1.0
+   },
+   {
+    "que": "ventana",
+    "x": 3.65,
+    "z": 1.05,
+    "ancho": 0.6,
+    "alto": 0.75,
+    "fondo": 4.0,
+    "reja": true,
+    "marco": "negro",
+    "persiana": "blanco",
+    "baja": 1.0
+   }
+  ],
+  "toldos": [
+   {
+    "x": 1.95,
+    "z": 2.1,
+    "ancho": 2.55,
+    "color": "verde",
+    "fondo": 3.5,
+    "rayas": "blanco"
+   }
+  ]
+ },
+ "nota": "Murete bajo chapado en tiras finas color teja claro, con barandilla y cancela blancas y dos piñas blancas sobre los pilares de la puerta. Vista solo en la foto de 2014: desde las paradas de esta calle no se alcanza."
+}

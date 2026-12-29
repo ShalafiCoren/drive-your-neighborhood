@@ -1,0 +1,130 @@
+#c Calle Islas Tabarca, trozo del cruce con Mauricio: paradas 001 a 004. El resto de la calle (005 a 013) esta sin mirar.
+#c Leido con la camara en su sitio de verdad: 0,72 m mas al oeste de lo que dice el servicio y a 2,25 m sobre la acera.
+
+#c ---------------------------------------------------------------- lado oeste, de sur a norte
+calle Calle Islas Tabarca
+## 3276407 .4 igual
+f F
+L 190.90,-550.10 187.30,-547.55
+t .5 pilar 1.85 #cdb3a4:ladrillo remate=plano
+t 3.45 cochera 1.75 #3a312c hoja=chapa hojas=2
+t 4.41 pilar 1.85 #cdb3a4:ladrillo remate=plano
+c contador 3.85 .13 .4x.32 granate
+P pino 179.9,-560.8 7.6 5 follaje=#77824a
+sin A B C D E
+k #cdb3a4:ladrillo teja:teja_marron remate=crema petos=#cdb3a4 hastial=#cdb3a4 persiana=gris
+n Solo se ha visto su entrada de atrás, en el rincón de las cancelas rojas: portón corredero de seis paneles marrón casi negro con marco de aluminio claro, entre pilares de ladrillo claro rosado. Detrás, un cobertizo de tejado blanco en dos arcos con pilares granate y la casa de dos plantas del mismo ladrillo, con teja y persianas grises. Falta la fila entera que da a la calle: cuatro dúplex con teja, paños granate en la planta de arriba y pérgolas (así se ve en la foto de 2014).
+
+## 3276406 .75 igual
+f A
+L 186.69,-547.35 188.52,-544.98
+t 2.99 cochera 2.3 #a5484e hoja=barrotes forro=#8f4a4c arco hojas=2
+v enredadera .2-3.4 1.9-2.45 f=.2 follaje=#8a7d4e denso=.5
+P canaria 186.6,-543.6 4.2 4 follaje=#7f7a55
+P cardon 185.4,-550.0 5 2.6 follaje=#6e7f58
+P cipres 175.7,-542.5 15.5 4.5 follaje=#4c5340
+P cipres 177.2,-556.0 14 3.5 follaje=#4c5340
+P cipres 180.0,-557.0 14.5 3.5 follaje=#4c5340
+k blanco:cal teja:teja_marron remate=blanco petos=blanco
+n La cancela gemela de la de al lado: dos hojas rojas en arco, con los barrotes de abajo doblados en gancho y chapa roja detrás. La casa no se ve: la tapa un jardín viejo con cipreses de 15 m, un cactus de candelabro y una palmera de hojas caídas.
+
+#c Esta casa y la siguiente hacen esquina: la casa se ve desde Mauricio, y por eso va esa calle delante
+calle Calle Islas Mauricio
+## 3276405 .92 reformada
+f D
+L 188.52,-544.98 191.37,-541.29
+t 1.83 pilar 1.45 blanco:cal
+t 4.66 cochera 2.28 #b5525a hoja=barrotes forro=#d6cfca arco hojas=2
+c contador .62 .05 .8x.47 #a5484e
+v hiedra .9-2.1 1.25-2.0 f=.15 follaje=#8b9440 denso=.7
+f E
+L 191.37,-541.29 192.20,-540.05
+t .45 muro 1.57 blanco:liso
+t 1.49 muro 2.58 base=1.58:blanco:liso encima=canizo:#e0b9a8
+f B
+L 192.20,-540.05 193.61,-522.71
+r 1.2
+e 1.2
+t 18.56 muro 2.58 base=1.58:blanco:liso encima=canizo:#e0b9a8
+c contador 2.05 .22 .38x.28 gris
+v arbusto 12.6-15.3 2.5-3.35 f=1.5 follaje=#8e9440
+P arbol 190.0,-538.0 7.6 6.5 follaje=#a2a545 denso=.75
+P arbol 187.0,-531.0 6.7 5 follaje=#8a8f4c denso=.6
+P arbol 187.5,-526.3 7 5 follaje=#667b3c
+P pimentero 192.4,-523.2 7.2 7 tronco_libre=1.3 follaje=#87904f denso=.75
+f C
+L 193.61,-522.71 193.58,-520.61
+t 2.1 muro 2.5 base=1.5:blanco:liso encima=canizo:#e0b9a8
+f A
+L 193.58,-520.61 172.71,-504.47
+r .6
+e .6
+t 23.6 muro 2.45 base=1.42:blanco:liso encima=canizo:#e0b9a8
+t 24.7 pilar 2.45 blanco:liso remate=plano
+t 27.4 cochera 2.4 gris_oscuro hoja=chapa hojas=2
+v arbol 6.9-10.3 2.4-3.45 f=3 seca denso=.3 follaje=#6a6058
+P arbol 182.3,-511.6 4.0 5 follaje=#8c9a4a denso=.65
+k blanco_sucio:cal teja:teja_marron remate=blanco_sucio petos=blanco_sucio hastial=blanco_sucio
+q 8.35 5.33 .85 blanco_sucio f=6.5 forma=torre
+n Tapia blanca lisa rematada con cañizo de plástico rosa que se ve desde lejos, con las dos esquinas redondeadas y un pimentero grande que cuelga hasta la acera en la del cruce. En el rincón del sur, dos cancelas rojas en arco iguales con un pilar encalado gordo en medio, y un aro doble de hierro por encima. Por Mauricio asoma el piñón de la casa, de cal vieja gris, con su chimenea cuadrada hueca.
+
+## 3277504 .72 igual
+f A
+t 32.67 muro 2.05 base=1.2:blanco:cal encima=malla:galvanizado dib=rombos
+v seto 0-32.67 1.9-2.65 f=.15 recortada follaje=#6f653e
+v seto 0-32.67 1.18-2.0 f=.2 denso=.75 follaje=#4f4a30
+P olivo 193.4,-503.2 5.6 5 follaje=#6b6850
+P olivo 190.0,-503.8 5.9 4.4 follaje=#6b6850
+P olivo 193.4,-486.6 4.6 2.6 follaje=#6b6850
+P olivo 193.9,-483.9 5.6 3.6 follaje=#6b6850
+P olivo 194.3,-480.6 6.4 5 follaje=#6b6850
+f D
+L 194.35,-506.18 195.11,-505.95
+t .79 muro 2.05 base=1.2:blanco:cal encima=malla:galvanizado dib=rombos
+v seto 0-.79 1.2-2.65 f=.15 recortada follaje=#695f3c
+f C
+L 191.77,-506.25 194.35,-506.18
+t 2.58 muro 2.05 base=1.2:blanco:cal encima=malla:galvanizado dib=rombos
+v seto 0-2.58 1.2-2.65 f=.15 recortada follaje=#695f3c
+f B
+L 168.19,-487.75 191.77,-506.25
+t .3 pilar 1.95 blanco:cal remate=redondo
+t 2.6 cochera 1.95 #8e3b38 hoja=barrotes forro=#8e3b38 hojas=2
+t 6.0 muro 1.95 blanco:cal
+t 29.97 muro 1.95 base=1.1:blanco:cal encima=malla:galvanizado dib=rombos
+v seto 5.8-29.97 1.1-2.6 f=.15 recortada follaje=#695f3c
+#c la chimenea se midió desde Tabarca (187.4,-487.4 en el mapa, 6,85 m de alto); aquí va pasada a la regla de Mauricio
+q 30.2 4.45 .49 blanco f=12.25 forma=torre
+a 30.55 4.6 f=12.25
+k blanco:cal teja:teja_marron remate=blanco petos=blanco hastial=blanco
+n Seto de ciprés cortado a escuadra que da la vuelta entera a la esquina, sobre un murete blanco encalado de cantos redondos; por debajo se ve la malla y sus postes. Encima asoman olivos y el piñón blanco, muy áspero, con una chimenea cuadrada de cabeza hueca y la antena al lado. Por Mauricio, al otro extremo, una cancela roja y un trozo de tapia blanca alta que baja en curva (eso, de la foto de 2014 y la aérea). De los últimos 11 m de Tabarca solo se sabe que sigue la misma tapia en la aérea.
+
+#c ---------------------------------------------------------------- lado este
+calle Calle Islas Tabarca
+## 3376301 .8 igual
+f A
+t 84.07 hueco
+f B
+t 58.22 hueco
+P arbusto 202.9,-540.5 .95 5 follaje=#66703f denso=.7
+P arbusto 208.5,-540.5 .9 7 follaje=#6d6b48 denso=.5
+P arbusto 207.3,-548.0 .9 8 follaje=#6d6b48 denso=.5
+P arbusto 226.5,-490.0 3.4 7 follaje=#4f5a35
+f C
+t 19.85 hueco
+f D
+t 8.51 hueco
+f E
+t 5.83 hueco
+f F
+t 4.38 hueco
+k blanco:liso plana pretil=.5
+n Solar abierto, sin valla: tierra rojiza con huellas de ruedas, montones de escombro y matas verdes y secas en el borde. Deja ver de lejos las casas blancas nuevas del otro lado.
+
+## 3376302 .8 igual
+f A
+t 33.67 hueco
+f B
+t 17.69 hueco
+k blanco:liso plana pretil=.5
+n El mismo solar de tierra que el de al lado: no hay nada que los separe.

@@ -1,0 +1,172 @@
+{
+ "id": "3178645XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.25,
+     "a": 0.1,
+     "que": "pilar",
+     "alto": 0.92,
+     "color": "vainilla",
+     "acabado": "liso"
+    },
+    {
+     "de": 0.1,
+     "a": 2.2,
+     "que": "muro",
+     "alto": 1.95,
+     "base": {
+      "alto": 0.82,
+      "color": "rosado",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     },
+     "zocalo": {
+      "alto": 0.25,
+      "color": "vainilla"
+     }
+    },
+    {
+     "de": 2.2,
+     "a": 2.78,
+     "que": "pilar",
+     "alto": 2.08,
+     "color": "vainilla",
+     "acabado": "liso"
+    },
+    {
+     "de": 2.78,
+     "a": 3.52,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.42
+    },
+    {
+     "de": 3.52,
+     "a": 4.03,
+     "que": "pilar",
+     "alto": 2.08,
+     "color": "vainilla",
+     "acabado": "liso"
+    },
+    {
+     "de": 4.03,
+     "a": 5.6,
+     "que": "muro",
+     "alto": 1.95,
+     "base": {
+      "alto": 0.82,
+      "color": "rosado",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     },
+     "zocalo": {
+      "alto": 0.25,
+      "color": "vainilla"
+     }
+    },
+    {
+     "de": 5.6,
+     "a": 5.83,
+     "que": "pilar",
+     "alto": 0.95,
+     "color": "vainilla",
+     "acabado": "liso"
+    }
+   ],
+   "verde": [
+    {
+     "que": "buganvilla",
+     "x": 2.55,
+     "ancho": 1.6,
+     "z0": 2.1,
+     "z1": 3.1,
+     "fondo": 0.1,
+     "flores": 0.0,
+     "follaje": "#7d6a55",
+     "denso": 0.25,
+     "seca": true
+    },
+    {
+     "que": "naranjo",
+     "x": -0.3,
+     "ancho": 2.55,
+     "z0": 1.0,
+     "z1": 2.4,
+     "fondo": 1.5
+    },
+    {
+     "que": "buganvilla",
+     "x": 4.05,
+     "ancho": 1.4,
+     "z0": 0.9,
+     "z1": 2.1,
+     "fondo": 0.3,
+     "flores": 0.0,
+     "follaje": "#85705a",
+     "denso": 0.35,
+     "seca": true
+    },
+    {
+     "que": "naranjo",
+     "x": 4.35,
+     "ancho": 1.2,
+     "z0": 1.9,
+     "z1": 2.9,
+     "fondo": 1.8
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": -0.1,
+     "z": 0.0,
+     "ancho": 0.35,
+     "alto": 0.2,
+     "color": "gris"
+    }
+   ],
+   "vista": [
+    [
+     0.36,
+     5.49,
+     5.28,
+     7.3
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "antenas": [
+   {
+    "x": 1.8,
+    "z1": 3.3
+   },
+   {
+    "x": 4.1,
+    "z1": 4.3
+   }
+  ]
+ },
+ "nota": "Dos pilares altos amarillos con la puerta en medio y un arco de ramas secas encima, sin hoja ni flor; paños rosados con zócalo amarillo."
+}

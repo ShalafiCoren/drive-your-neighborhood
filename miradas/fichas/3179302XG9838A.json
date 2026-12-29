@@ -1,0 +1,94 @@
+{
+ "id": "3179302XG9838A",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.9,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.5,
+     "que": "muro",
+     "alto": 2.18,
+     "color": "blanco",
+     "acabado": "liso",
+     "zocalo": {
+      "alto": 0.22,
+      "color": "#a88e78",
+      "acabado": "piedra"
+     }
+    },
+    {
+     "de": 2.5,
+     "a": 3.3,
+     "que": "puerta",
+     "alto": 2.1,
+     "color": "blanco",
+     "hoja": "barrotes",
+     "forro": "blanco"
+    },
+    {
+     "de": 3.3,
+     "a": 6.3,
+     "que": "muro",
+     "alto": 2.18,
+     "color": "blanco",
+     "acabado": "liso",
+     "zocalo": {
+      "alto": 0.22,
+      "color": "#a88e78",
+      "acabado": "piedra"
+     }
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.1,
+     "z": 0.0,
+     "ancho": 0.75,
+     "alto": 1.1,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     0.6,
+     5.07,
+     1.6,
+     2.15
+    ],
+    [
+     0.65,
+     7.25,
+     5.07,
+     1.6,
+     2.15
+    ]
+   ],
+   "linea": [
+    [
+     73.95,
+     -206.77
+    ],
+    [
+     77.53,
+     -201.59
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Tapia blanca lisa con un rodapié de piedra marrón y puerta blanca de barrotes."
+}

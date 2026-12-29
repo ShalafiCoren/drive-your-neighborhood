@@ -1,0 +1,147 @@
+#c La calle sin nombre que une Móstoles con Majadahonda (la que hay que coger para dar la vuelta). Acera oeste de sur a norte. La acera este son los costados de 3178601 y 3178656.
+#c Toda esta manzana (31793…) va corrida 1,75 m al sur respecto al Catastro: medido en la aérea por «Datos» y casado con el pie de los muros.
+calle (sin nombre)
+
+## 3179321 .88 igual
+f A
+L -54.8,-298.55 -47.6,-288.45
+t .5 muro 2.1 base=1.32:#dcc09b:rugoso encima=reja:negro
+t 1.2 pilar 2.15 #dcc09b:rugoso remate=redondo
+t 5.7 muro 2.1 base=1.32:#dcc09b:rugoso encima=reja:negro
+t 6.35 pilar 2.15 #dcc09b:rugoso remate=redondo
+t 8.0 muro 2.1 base=1.32:#dcc09b:rugoso encima=reja:negro
+t 8.55 pilar 2.15 #dcc09b:rugoso remate=redondo
+t 9.35 puerta 2.0 negro hoja=mixta chapa=.55 adorno
+t 9.8 pilar 2.15 #dcc09b:rugoso remate=redondo
+t 11.7 muro 2.1 base=1.32:#dcc09b:rugoso encima=reja:negro
+t 12.4 pilar 2.15 #dcc09b:rugoso remate=redondo
+v arbusto 1.3-4.8 1.4-3.0 f=1.5 follaje=#4f6330
+v arbol .7-2.3 1.9-3.6 f=2 podado denso=.05 follaje=#8b8378
+v arbol 5.0-7.6 1.4-4.2 f=1.8 podado denso=.05 follaje=#8b8378
+v arbol 7.7-8.8 1.4-3.0 f=2 podado denso=.05 follaje=#8b8378
+v naranjo 10.1-11.3 1.4-2.4 f=2 follaje=#6a7a30
+k #cbb39a:liso teja:teja_marron remate=#dcc09b petos=#dcc09b
+n Tapia larga color arena con pilares de cabeza redonda y barrotes negros ondulados. Detrás, dos moreras viejas podadas hasta el muñón: troncos grises sin una hoja.
+
+## 3179320 .85 reformada
+f B
+L -47.6,-288.45 -44.0,-283.55
+t 1.05 muro 2.05 base=1.45:#cfbd9b:lajas encima=reja:negro
+t 1.5 pilar 2.6 #cfbd9b:lajas
+t 2.4 puerta 2.0 negro hoja=mixta chapa=.45 forro=#4a5a60 portada=2.65:#cfbd9b:recta:teja_rojiza adorno
+t 2.85 pilar 2.6 #cfbd9b:lajas
+t 6.08 muro 2.05 base=1.45:#cfbd9b:lajas encima=reja:negro
+c contador .55 .05 .35x.25 #8e9296
+c escalon 1.4 0 1.1x.16 #a65f4a
+v naranjo -.6-.9 1.5-2.7 f=1.5 fruta=.3 follaje=#6a7a30
+v jazmin 2.5-6.9 1.1-3.5 f=-.3 follaje=#66703f
+k #e3c07a:liso teja:teja_rojiza remate=blanco petos=blanco
+n Tapia de lajas finas color crema; la puerta lleva encima un tejadillo de teja roja, y una enredadera enorme, como una nube verde, se come la mitad derecha y vuela medio metro sobre la acera.
+
+## 3179319 .88 reformada
+f B
+L -44.0,-283.55 -40.6,-278.65
+t .3 pilar 2.0 #ece4d8:liso remate=plano
+t 2.05 muro 1.92 base=1.27:#c2a888:aplacado encima=balaustrada:.58:#dcb58a
+t 2.5 pilar 2.45 #ece4d8:liso
+t 3.2 puerta 2.15 negro hoja=mixta chapa=.35 arco adorno portada=2.6:#ece4d8:recta:teja_rojiza
+t 3.65 pilar 2.45 #ece4d8:liso
+t 5.75 muro 1.92 base=1.27:#c2a888:aplacado encima=balaustrada:.58:#dcb58a
+t 5.95 pilar 2.0 #ece4d8:liso remate=plano
+c contador .55 .12 .65x.9 #7c6046
+v naranjo 3.4-5.0 1.4-2.4 f=2 follaje=#6a7a30
+k #ece4d8:liso teja:teja_rojiza remate=blanco petos=blanco
+n Zócalo de travertino con manchas ocres, balaustres de color piedra y una portada blanca con tejadillo de teja; la puerta es de forja negra en arco.
+
+## 3179318 .88 reformada
+f A
+L -40.6,-278.65 -37.0,-273.65
+t .3 muro 2.0 #cdb9a3:piedra_irregular
+t 2.1 muro 2.0 base=1.08:#cdb9a3:piedra_irregular encima=lamas:blanco
+t 2.8 muro 2.0 #cdb9a3:piedra_irregular
+t 3.5 puerta 2.0 blanco hoja=lamas
+t 4.1 muro 2.0 #cdb9a3:piedra_irregular
+t 5.6 muro 2.0 base=1.08:#cdb9a3:piedra_irregular encima=lamas:blanco
+t 6.15 muro 2.0 #cdb9a3:piedra_irregular
+v naranjo 1.9-5.9 2.0-3.8 f=1.8 fruta=.15 follaje=#86903e
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Tapia de piedra rosada en relieve con dos ventanas de lamas blancas y puerta blanca igual.
+
+## 3179317 .88 reformada
+f A
+L -37.0,-273.65 -33.4,-268.65
+t .25 pilar 2.0 #ae9482:aplacado remate=plano
+t 1.65 muro 1.8 base=1.1:#ae9482:aplacado encima=reja:negro
+t 2.1 pilar 2.0 #ae9482:aplacado remate=plano
+t 2.95 puerta 1.75 negro hoja=mixta chapa=.75
+t 3.45 pilar 2.0 #ae9482:aplacado remate=plano
+t 5.4 muro 1.8 base=1.1:#ae9482:aplacado encima=reja:negro adorno
+t 6.16 pilar 2.0 #ae9482:aplacado remate=plano
+c contador 4.9 .1 .4x.3 #4d4b46
+v olivo .3-2.3 1.1-3.4 f=1.5 follaje=#8b9080
+v limonero 2.1-3.5 1.6-3.0 f=2.5 fruta=.2 follaje=#8a8a35
+v cardon 3.2-4.5 1.1-3.7 f=1.2 follaje=#7d8a68
+k #d9c0a8:liso teja:teja_rojiza remate=blanco petos=blanco
+n Losa grande de color óxido, entre rosa y pardo, con reja negra baja. Dentro, un olivo y un cactus de columnas altas y finas.
+
+## 3179316 .85 reformada
+f B
+L -33.4,-268.65 -30.1,-264.05
+t 2.7 muro 2.0 #bfa78d:ladrillo
+t 3.45 puerta 1.95 #4a3a32 hoja=lamas vertical
+t 5.66 muro 2.0 #bfa78d:ladrillo
+c contador 1.35 .1 .35x.85 #3f3c3a
+c escalon 2.65 0 .85x.12 #9c6a55
+v cipres 4.0-4.8 1.9-3.7 f=1.2 follaje=#5f6a45
+k #a98a70:ladrillo teja:teja_marron remate=blanco petos=#a98a70
+n Tapia ciega de ladrillo fino color tostado con una puerta estrecha de tablas marrón oscuro; la casa también es de ladrillo.
+
+## 3179315 .85 retocada
+f B
+L -30.1,-264.05 -26.8,-259.35
+t .3 pilar 2.0 blanco:liso remate=plano
+t 4.3 muro 1.95 base=.45:blanco:liso encima=lamas:blanco:vertical
+t 5.45 puerta 1.95 blanco hoja=lamas vertical
+t 5.74 pilar 2.0 blanco:liso remate=plano
+v arbol 4.6-7.6 2.0-4.0 f=3 follaje=#5d6238
+k #e2e8e0:liso teja:teja_marron remate=blanco petos=blanco
+o 1.2 2.55 1.6 blanco f=4
+n Valla blanca de tablas de pie sobre un murete bajo: la primera casa que se ve de frente al llegar por Móstoles.
+
+## 3179314 .85 igual
+f B
+L -26.8,-259.35 -23.5,-261.45
+t .55 muro 1.95 base=.7:#ead2b0:liso encima=lamas:blanco:vertical zocalo=.2:#cfcdc8:aplacado
+t 1.1 pilar 2.0 #e9e4da:aplacado remate=plano
+t 1.95 puerta 1.7 blanco hoja=lamas vertical
+t 2.5 pilar 2.0 #e9e4da:aplacado remate=plano
+t 3.9 muro 1.95 base=.7:#ead2b0:liso encima=lamas:blanco:vertical zocalo=.2:#cfcdc8:aplacado
+v arbol -.2-3.2 2.0-5.4 f=2 denso=.5 follaje=#5f6139
+k blanco:liso teja:teja_marron remate=blanco petos=blanco
+n Rincón de la esquina: puertecita blanca de tablas entre dos pilares de losa clara, paños color crema y un aro de hierro por encima. Detrás, un árbol alto a medio pelar.
+
+## 3179323 .88 igual
+f C
+L -64.2,-311.75 -54.8,-298.55
+t .55 muro 2.55 #cba98d:liso tejadillo=teja_rojiza
+t .8 muro 2.5 blanco:liso
+t 1.1 pilar 2.4 #a89373:lajas
+t 1.95 puerta 2.25 #5a4232 hoja=madera
+t 2.2 pilar 2.4 #a89373:lajas
+t 2.4 muro 2.5 blanco:liso
+t 6.75 muro 2.5 #cba98d:liso
+t 10.1 muro 2.55 #cba98d:liso tejadillo=teja_rojiza
+t 10.85 puerta 2.1 blanco hoja=chapa portada=2.7:#b99c84:arco:teja_rojiza
+t 11.4 muro 2.7 #b99c84:liso tejadillo=teja_rojiza
+t 13.8 cochera 2.3 blanco hoja=barrotes hojas=2 arco portada=2.7:#b99c84:arco:teja_rojiza
+t 14.6 muro 2.7 #b99c84:liso tejadillo=teja_rojiza
+t 16.2 muro 2.1 #dcc09b:rugoso
+c contador 7.05 .15 1.45x.9 #d9c6ac
+c contador 9.15 .35 .7x.95 #d9c6ac
+c escalon .95 0 1.0x.18 #e3ddd2
+c rotulo 12.3 2.35 1.0x.14 #4a4f7a texto=PINADA_DEL_MAR
+h ventana 2.2 3.75 .95x1.05 f=2.2 marco=blanco
+h ventana 4.55 3.75 .95x1.05 f=2.2 marco=blanco
+o 1.0 2.98 5.7 #e6eaee rayas=#4b6078 f=.6
+k #dcb695:liso teja:teja_rojiza remate=blanco petos=#dcb695 color2=blanco donde2=franja
+n Costado de una urbanización de dúplex color melocotón, de dos pisos, con ventanas blancas recercadas, ventanas redondas y una franja blanca que recorre la fachada. Tapia alta tostada; en medio, una puerta de madera bordeada de piedra y, al final, el portal en arco de los coches con su tejadillo de teja.

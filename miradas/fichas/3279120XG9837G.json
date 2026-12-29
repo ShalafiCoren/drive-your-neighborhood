@@ -1,0 +1,110 @@
+{
+ "id": "3279120XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.9,
+ "cambio": "retocada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 1.4,
+     "que": "muro",
+     "alto": 2.5,
+     "base": {
+      "alto": 1.4,
+      "color": "#e6ccae",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#2b2c30",
+      "dibujo": "puntas"
+     }
+    },
+    {
+     "de": 1.4,
+     "a": 1.8,
+     "que": "pilar",
+     "alto": 1.5,
+     "color": "#e6ccae",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 1.8,
+     "a": 2.6,
+     "que": "puerta",
+     "alto": 2.15,
+     "color": "negro",
+     "hoja": "barrotes",
+     "adorno": true
+    },
+    {
+     "de": 2.6,
+     "a": 3.4,
+     "que": "pilar",
+     "alto": 1.5,
+     "color": "#e6ccae",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 3.4,
+     "a": 5.0,
+     "que": "muro",
+     "alto": 2.5,
+     "base": {
+      "alto": 1.4,
+      "color": "#e6ccae",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#2b2c30",
+      "dibujo": "puntas"
+     }
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.1,
+     "z": 0.2,
+     "ancho": 0.5,
+     "alto": 0.35,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     0.85,
+     3.8,
+     -4.7,
+     2.13
+    ],
+    [
+     0.9,
+     6.95,
+     5.09,
+     12.44,
+     2.04
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#efb987",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "#54595f",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Murete crema con reja negra forrada de chapa y puntas arriba; dos farolillos negros dentro del patio. La casa, naranja claro con teja gris oscura."
+}

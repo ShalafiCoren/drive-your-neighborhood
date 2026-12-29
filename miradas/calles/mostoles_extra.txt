@@ -1,0 +1,60 @@
+#h calle=Calle_Móstoles trozo=entera,_de_Islas_Cíes_al_callejón seguro=.85 de=vista_de_la_calle sentido=único,_hacia_el_oeste
+#l S 33.43,-311.5;-24.17,-273.5 0 0
+#l N -23.45,-261.42;17.55,-288.57 0 0
+#l SE 133.33,-377.5;33.43,-311.5 0 0
+#l NE 48.6,-311.0;137.56,-371.55 0 0
+#p acera lado=sur ancho=1.6 material=baldosa_tacos baldosa=.2 color=#a9aaa6
+#p bordillo ancho=.15 alto=.13 pieza=.5 color=#a6a49c
+#p aparcamiento ancho=1.95 color=#8f8e8c nota=en_línea,_el_mismo_asfalto
+#p raya_aparcar ancho=.1 trazo=.95 hueco=.95 color=#d9d7d0
+#p carril ancho=5.3 color=#8f8e8c nota=asfalto_viejo_gris_claro_con_grietas_en_red
+#p raya_amarilla ancho=.1 color=#cdb27a nota=muy_gastada,_pegada_al_bordillo
+#p bordillo ancho=.15 alto=.13 pieza=.5 color=#b5a996
+#p acera lado=norte ancho=1.7 material=baldosa_tacos baldosa=.2 color=#b7b0a4
+farola S 15.6 1.2 alto=8 nota=columna_recta_gris_con_luminaria_corta
+farola S 43.2 1.45 alto=8
+farola S 66.8 1.2 alto=8
+poste S 15.1 .15 alto=6.6 nota=de_madera,_a_la_boca_del_paso_entre_casas
+poste S 43.35 .15 alto=6.6 nota=de_madera,_a_la_boca_del_paso_entre_casas
+poste S 66.6 -.6 alto=6.6 nota=de_madera,_por_dentro_de_la_tapia_de_la_esquina
+cable S 15.1,.15,6.2;43.35,.15,6.2;66.6,-.6,6.0 color=#2b2b2b hebras=4 nota=corren_por_encima_de_las_tapias_de_la_acera_sur
+raya_aparcar S 2:63.8 d=3.7 ancho=.1 trazo=.95 hueco=.95 color=#d9d7d0
+raya_amarilla N -2.6:48 d=1.95 ancho=.1 color=#cdb27a gastado=si
+cebreado S poli 63.9,1.85;63.9,3.9;66.0,3.5;67.8,2.7;69.2,1.85 color=#d9d7d0 banda=.5 nota=isleta_pintada_en_la_esquina,_dos_barras_en_diagonal_y_el_borde_en_curva
+arqueta S 16.4 1.15 lado=.38 color=#5f4a42
+arqueta S 21.8 .35 lado=.3 color=#4c4a48
+arqueta S 44.0 1.4 lado=.38 color=#7a7a74
+arqueta S 60.8 .8 lado=.3 color=#4c4a48
+arqueta S 65.1 1.2 lado=.38 color=#6b4a3c
+arqueta S 66.4 1.25 lado=.38 color=#6b4a3c
+arqueta N -.05 .3 lado=.38 color=#7a6a5c
+baldosa S poli 13.4,0;15.0,0;15.0,1.6;13.4,1.6 color=#c3bfb6 pieza=.2 nota=paso_entre_casas:_hormigón_claro_hasta_el_fondo,_entre_tapias_blancas
+baldosa S poli 40.0,0;42.8,0;42.8,1.6;40.0,1.6 color=#c3bfb6 pieza=.2 nota=paso_entre_casas:_hormigón_claro_hasta_el_fondo
+#c ---- el trozo este (de Islas Cíes a Navalcarnero): la acera norte es la del solar, la residencia y el pinar, y mide 2 m
+farola SE 18.5 1.3 alto=8
+farola SE 46.3 1.35 alto=8
+farola SE 70.3 1.2 alto=8
+farola SE 92.8 1.35 alto=8
+farola SE 114.5 1.3 alto=8
+poste SE 38.5 .15 alto=6.6 nota=de_madera
+poste SE 68.6 .1 alto=6.6 nota=de_madera,_con_una_caja_gris_y_un_rollo_de_cable
+poste SE 101.4 .2 alto=6.6 nota=de_madera,_con_una_caja_negra_y_un_rollo_de_cable
+cable SE 38.5,.15,6.2;68.6,.1,6.2;101.4,.2,6.2;134.8,.15,6.2 color=#2b2b2b hebras=3 nota=corren_por_encima_de_las_tapias
+raya_aparcar SE 5:119 d=3.85 ancho=.1 trazo=.95 hueco=.95 color=#d9d7d0
+raya_amarilla NE 0:98 d=2.05 ancho=.1 color=#cdb27a gastado=si
+flecha_recta NE 105.0:100.0 d=4.2 ancho=.75 color=#d9d7d0 nota=apunta_al_oeste
+arqueta SE 14.0 .35 lado=.36 color=#3c3a38
+arqueta SE 19.6 .95 lado=.36 color=#3c3a38
+arqueta SE 44.9 .45 lado=.38 color=#2f2e2d
+arqueta SE 55.9 .95 lado=.3 color=#3c3a38
+arqueta SE 57.4 .9 lado=.3 color=#3c3a38
+arqueta SE 74.8 .7 lado=.36 color=#3c3a38
+arqueta SE 86.8 .7 lado=.36 color=#3c3a38
+arqueta SE 92.0 1.5 lado=.4 color=#b07a68
+arqueta NE 31.5 .8 lado=.4 color=#6d4a3c
+arqueta NE 38.1 .9 lado=.4 color=#8a7365
+baldosa SE poli 62.9,0;68.6,0;68.6,1.6;62.9,1.6 color=#c9bfb2 pieza=.2 nota=boca_de_un_callejón_ancho_de_hormigón_rosado
+baldosa SE poli 98.7,0;101.6,0;101.6,1.6;98.7,1.6 color=#c3bfb6 pieza=.2 nota=paso_entre_casas:_hormigón_claro_hasta_el_fondo
+parche SE poli .0,2.2;2.2,2.2;2.2,3.6;.0,3.6 color=#77777a nota=asfalto_muy_cuarteado,_en_escamas
+parche SE poli 99.8,2.0;101.8,2.0;101.8,3.8;99.8,3.8 color=#9d9b98
+contenedor NE 15.0 .0 alto=1.35 ancho=1.7 fondo=1.1 color=#8296b0 color_tapa=#8296b0 nota=en_el_borde_del_pinar

@@ -1,0 +1,116 @@
+{
+ "id": "3276406XG9837E",
+ "calle": "Calle Islas Tabarca",
+ "seguro": 0.75,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.99,
+     "que": "cochera",
+     "alto": 2.3,
+     "color": "#a5484e",
+     "hoja": "barrotes",
+     "forro": "#8f4a4c",
+     "arco": true,
+     "hojas": 2
+    }
+   ],
+   "verde": [
+    {
+     "que": "enredadera",
+     "x": 0.2,
+     "ancho": 3.2,
+     "z0": 1.9,
+     "z1": 2.45,
+     "fondo": 0.2,
+     "follaje": "#8a7d4e",
+     "denso": 0.5
+    },
+    {
+     "que": "canaria",
+     "mapa": [
+      186.6,
+      -543.6
+     ],
+     "x": 0,
+     "ancho": 4.0,
+     "z0": 0,
+     "z1": 4.2,
+     "follaje": "#7f7a55"
+    },
+    {
+     "que": "cardon",
+     "mapa": [
+      185.4,
+      -550.0
+     ],
+     "x": 0,
+     "ancho": 2.6,
+     "z0": 0,
+     "z1": 5.0,
+     "follaje": "#6e7f58"
+    },
+    {
+     "que": "cipres",
+     "mapa": [
+      175.7,
+      -542.5
+     ],
+     "x": 0,
+     "ancho": 4.5,
+     "z0": 0,
+     "z1": 15.5,
+     "follaje": "#4c5340"
+    },
+    {
+     "que": "cipres",
+     "mapa": [
+      177.2,
+      -556.0
+     ],
+     "x": 0,
+     "ancho": 3.5,
+     "z0": 0,
+     "z1": 14.0,
+     "follaje": "#4c5340"
+    },
+    {
+     "que": "cipres",
+     "mapa": [
+      180.0,
+      -557.0
+     ],
+     "x": 0,
+     "ancho": 3.5,
+     "z0": 0,
+     "z1": 14.5,
+     "follaje": "#4c5340"
+    }
+   ],
+   "linea": [
+    [
+     186.69,
+     -547.35
+    ],
+    [
+     188.52,
+     -544.98
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "cal",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "La cancela gemela de la de al lado: dos hojas rojas en arco, con los barrotes de abajo doblados en gancho y chapa roja detrás. La casa no se ve: la tapa un jardín viejo con cipreses de 15 m, un cactus de candelabro y una palmera de hojas caídas."
+}

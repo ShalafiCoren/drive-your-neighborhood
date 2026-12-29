@@ -1,0 +1,200 @@
+{
+ "id": "3179305XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.9,
+ "cambio": "retocada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.2,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "pina"
+    },
+    {
+     "de": 0.2,
+     "a": 2.2,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.18,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco",
+      "vertical": true
+     }
+    },
+    {
+     "de": 2.2,
+     "a": 2.6,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "pina"
+    },
+    {
+     "de": 2.6,
+     "a": 4.75,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.18,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco",
+      "vertical": true
+     }
+    },
+    {
+     "de": 4.75,
+     "a": 5.3,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 5.3,
+     "a": 6.1,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "blanco",
+     "hoja": "lamas",
+     "vertical": true
+    },
+    {
+     "de": 6.1,
+     "a": 6.6,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 6.6,
+     "a": 8.15,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.15,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco",
+      "vertical": true
+     }
+    },
+    {
+     "de": 8.15,
+     "a": 8.35,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "pina"
+    }
+   ],
+   "verde": [
+    {
+     "que": "enredadera",
+     "x": 0.1,
+     "ancho": 2.0,
+     "z0": 1.2,
+     "z1": 2.35,
+     "fondo": 0.1,
+     "follaje": "#7a8a45",
+     "denso": 0.7
+    },
+    {
+     "que": "enredadera",
+     "x": 2.5,
+     "ancho": 2.4,
+     "z0": 1.2,
+     "z1": 2.3,
+     "fondo": 0.1,
+     "follaje": "#6f8038"
+    },
+    {
+     "que": "enredadera",
+     "x": 4.9,
+     "ancho": 2.8,
+     "z0": 2.0,
+     "z1": 2.75,
+     "fondo": 0.1,
+     "follaje": "#7a7a4a",
+     "denso": 0.6
+    },
+    {
+     "que": "cardon",
+     "x": 7.5,
+     "ancho": 0.7,
+     "z0": 1.2,
+     "z1": 2.75,
+     "fondo": 0.8
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 7.35,
+     "z": 0.05,
+     "ancho": 0.7,
+     "alto": 0.48,
+     "color": "#8f959a"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.95,
+     5.8,
+     7.84,
+     2.23
+    ],
+    [
+     8.0,
+     9.3,
+     5.8,
+     7.84,
+     2.23
+    ]
+   ],
+   "linea": [
+    [
+     62.47,
+     -223.45
+    ],
+    [
+     67.2,
+     -216.57
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Murete encalado con una faja de piedra crema, empalizada blanca y una enredadera que trepa por ella y hace arco sobre la puerta; unas figuras claras sobre los pilares."
+}

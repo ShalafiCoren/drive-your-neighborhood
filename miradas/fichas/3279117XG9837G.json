@@ -1,0 +1,161 @@
+{
+ "id": "3279117XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.5,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#e4e3e6",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 0.5,
+     "a": 2.35,
+     "que": "muro",
+     "alto": 2.35,
+     "base": {
+      "alto": 1.25,
+      "color": "#e4e3e6",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "dibujo": "puntas"
+     }
+    },
+    {
+     "de": 2.35,
+     "a": 2.95,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#e4e3e6",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 2.95,
+     "a": 3.85,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 1.05,
+     "arco": true
+    },
+    {
+     "de": 3.85,
+     "a": 4.4,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#e4e3e6",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 4.4,
+     "a": 6.55,
+     "que": "muro",
+     "alto": 2.35,
+     "base": {
+      "alto": 1.25,
+      "color": "#e4e3e6",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "dibujo": "puntas"
+     }
+    },
+    {
+     "de": 6.55,
+     "a": 6.85,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#e4e3e6",
+     "acabado": "aplacado",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "limonero",
+     "x": 0.5,
+     "ancho": 2.0,
+     "z0": 1.3,
+     "z1": 3.1,
+     "fondo": 1.2,
+     "follaje": "#6f7d3c",
+     "denso": 0.7
+    },
+    {
+     "que": "limonero",
+     "x": 2.3,
+     "ancho": 2.1,
+     "z0": 1.4,
+     "z1": 3.3,
+     "fondo": 2.0,
+     "follaje": "#74843c",
+     "denso": 0.8
+    },
+    {
+     "que": "limonero",
+     "x": 4.4,
+     "ancho": 2.2,
+     "z0": 1.3,
+     "z1": 3.1,
+     "fondo": 1.5,
+     "follaje": "#6f7d3c",
+     "denso": 0.7
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     5.65,
+     4.46,
+     5.24,
+     2.115
+    ],
+    [
+     5.7,
+     7.0,
+     4.46,
+     5.24,
+     2.115
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "lados": {
+  "B": {
+   "muro": {
+    "de": 0.0,
+    "a": 1.0,
+    "que": "muro",
+    "alto": 2.35,
+    "color": "blanco",
+    "acabado": "liso"
+   }
+  }
+ },
+ "nota": "Murete forrado de azulejo grande blanco azulado, pilares cuadrados, reja negra y puerta negra con un arco de hierro fino por encima. El patio es un huerto de limoneros."
+}

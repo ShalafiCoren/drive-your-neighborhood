@@ -1,0 +1,135 @@
+{
+ "id": "3378515XG9837G",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.9,
+ "cambio": "reformada",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": -1.25,
+     "a": -0.4,
+     "que": "pilar",
+     "alto": 2.65,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": -0.4,
+     "a": 1.9,
+     "que": "cochera",
+     "alto": 2.1,
+     "color": "granate",
+     "hoja": "barrotes",
+     "forro": "#8e6058",
+     "portada": {
+      "alto": 2.9,
+      "color": "blanco",
+      "forma": "recta",
+      "tejadillo": "teja_roja"
+     },
+     "hojas": 2
+    },
+    {
+     "de": 1.9,
+     "a": 2.75,
+     "que": "pilar",
+     "alto": 2.65,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 2.75,
+     "a": 18.6,
+     "que": "muro",
+     "alto": 0.97,
+     "color": "blanco",
+     "acabado": "liso"
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": 2.7,
+     "ancho": 15.7,
+     "z0": 0.95,
+     "z1": 2.35,
+     "fondo": 0.1,
+     "recortada": true,
+     "follaje": "#45542c"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 2.2,
+     "z": 0.2,
+     "ancho": 0.33,
+     "alto": 0.2,
+     "color": "granate"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     4.0,
+     6.56,
+     -0.08,
+     2.16
+    ],
+    [
+     4.05,
+     15.35,
+     6.45,
+     14.61,
+     2.085
+    ],
+    [
+     15.4,
+     19.0,
+     6.45,
+     14.61,
+     2.085
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco",
+  "chimeneas": [
+   {
+    "x": 5.4,
+    "z1": 3.7,
+    "ancho": 0.6,
+    "color": "blanco",
+    "fondo": 7.0,
+    "forma": "torre"
+   },
+   {
+    "x": 15.2,
+    "z1": 3.7,
+    "ancho": 0.35,
+    "color": "blanco",
+    "fondo": 7.0
+   }
+  ],
+  "antenas": [
+   {
+    "x": 4.6,
+    "z1": 4.7,
+    "fondo": 8.0
+   }
+  ]
+ },
+ "nota": "Portada blanca con su tejadillo de teja roja a dos aguas y cancela granate; luego, seto de ciprés cortado a escuadra sobre murete blanco, con la esquina en curva."
+}

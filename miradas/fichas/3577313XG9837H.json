@@ -1,0 +1,204 @@
+{
+ "id": "3577313XG9837H",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 15.3,
+     "que": "muro",
+     "alto": 0.85,
+     "color": "blanco",
+     "acabado": "cal"
+    },
+    {
+     "de": 15.3,
+     "a": 16.25,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 16.25,
+     "a": 18.65,
+     "que": "cochera",
+     "alto": 1.4,
+     "color": "granate",
+     "hoja": "barrotes",
+     "forro": "#7d453c",
+     "hojas": 2
+    },
+    {
+     "de": 18.65,
+     "a": 20.0,
+     "que": "muro",
+     "alto": 1.5,
+     "color": "blanco",
+     "acabado": "cal"
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": 0.0,
+     "ancho": 15.4,
+     "z0": 0.85,
+     "z1": 2.02,
+     "fondo": 0.0,
+     "recortada": true,
+     "follaje": "#56652f"
+    },
+    {
+     "que": "araucaria",
+     "x": 2.4,
+     "ancho": 5.4,
+     "z0": 0.9,
+     "z1": 10.0,
+     "fondo": 2.5
+    },
+    {
+     "que": "arbusto",
+     "x": 7.6,
+     "ancho": 2.4,
+     "z0": 1.9,
+     "z1": 3.0,
+     "fondo": 1.5,
+     "denso": 0.6
+    },
+    {
+     "que": "washingtonia",
+     "x": 8.6,
+     "ancho": 2.8,
+     "z0": 2.0,
+     "z1": 13.0,
+     "fondo": 9.0
+    },
+    {
+     "que": "washingtonia",
+     "x": 11.6,
+     "ancho": 2.6,
+     "z0": 1.0,
+     "z1": 13.5,
+     "fondo": 1.8
+    },
+    {
+     "que": "arbusto",
+     "x": 13.4,
+     "ancho": 1.5,
+     "z0": 1.9,
+     "z1": 2.7,
+     "fondo": 1.5,
+     "denso": 0.7
+    },
+    {
+     "que": "seto",
+     "x": 17.3,
+     "ancho": 2.2,
+     "z0": 1.5,
+     "z1": 2.15,
+     "fondo": 0.6,
+     "follaje": "#4a5a2c"
+    },
+    {
+     "que": "olivo",
+     "x": 17.8,
+     "ancho": 3.7,
+     "z0": 2.1,
+     "z1": 4.9,
+     "fondo": 2.0,
+     "follaje": "#66704a"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 15.65,
+     "z": 0.3,
+     "ancho": 0.32,
+     "alto": 0.2,
+     "color": "granate"
+    },
+    {
+     "que": "contador",
+     "x": 19.0,
+     "z": 0.1,
+     "ancho": 0.75,
+     "alto": 1.05,
+     "color": "#cfc6b6"
+    }
+   ],
+   "vista": [
+    [
+     -0.5,
+     0.27,
+     11.25,
+     -4.01,
+     2.29
+    ],
+    [
+     0.28,
+     17.13,
+     11.24,
+     16.08,
+     2.29
+    ],
+    [
+     17.14,
+     20.0,
+     11.24,
+     16.08,
+     2.29
+    ]
+   ],
+   "linea": [
+    [
+     400.25,
+     -449.02
+    ],
+    [
+     416.73,
+     -459.47
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "cal",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco",
+  "chimeneas": [
+   {
+    "x": 9.0,
+    "z1": 4.45,
+    "ancho": 0.7,
+    "color": "blanco",
+    "fondo": 8.0,
+    "forma": "torre"
+   }
+  ],
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 14.7,
+    "z": 1.2,
+    "ancho": 0.45,
+    "alto": 1.35,
+    "fondo": 8.0,
+    "reja": true,
+    "marco": "blanco"
+   }
+  ]
+ },
+ "nota": "La casa mejor cuidada del tramo: murete blanco con seto de ciprés cortado a escuadra, pilar de cabeza redonda, cancela granate; una araucaria joven a la izquierda y un tronco de palmera delante de la casa."
+}

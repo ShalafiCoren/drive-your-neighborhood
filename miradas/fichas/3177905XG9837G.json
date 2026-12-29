@@ -1,0 +1,172 @@
+{
+ "id": "3177905XG9837G",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.65,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.24,
+     "a": 0.76,
+     "que": "muro",
+     "alto": 2.3,
+     "color": "#c9ad8a",
+     "acabado": "bloque",
+     "tejadillo": "#e3a084"
+    },
+    {
+     "de": 0.76,
+     "a": 3.28,
+     "que": "cochera",
+     "alto": 2.0,
+     "color": "#d6cfc2",
+     "hoja": "mixta",
+     "chapa": 0.7,
+     "portada": {
+      "alto": 2.3,
+      "color": "#c9ad8a",
+      "forma": "recta",
+      "tejadillo": "#e3a084"
+     }
+    },
+    {
+     "de": 3.28,
+     "a": 3.73,
+     "que": "muro",
+     "alto": 2.3,
+     "color": "#c9ad8a",
+     "acabado": "bloque",
+     "tejadillo": "#e3a084"
+    },
+    {
+     "de": 3.73,
+     "a": 6.38,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 0.93,
+      "color": "#c9ad8a",
+      "acabado": "bloque"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "lisa",
+      "adorno": true
+     },
+     "tejadillo": "#e3a084"
+    },
+    {
+     "de": 6.38,
+     "a": 6.83,
+     "que": "muro",
+     "alto": 2.3,
+     "color": "#c9ad8a",
+     "acabado": "bloque",
+     "tejadillo": "#e3a084"
+    },
+    {
+     "de": 6.83,
+     "a": 7.58,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "#d6cfc2",
+     "hoja": "mixta",
+     "chapa": 0.85,
+     "portada": {
+      "alto": 2.3,
+      "color": "#c9ad8a",
+      "forma": "recta",
+      "tejadillo": "#e3a084"
+     }
+    },
+    {
+     "de": 7.58,
+     "a": 7.88,
+     "que": "muro",
+     "alto": 2.3,
+     "color": "#c9ad8a",
+     "acabado": "bloque",
+     "tejadillo": "#e3a084"
+    },
+    {
+     "de": 7.88,
+     "a": 8.98,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 0.93,
+      "color": "#c9ad8a",
+      "acabado": "bloque"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "dibujo": "lisa",
+      "adorno": true
+     },
+     "tejadillo": "#e3a084"
+    },
+    {
+     "de": 8.98,
+     "a": 9.24,
+     "que": "muro",
+     "alto": 2.3,
+     "color": "#c9ad8a",
+     "acabado": "bloque",
+     "tejadillo": "#e3a084"
+    }
+   ],
+   "verde": [
+    {
+     "que": "yuca",
+     "x": -2.82,
+     "ancho": 2.3,
+     "z0": 2.6,
+     "z1": 3.6,
+     "fondo": 1.5,
+     "follaje": "#5f7440"
+    },
+    {
+     "que": "cactus",
+     "x": -0.62,
+     "ancho": 3.6,
+     "z0": 2.6,
+     "z1": 3.9,
+     "fondo": 1.5,
+     "follaje": "#7a7a3c"
+    },
+    {
+     "que": "cactus",
+     "x": 2.58,
+     "ancho": 3.1,
+     "z0": 2.6,
+     "z1": 4.0,
+     "fondo": 1.5,
+     "follaje": "#4c5a34"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.85,
+     9.36,
+     -14.68,
+     2.08
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#e3cfa6",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "#8a969e",
+   "remate": "#8a969e"
+  },
+  "petos": "#8a969e"
+ },
+ "nota": "La casa de los cactus: por encima del tejadillo de teja naranja asoma una pared de cactus candelabro de cabezas amarillentas, con yucas al lado. La tapia es de bloque beis y los huecos llevan reja blanca con volutas. El tejado de la casa es de tégola gris azulada. La mitad norte (desde 46) sale de la foto de 2014: desde la parada 004 no se alcanza."
+}

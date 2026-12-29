@@ -1,0 +1,107 @@
+{
+ "id": "3576901XG9837F",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.8,
+ "cambio": "nueva",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 12.9,
+     "que": "muro",
+     "alto": 1.6,
+     "base": {
+      "alto": 0.03,
+      "color": "gris",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#4fa58c"
+     }
+    },
+    {
+     "de": 12.9,
+     "a": 14.55,
+     "que": "muro",
+     "alto": 1.7,
+     "base": {
+      "alto": 0.42,
+      "color": "#b9a08e",
+      "acabado": "ladrillo"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#4a7f98"
+     }
+    }
+   ],
+   "vista": [
+    [
+     1.55,
+     15.55,
+     6.54,
+     19.68,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     481.91,
+     -524.73
+    ],
+    [
+     469.98,
+     -516.4
+    ]
+   ]
+  },
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 3.66,
+     "que": "muro",
+     "alto": 1.55,
+     "base": {
+      "alto": 0.03,
+      "color": "gris",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#4a7f98"
+     }
+    }
+   ]
+  },
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 23.26,
+     "que": "muro",
+     "alto": 1.55,
+     "base": {
+      "alto": 0.03,
+      "color": "gris",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#4fa58c"
+     }
+    }
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "plana"
+  }
+ },
+ "nota": "Solar de esquina junto a la rotonda, con hierba seca alta: valla de alambre tapada con malla verde y azul, rota y caída a trozos, con escombro al pie. Encima, las vallas de anuncios que se ven al llegar (van aparte, en las cosas de la calle)."
+}

@@ -1,0 +1,318 @@
+{
+ "id": "3177911XG9837E",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.9,
+ "cambio": "retocada",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.3,
+     "a": 1.06,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.1,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#3f665a"
+     }
+    },
+    {
+     "de": 1.06,
+     "a": 1.52,
+     "que": "pilar",
+     "alto": 1.27,
+     "color": "blanco",
+     "acabado": "azulejo",
+     "remate": "plano"
+    },
+    {
+     "de": 1.52,
+     "a": 3.55,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.12,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#3f665a"
+     }
+    },
+    {
+     "de": 3.55,
+     "a": 4.17,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "blanco",
+     "acabado": "azulejo"
+    },
+    {
+     "de": 4.17,
+     "a": 4.77,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "negro",
+     "hoja": "barrotes",
+     "forro": "#3f7d6a",
+     "portada": {
+      "alto": 2.12,
+      "color": "blanco",
+      "forma": "recta",
+      "tejadillo": "#8a5f50"
+     }
+    },
+    {
+     "de": 4.77,
+     "a": 5.3,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "blanco",
+     "acabado": "azulejo"
+    },
+    {
+     "de": 5.3,
+     "a": 6.45,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.12,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#3f665a"
+     }
+    },
+    {
+     "de": 6.45,
+     "a": 6.95,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.22,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#3f665a"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "limonero",
+     "x": -0.2,
+     "ancho": 4.4,
+     "z0": 1.7,
+     "z1": 3.6,
+     "fondo": 1.2,
+     "follaje": "#a3a23c",
+     "fruta": 0.3
+    },
+    {
+     "que": "limonero",
+     "x": 4.3,
+     "ancho": 1.6,
+     "z0": 2.2,
+     "z1": 3.6,
+     "fondo": 2.0,
+     "follaje": "#8f9a3c",
+     "fruta": 0.15
+    },
+    {
+     "que": "arbol",
+     "x": 5.6,
+     "ancho": 2.7,
+     "z0": 1.0,
+     "z1": 3.7,
+     "fondo": 1.2,
+     "follaje": "#565038",
+     "denso": 0.7
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 6.33,
+     "z": 0.0,
+     "ancho": 0.35,
+     "alto": 0.23,
+     "color": "#9aa0a4"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.9,
+     9.08,
+     9.99,
+     2.08
+    ]
+   ]
+  },
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 1.61,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.0,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#3f665a"
+     }
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     2.6,
+     10.22,
+     3.02,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     49.0,
+     -506.7
+    ],
+    [
+     50.55,
+     -506.25
+    ]
+   ]
+  },
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 11.3,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 1.3,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "brezo",
+      "color": "#6f655c"
+     }
+    },
+    {
+     "de": 11.3,
+     "a": 11.8,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 11.8,
+     "a": 12.6,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "gris_oscuro",
+     "hoja": "chapa",
+     "portada": {
+      "alto": 2.15,
+      "color": "blanco",
+      "forma": "recta",
+      "tejadillo": "#c08a78"
+     }
+    },
+    {
+     "de": 12.6,
+     "a": 13.1,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 13.1,
+     "a": 14.6,
+     "que": "muro",
+     "alto": 2.05,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 14.6,
+     "a": 33.75,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.05,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#3f665a"
+     }
+    }
+   ],
+   "vista": [
+    [
+     15.15,
+     33.65,
+     19.43,
+     42.87,
+     1.885
+    ],
+    [
+     33.7,
+     34.75,
+     4.25,
+     43.51,
+     1.96
+    ]
+   ],
+   "linea": [
+    [
+     20.94,
+     -487.95
+    ],
+    [
+     49.0,
+     -506.71
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#dcd3c4",
+  "acabado": "rugoso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "#b86a50"
+  },
+  "petos": "#b86a50",
+  "hastial": "#dcd3c4",
+  "parabolicas": [
+   {
+    "x": 8.6,
+    "z": 3.2,
+    "fondo": 9.0
+   }
+  ]
+ },
+ "nota": "La otra esquina: tapia de azulejo blanco con malla verde oscura por encima hasta los dos metros, y una portada blanca con su tejadillo de teja. Un limonero amarillo de fruta salta por encima de la esquina, abrazado a un poste de madera. El piñón de la casa está sin pintar, gris claro, con el canto de teja roja."
+}

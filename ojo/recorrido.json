@@ -1,0 +1,25 @@
+{
+ "nota": "No se cambia: las mismas paradas y los mismos tramos en cada versión. Qué hay de verdad en cada una, en RECORRIDO.md. Metros del juego (x este, y norte); rumbo 0 = norte, como las agujas del reloj.",
+ "paradas": [
+  {"n": "P02", "que": "la avenida entre los campos", "x": -170.1, "y": -25.1, "rumbo": 117.7, "real": "kv0043"},
+  {"n": "P03", "que": "el centro comercial", "x": -480.7, "y": 205.4, "rumbo": 52.0, "real": "kv0009"},
+  {"n": "P04", "que": "la rotonda del avión", "x": -389.6, "y": 292.4, "rumbo": 352.0, "real": "mirada"},
+  {"n": "P05", "que": "los bloques amarillos, llegando a la rotonda", "x": 460.8, "y": -501.6, "rumbo": 122.5, "real": "kv0094", "lados": ["i"]},
+  {"n": "P06", "que": "la avenida de las palmeras", "x": 484.5, "y": -541.5, "rumbo": 212.0, "real": "kv0098"},
+  {"n": "P07", "que": "los adosados ocres", "x": 367.0, "y": -728.5, "rumbo": 212.5, "real": "kv0110"},
+  {"n": "P08", "que": "la farmacia", "x": 306.5, "y": -852.5, "rumbo": 193.1, "real": "kv0119", "lados": ["d"]},
+  {"n": "P09", "que": "un cruce de la avenida grande", "x": 325.4, "y": -960.0, "rumbo": 140.5, "real": "kv0128", "lados": ["d"]},
+  {"n": "P10", "que": "la avenida grande junto a los pinos", "x": 482.7, "y": -1139.1, "rumbo": 138.4, "real": "kv0139"},
+  {"n": "P11", "que": "el borde del mapa, por el sur", "x": 555.5, "y": -1221.1, "rumbo": 138.5, "real": "kv0147"},
+  {"n": "P12", "que": "calle de casas, ancha", "x": 187.0, "y": -307.5, "rumbo": 212.4, "real": "mirada", "lados": ["i"]},
+  {"n": "P13", "que": "calle estrecha de casas bajas", "x": 88.6, "y": -341.6, "rumbo": 304.0, "real": "mirada", "lados": ["i"], "quieto": 1},
+  {"n": "P14", "que": "calle de casas con coches en batería", "x": 57.5, "y": -234.5, "rumbo": 213.5, "real": "mirada", "lados": ["i", "d"]},
+  {"n": "P15", "que": "la calle que baja al mar", "x": 1050.1, "y": -667.7, "rumbo": 143.0, "real": "mirada"},
+  {"n": "P16", "que": "la playa", "x": 1331.5, "y": -571.2, "rumbo": 67.8, "real": "mirada", "lados": ["d"], "quieto": 1}
+ ],
+ "tramos": [
+  {"n": "T1", "que": "la avenida, del principio de las casas al semáforo y la curva", "x": 53.4, "y": -166.2, "rumbo": 119.1, "destino": "la-farmacia", "s": 15},
+  {"n": "T2", "que": "la calle estrecha de casas bajas", "x": 139.0, "y": -375.0, "rumbo": 304.0, "destino": "el-pinar", "s": 14},
+  {"n": "T3", "que": "el paseo junto al mar hacia la playa", "x": 909.7, "y": -985.4, "rumbo": 26.7, "destino": "la-playa", "s": 16}
+ ]
+}

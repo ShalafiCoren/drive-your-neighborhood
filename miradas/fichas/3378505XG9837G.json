@@ -1,0 +1,177 @@
+{
+ "id": "3378505XG9837G",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.35,
+     "a": 0.25,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 0.25,
+     "a": 2.5,
+     "que": "cochera",
+     "alto": 1.87,
+     "color": "granate",
+     "hoja": "barrotes",
+     "forro": "#7a2f33",
+     "hojas": 2
+    },
+    {
+     "de": 2.5,
+     "a": 3.3,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 3.3,
+     "a": 19.8,
+     "que": "muro",
+     "alto": 0.33,
+     "color": "blanco",
+     "acabado": "cal"
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": 3.25,
+     "ancho": 16.55,
+     "z0": 0.3,
+     "z1": 2.02,
+     "fondo": 0.0,
+     "recortada": true,
+     "follaje": "#3c3f26"
+    },
+    {
+     "que": "ficus",
+     "x": 3.7,
+     "ancho": 3.2,
+     "z0": 2.0,
+     "z1": 3.25,
+     "fondo": 3.0,
+     "recortada": true,
+     "follaje": "#4c5a33"
+    },
+    {
+     "que": "arbol",
+     "x": 6.0,
+     "ancho": 4.4,
+     "z0": 2.0,
+     "z1": 4.1,
+     "fondo": 2.5,
+     "follaje": "#c0a640",
+     "denso": 0.4
+    },
+    {
+     "que": "seto",
+     "x": 13.1,
+     "ancho": 6.7,
+     "z0": 2.0,
+     "z1": 2.55,
+     "fondo": 9.0,
+     "recortada": true,
+     "follaje": "#3c3f26"
+    },
+    {
+     "que": "arbusto",
+     "x": 14.6,
+     "ancho": 4.3,
+     "z0": 2.0,
+     "z1": 3.8,
+     "fondo": 2.5,
+     "follaje": "#7a6352",
+     "denso": 0.7
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": -0.3,
+     "z": 0.05,
+     "ancho": 0.55,
+     "alto": 0.42,
+     "color": "granate"
+    },
+    {
+     "que": "contador",
+     "x": 2.85,
+     "z": 0.18,
+     "ancho": 0.36,
+     "alto": 0.22,
+     "color": "granate"
+    }
+   ],
+   "vista": [
+    [
+     -0.49,
+     4.68,
+     10.98,
+     6.63,
+     2.29
+    ],
+    [
+     4.69,
+     19.85,
+     10.98,
+     6.63,
+     2.29
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "cal",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco",
+  "chimeneas": [
+   {
+    "x": 11.75,
+    "z1": 4.45,
+    "ancho": 0.62,
+    "color": "blanco",
+    "fondo": 6.0,
+    "forma": "torre"
+   }
+  ],
+  "toldos": [
+   {
+    "x": 9.9,
+    "z": 2.45,
+    "ancho": 3.0,
+    "color": "crema",
+    "fondo": 6.0
+   }
+  ],
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 10.0,
+    "z": 1.0,
+    "ancho": 2.7,
+    "alto": 1.05,
+    "fondo": 6.5,
+    "reja": true,
+    "marco": "blanco"
+   }
+  ]
+ },
+ "nota": "Seto de ciprés muy denso, cortado a cuchillo a dos metros, sobre un zócalo blanco; cancela granate de dos hojas con chapa por detrás."
+}

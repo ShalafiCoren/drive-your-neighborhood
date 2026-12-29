@@ -1,0 +1,186 @@
+{
+ "id": "3277510XG9837G",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.9,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 3.55,
+     "que": "cochera",
+     "alto": 1.97,
+     "color": "#3f4a59",
+     "hoja": "lamas",
+     "hojas": 1
+    },
+    {
+     "de": 3.55,
+     "a": 5.65,
+     "que": "muro",
+     "alto": 2.12,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 5.65,
+     "a": 8.1,
+     "que": "puerta",
+     "alto": 2.45,
+     "color": "blanco",
+     "hoja": "chapa",
+     "portada": {
+      "alto": 2.65,
+      "color": "blanco",
+      "forma": "recta"
+     }
+    },
+    {
+     "de": 8.1,
+     "a": 8.8,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#b39a86",
+     "acabado": "piedra_irregular",
+     "remate": "plano"
+    },
+    {
+     "de": 8.8,
+     "a": 9.4,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 9.4,
+     "a": 23.4,
+     "que": "muro",
+     "alto": 2.1,
+     "base": {
+      "alto": 1.1,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#3f4a59"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "pindo",
+     "x": 3.3,
+     "ancho": 4.6,
+     "z0": 1.9,
+     "z1": 3.9,
+     "fondo": 1.5,
+     "follaje": "#8fa24a"
+    },
+    {
+     "que": "washingtonia",
+     "x": 5.2,
+     "ancho": 1.8,
+     "z0": 2.4,
+     "z1": 4.7,
+     "fondo": 14.0
+    },
+    {
+     "que": "pindo",
+     "x": 8.9,
+     "ancho": 4.3,
+     "z0": 2.1,
+     "z1": 4.7,
+     "fondo": 2.5,
+     "follaje": "#5f7040"
+    },
+    {
+     "que": "arbol",
+     "x": 12.5,
+     "ancho": 4.9,
+     "z0": 2.0,
+     "z1": 5.6,
+     "fondo": 1.2,
+     "follaje": "#a3b83f",
+     "denso": 0.7
+    },
+    {
+     "que": "arbol",
+     "x": 15.3,
+     "ancho": 3.2,
+     "z0": 2.1,
+     "z1": 5.3,
+     "fondo": 3.0,
+     "follaje": "#7f8a3c",
+     "denso": 0.7
+    },
+    {
+     "que": "pindo",
+     "x": 17.6,
+     "ancho": 1.6,
+     "z0": 2.1,
+     "z1": 2.8,
+     "fondo": 1.5,
+     "follaje": "#9aa84a"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     2.95,
+     6.14,
+     -1.06,
+     2.035
+    ],
+    [
+     3.0,
+     13.6,
+     5.9,
+     13.03,
+     2.07
+    ],
+    [
+     13.65,
+     24.35,
+     5.9,
+     13.03,
+     2.07
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 0.65,
+    "z": 2.5,
+    "ancho": 0.25,
+    "alto": 0.35,
+    "fondo": 7.0,
+    "marco": "antracita"
+   },
+   {
+    "que": "ventana",
+    "x": 1.95,
+    "z": 2.5,
+    "ancho": 0.25,
+    "alto": 0.35,
+    "fondo": 7.0,
+    "marco": "antracita"
+   }
+  ]
+ },
+ "nota": "Tapia blanca con cancela y lamas anchas azul grisáceo; entrada en hueco bajo una losa blanca volada, con un pilar de piedra irregular rojiza al lado (la «puerta» blanca de la ficha es ese hueco). Un árbol verde lima muy llamativo vuela por encima."
+}

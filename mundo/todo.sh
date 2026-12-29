@@ -1,0 +1,4 @@
+# La cadena entera, en orden: aparcamientos -> tapias y calles vestidas (barrio-miradas) -> letreros -> frentes -> suelo -> cosas -> teselas -> cielo. Cada paso rehace solo lo que ha cambiado.
+# PYTHON: el Python con requirements.txt. PLAZO_PY, si lo hay: un guion que corta cada paso a los 560 s.
+cd "$(dirname "$0")"; P=${PYTHON:-python}; K="${PLAZO_PY:+python -I $PLAZO_PY 560}"
+$K $P -I haz_aparcamiento.py | tail -1; $K $P -I ../guiones-miradas/viste.py | tail -1; $K $P -I ../guiones-miradas/viste_calles.py | tail -1; $K $P -I haz_letreros.py && $K $P -I haz_frentes.py && $K $P -I haz_suelo.py | tail -1 | cut -c1-300 && { [ -f haz_trafico.py ] && $K $P -I haz_trafico.py | tail -1; true; } && { [ -f haz_cosas.py ] && $K $P -I haz_cosas.py | tail -2; true; } && $K $P haz_teselas.py "$@" | tail -45; [ -f haz_troncos.py ] && $K $P -I haz_troncos.py | tail -1; $K $P -I haz_mar.py; $K $P -I haz_lejos.py; $K $P haz_cielo.py | tail -1; date +%H:%M:%S

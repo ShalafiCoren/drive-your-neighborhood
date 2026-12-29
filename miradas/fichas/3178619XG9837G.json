@@ -1,0 +1,165 @@
+{
+ "id": "3178619XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.92,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.35,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "#e4d8cf",
+     "acabado": "aplacado",
+     "remate": "tejadillo"
+    },
+    {
+     "de": 0.35,
+     "a": 1.8,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.05,
+      "color": "#e4d8cf",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#3f5f45"
+     },
+     "forro_hasta": 2.0,
+     "panel": {
+      "z0": 0.6,
+      "z1": 1.07,
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 1.8,
+     "a": 2.3,
+     "que": "pilar",
+     "alto": 2.65,
+     "color": "#e4d8cf",
+     "acabado": "aplacado"
+    },
+    {
+     "de": 2.3,
+     "a": 3.05,
+     "que": "puerta",
+     "alto": 2.35,
+     "color": "#cf8a50",
+     "hoja": "lamas",
+     "vertical": true,
+     "portada": {
+      "alto": 2.7,
+      "color": "#e4d8cf",
+      "forma": "arco",
+      "tejadillo": "teja_rojiza"
+     }
+    },
+    {
+     "de": 3.05,
+     "a": 3.65,
+     "que": "pilar",
+     "alto": 2.65,
+     "color": "#e4d8cf",
+     "acabado": "aplacado"
+    },
+    {
+     "de": 3.65,
+     "a": 5.9,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.05,
+      "color": "#e4d8cf",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#3f5f45"
+     },
+     "forro_hasta": 2.0,
+     "panel": {
+      "z0": 0.6,
+      "z1": 1.07,
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 5.9,
+     "a": 6.4,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "#e4d8cf",
+     "acabado": "aplacado",
+     "remate": "tejadillo"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.45,
+     "z": 0.05,
+     "ancho": 0.5,
+     "alto": 0.35,
+     "color": "#55585a"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.4,
+     5.38,
+     0.2,
+     2.14
+    ]
+   ],
+   "linea": [
+    [
+     86.09,
+     -346.31
+    ],
+    [
+     80.71,
+     -342.77
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "lados": {
+  "B": {
+   "muro": {
+    "de": 0.0,
+    "a": 1.0,
+    "que": "muro",
+    "alto": 2.1,
+    "base": {
+     "alto": 1.1,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    "encima": {
+     "que": "malla",
+     "color": "negro",
+     "forro": "#3f5f45"
+    }
+   }
+  }
+ },
+ "nota": "Mármol rosado, seto artificial verde y una puerta de tablas color naranja madera bajo un arco de ladrillo: se ve desde lejos."
+}

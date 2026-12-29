@@ -1,0 +1,212 @@
+{
+ "id": "3378516XG9837G",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.9,
+ "cambio": "retocada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -1.0,
+     "a": -0.1,
+     "que": "pilar",
+     "alto": 1.95,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": -0.1,
+     "a": 14.0,
+     "que": "muro",
+     "alto": 1.93,
+     "base": {
+      "alto": 0.5,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#46524e"
+     }
+    },
+    {
+     "de": 14.0,
+     "a": 15.25,
+     "que": "pilar",
+     "alto": 2.3,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 15.25,
+     "a": 18.0,
+     "que": "cochera",
+     "alto": 2.07,
+     "color": "#2b3c78",
+     "hoja": "barrotes",
+     "forro": "#a2704c",
+     "hojas": 2
+    },
+    {
+     "de": 18.0,
+     "a": 19.3,
+     "que": "pilar",
+     "alto": 2.3,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "pimentero",
+     "x": 4.5,
+     "ancho": 4.7,
+     "z0": 2.0,
+     "z1": 5.6,
+     "fondo": 3.0,
+     "follaje": "#9aa84e",
+     "denso": 0.6
+    },
+    {
+     "que": "pino",
+     "x": 8.7,
+     "ancho": 4.0,
+     "z0": 2.6,
+     "z1": 8.0,
+     "fondo": 7.0
+    },
+    {
+     "que": "adelfa",
+     "x": 9.8,
+     "ancho": 4.4,
+     "z0": 1.9,
+     "z1": 2.9,
+     "fondo": 1.0,
+     "flores": 0.1,
+     "follaje": "#66764a"
+    },
+    {
+     "que": "limonero",
+     "x": 3.1,
+     "ancho": 1.5,
+     "z0": 1.9,
+     "z1": 3.0,
+     "fondo": 3.0
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 18.35,
+     "z": 0.15,
+     "ancho": 0.68,
+     "alto": 0.5,
+     "color": "granate"
+    },
+    {
+     "que": "contador",
+     "x": 14.75,
+     "z": 0.25,
+     "ancho": 0.35,
+     "alto": 0.2,
+     "color": "granate"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     4.15,
+     6.34,
+     5.67,
+     2.08
+    ],
+    [
+     4.2,
+     9.45,
+     6.34,
+     5.67,
+     2.08
+    ],
+    [
+     9.5,
+     20.75,
+     6.57,
+     19.7,
+     2.13
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "cal",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco",
+  "chimeneas": [
+   {
+    "x": 0.55,
+    "z1": 3.9,
+    "ancho": 0.7,
+    "color": "blanco",
+    "fondo": 6.0,
+    "forma": "torre"
+   },
+   {
+    "x": 4.65,
+    "z1": 3.4,
+    "ancho": 0.35,
+    "color": "#cdbfa9",
+    "fondo": 8.0,
+    "forma": "torre"
+   }
+  ],
+  "toldos": [
+   {
+    "x": -0.7,
+    "z": 2.45,
+    "ancho": 3.5,
+    "color": "#7a5236",
+    "fondo": 3.0
+   }
+  ],
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 1.8,
+    "z": 1.3,
+    "ancho": 0.8,
+    "alto": 0.8,
+    "fondo": 5.0,
+    "marco": "#8a5a34"
+   },
+   {
+    "que": "ventana",
+    "x": 4.85,
+    "z": 1.2,
+    "ancho": 1.3,
+    "alto": 0.9,
+    "fondo": 7.0,
+    "marco": "negro"
+   },
+   {
+    "que": "ventana",
+    "x": 7.25,
+    "z": 1.2,
+    "ancho": 0.75,
+    "alto": 0.9,
+    "fondo": 7.0,
+    "reja": true,
+    "marco": "blanco"
+   }
+  ]
+ },
+ "nota": "Murete blanco encalado muy bajo y una tela tensada gris verdosa hasta 1,9 m; cancela azul marino forrada de caña rojiza. Detrás, un pimentero que cuelga y un pino grande. Una pérgola de madera marrón (el «toldo» marrón) en el porche."
+}

@@ -1,0 +1,141 @@
+{
+ "id": "3178613XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.88,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 3.3,
+     "que": "muro",
+     "alto": 2.25,
+     "base": {
+      "alto": 1.18,
+      "color": "#bfb0a6",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco",
+      "vertical": true
+     }
+    },
+    {
+     "de": 3.3,
+     "a": 3.4,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "negro"
+    },
+    {
+     "de": 3.4,
+     "a": 6.5,
+     "que": "cochera",
+     "alto": 2.35,
+     "color": "#55514f",
+     "hoja": "mixta",
+     "chapa": 0.55,
+     "hojas": 2,
+     "adorno": true,
+     "dibujo": "puntas"
+    },
+    {
+     "de": 6.5,
+     "a": 6.9,
+     "que": "muro",
+     "alto": 2.25,
+     "base": {
+      "alto": 1.18,
+      "color": "#bfb0a6",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "blanco",
+      "vertical": true
+     }
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.5,
+     5.79,
+     6.19,
+     2.24
+    ],
+    [
+     6.55,
+     7.9,
+     5.79,
+     6.19,
+     2.24
+    ]
+   ],
+   "linea": [
+    [
+     48.96,
+     -321.76
+    ],
+    [
+     43.2,
+     -317.95
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "huecos": [
+   {
+    "que": "puerta",
+    "x": 4.6,
+    "z": 0.1,
+    "ancho": 0.9,
+    "alto": 2.1,
+    "fondo": 6.0,
+    "marco": "blanco"
+   },
+   {
+    "que": "ventana",
+    "x": 5.4,
+    "z": 1.0,
+    "ancho": 1.0,
+    "alto": 1.0,
+    "fondo": 6.0,
+    "reja": true,
+    "marco": "negro"
+   }
+  ],
+  "color": "#ece7e2",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "lados": {
+  "B": {
+   "muro": {
+    "de": 0.0,
+    "a": 1.0,
+    "que": "muro",
+    "alto": 2.25,
+    "base": {
+     "alto": 1.25,
+     "color": "#c9b7a4",
+     "acabado": "lajas"
+    },
+    "encima": {
+     "que": "lamas",
+     "color": "blanco",
+     "vertical": true
+    }
+   }
+  }
+ },
+ "nota": "Valla blanca de tablas de pie sobre un murete gris rosado y una cancela negra ancha: se ve el patio entero, con la puerta blanca al fondo."
+}

@@ -1,0 +1,130 @@
+{
+ "id": "3178641XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.17,
+     "a": 1.89,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.07,
+      "color": "crema",
+      "acabado": "aplacado",
+      "material": "losa_lisa"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "dibujo": "doble"
+     }
+    },
+    {
+     "de": 1.89,
+     "a": 4.38,
+     "que": "cochera",
+     "alto": 2.1,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.45,
+     "hojas": 3,
+     "arco": true,
+     "adorno": true,
+     "dibujo": "doble"
+    },
+    {
+     "de": 4.38,
+     "a": 5.91,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.07,
+      "color": "crema",
+      "acabado": "aplacado",
+      "material": "losa_lisa"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "dibujo": "doble"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 0.24,
+     "ancho": 0.9,
+     "z0": 2.0,
+     "z1": 3.0,
+     "fondo": 2.0
+    },
+    {
+     "que": "naranjo",
+     "x": 4.94,
+     "ancho": 0.9,
+     "z0": 1.1,
+     "z1": 2.2,
+     "fondo": 0.8
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.06,
+     "z": 0.0,
+     "ancho": 0.4,
+     "alto": 0.28,
+     "color": "gris"
+    }
+   ],
+   "vista": [
+    [
+     0.35,
+     5.53,
+     5.97,
+     10.02
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "crema",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "crema"
+  },
+  "petos": "blanco",
+  "parabolicas": [
+   {
+    "x": 4.69,
+    "z": 3.6
+   }
+  ],
+  "antenas": [
+   {
+    "x": 1.64,
+    "z1": 3.55
+   },
+   {
+    "x": 4.69,
+    "z1": 4.2
+   }
+  ]
+ },
+ "medianeras": [
+  {
+   "con": "3178640XG9837G",
+   "alto": 1.0,
+   "color": "#7a4b47",
+   "acabado": "liso"
+  }
+ ],
+ "nota": "Losa crema lisa y cancela negra en arco de tres hojas; se ve el porche."
+}

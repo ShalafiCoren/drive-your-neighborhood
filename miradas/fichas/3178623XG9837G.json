@@ -1,0 +1,166 @@
+{
+ "id": "3178623XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.88,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.6,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 1.35,
+      "color": "#e4e4e8",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "#3e72a3"
+     }
+    },
+    {
+     "de": 0.6,
+     "a": 1.2,
+     "que": "pilar",
+     "alto": 1.4,
+     "color": "#e4e4e8",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 1.2,
+     "a": 2.05,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 0.75,
+      "color": "#e4e4e8",
+      "acabado": "aplacado"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.5,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "#3e72a3"
+      }
+     ]
+    },
+    {
+     "de": 2.05,
+     "a": 2.6,
+     "que": "pilar",
+     "alto": 1.4,
+     "color": "#e4e4e8",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 2.6,
+     "a": 3.4,
+     "que": "puerta",
+     "alto": 2.15,
+     "color": "#3e72a3",
+     "hoja": "mixta",
+     "chapa": 0.35
+    },
+    {
+     "de": 3.4,
+     "a": 3.9,
+     "que": "pilar",
+     "alto": 1.4,
+     "color": "#e4e4e8",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 3.9,
+     "a": 5.4,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 0.75,
+      "color": "#e4e4e8",
+      "acabado": "aplacado"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.5,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "#3e72a3"
+      }
+     ]
+    },
+    {
+     "de": 5.4,
+     "a": 5.9,
+     "que": "pilar",
+     "alto": 1.3,
+     "color": "#b9b2a6",
+     "acabado": "bloque",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": 0.6,
+     "ancho": 2.8,
+     "z0": 1.4,
+     "z1": 2.35,
+     "fondo": 0.3,
+     "follaje": "#55643f"
+    },
+    {
+     "que": "arbusto",
+     "x": 4.3,
+     "ancho": 1.5,
+     "z0": 1.4,
+     "z1": 3.5,
+     "fondo": 1.0,
+     "follaje": "#6a7a3a"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.0,
+     "z": 0.35,
+     "ancho": 0.6,
+     "alto": 0.95,
+     "color": "#3e72a3"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.9,
+     5.2,
+     9.19,
+     2.245
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "La de los hierros azules: verja, puerta y armario del contador, todo del mismo azul sobre azulejo blanco."
+}

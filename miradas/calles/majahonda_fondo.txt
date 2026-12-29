@@ -1,0 +1,71 @@
+#c Lo que cierra la vista de Calle Majahonda: la casa del otro lado del solar y las tres de Islas Cíes que se ven al fondo.
+calle Calle Majahonda
+
+## 3177902 .85 igual
+f A
+t .2 pilar .78 blanco:rugoso remate=plano
+t 1.45 muro .35 #8d8379:rugoso
+t 5.0 muro 1.7 base=.5:#4d463f:rugoso encima=lona:#a9aaa0
+t 7.4 muro 1.7 base=.75:blanco:rugoso encima=lona:#a9aaa0
+t 9.75 muro 1.8 base=.55:#b6ada0:rugoso encima=lona:#c4bcb4
+t 21.7 casa
+t 24.75 muro 2.4 #cfc1b8:rugoso tejadillo=#a89c86
+t 41.3 muro 2.2 #b9aba0:rugoso zocalo=.5:#8f857c:rugoso
+v cipres -.9-.35 0-5.6 f=.8
+v cipres .1-1.5 0-7.2 f=.9
+v arbusto 5.7-7.4 .5-2.0 f=1.2 follaje=#8a9a3c denso=.6
+v naranjo 7.1-9.7 1.2-4.3 f=9 follaje=#56602f
+k #d8c6bd:rugoso teja:teja_marron remate=#b8aa9a aguas=perpendicular
+h ventana 15.45 .65 1.17x1.5 f=0 reja marco=negro
+q 17.2 5.7 .5 crema f=1.8 forma=tejadillo
+a 17.9 8.5 f=2.5
+n Pared lateral rosa viejo, lisa y larga, con una sola ventana con reja y manchas negras de humedad abajo; a la izquierda, dos cipreses altos y oscuros; a la derecha, tapia con remate de teja y luego otra tapia más baja y desconchada.
+
+calle Calle Islas Cíes
+
+## 3277507 .75 igual
+f A
+t 15.9 muro .85 blanco:cal
+t 16.5 pilar 1.65 blanco:cal remate=redondo
+t 18.2 muro 1.6 blanco:cal
+t 19.85 pilar 1.5 blanco:cal remate=redondo
+t 23.3 cochera 1.35 granate hoja=barrotes hojas=2
+t 23.66 pilar 1.5 blanco:cal remate=redondo
+v seto 0-16.2 .85-1.76 f=.2 recortada follaje=#4b5236
+f B
+t .6 pilar 1.62 blanco:cal remate=redondo
+t 22.04 muro .5 blanco:cal
+v seto .55-22 .5-1.75 f=.2 recortada follaje=#4b5236
+v arbusto 1-6.4 1.7-3.6 f=2.5 follaje=#6c7a34
+v arbusto 6.4-8.4 1.7-3.3 f=3 denso=.5 follaje=#7d8b3c
+v arbol 9.3-12.8 1.7-4.8 f=4 denso=.25 follaje=#8a9a3a
+k #b09781:rugoso teja:teja_marron remate=#8a7663 petos=blanco pared_verde=.85:#6f5f50:seca
+h ventana 8.5 1.32 1.25x.98 f=7.4 reja marco=negro
+q 11.4 5.3 .65 #8a7663 f=7.4 forma=torre
+q 5.2 4.3 .35 crema f=10 forma=tubo
+a 8.2 5.5 f=9
+n Es lo que se ve al fondo de Calle Majahonda: seto de ciprés recortado a escuadra sobre un murete blanco encalado y, detrás, un piñón ancho cubierto entero de enredadera, sin hoja en invierno, con la chimenea también cubierta.
+
+## 3276415 .6 igual
+f A
+t .4 pilar 1.72 crema:liso remate=plano
+t 2.83 muro 1.68 base=.77:crema:liso encima=chapa:blanco arco
+t 3.23 pilar 1.72 crema:liso remate=plano
+t 5.66 muro 1.68 base=.77:crema:liso encima=chapa:blanco arco
+t 6.06 pilar 1.72 crema:liso remate=plano
+t 8.49 muro 1.68 base=.77:crema:liso encima=chapa:blanco arco
+t 8.89 pilar 1.72 crema:liso remate=plano
+t 11.32 muro 1.68 base=.77:crema:liso encima=chapa:blanco arco
+t 11.72 pilar 1.72 crema:liso remate=plano
+t 14.15 muro 1.68 base=.77:crema:liso encima=chapa:blanco arco
+t 14.55 pilar 1.72 crema:liso remate=plano
+t 16.98 muro 1.68 base=.77:crema:liso encima=chapa:blanco arco
+t 17.38 pilar 1.72 crema:liso remate=plano
+t 19.81 muro 1.68 base=.77:crema:liso encima=chapa:blanco arco
+t 20.4 pilar 2.05 crema:liso remate=plano
+t 22.35 cochera 1.6 granate hoja=barrotes hojas=2 arco portada=2.1:crema:arco
+t 23.0 pilar 2.05 crema:liso remate=plano
+t 23.75 muro 1.6 crema:liso
+k #ead3ae:liso teja:teja_marron remate=crema petos=crema
+q 13.2 3.1 .55 #ead3ae f=6.5 forma=torre
+n Tapia crema con pilares y paños blancos de canto curvo entre ellos, todos iguales, y al final una puerta granate bajo un arco de obra.

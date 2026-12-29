@@ -1,0 +1,200 @@
+{
+ "id": "3177910XG9837E",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.87,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.01,
+     "a": 1.12,
+     "que": "muro",
+     "alto": 0.98,
+     "color": "blanco",
+     "acabado": "azulejo"
+    },
+    {
+     "de": 1.12,
+     "a": 2.59,
+     "que": "muro",
+     "alto": 1.6,
+     "base": {
+      "alto": 0.32,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": [
+      {
+       "que": "balaustrada",
+       "alto": 0.55,
+       "color": "#d9c9b0"
+      },
+      {
+       "que": "lona",
+       "color": "#1f6a52"
+      }
+     ]
+    },
+    {
+     "de": 2.59,
+     "a": 3.09,
+     "que": "pilar",
+     "alto": 0.98,
+     "color": "blanco",
+     "acabado": "azulejo",
+     "remate": "plano"
+    },
+    {
+     "de": 3.09,
+     "a": 3.81,
+     "que": "puerta",
+     "alto": 1.3,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.25,
+     "arco": true
+    },
+    {
+     "de": 3.81,
+     "a": 4.24,
+     "que": "pilar",
+     "alto": 0.98,
+     "color": "blanco",
+     "acabado": "azulejo",
+     "remate": "plano"
+    },
+    {
+     "de": 4.24,
+     "a": 5.54,
+     "que": "muro",
+     "alto": 0.87,
+     "base": {
+      "alto": 0.32,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "balaustrada",
+      "color": "#d9c9b0"
+     }
+    },
+    {
+     "de": 5.54,
+     "a": 5.94,
+     "que": "pilar",
+     "alto": 0.98,
+     "color": "blanco",
+     "acabado": "azulejo",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbusto",
+     "x": 0.04,
+     "ancho": 1.7,
+     "z0": 0.95,
+     "z1": 2.0,
+     "fondo": 0.2,
+     "follaje": "#4f4a35",
+     "denso": 0.7
+    },
+    {
+     "que": "limonero",
+     "x": 0.64,
+     "ancho": 2.4,
+     "z0": 1.9,
+     "z1": 3.6,
+     "fondo": 1.5,
+     "follaje": "#8f9a3e"
+    },
+    {
+     "que": "enredadera",
+     "x": 2.44,
+     "ancho": 4.2,
+     "z0": 2.0,
+     "z1": 3.0,
+     "fondo": 1.5,
+     "follaje": "#8b9850",
+     "denso": 0.8
+    },
+    {
+     "que": "arbusto",
+     "x": 3.69,
+     "ancho": 2.35,
+     "z0": 0.1,
+     "z1": 2.1,
+     "fondo": 0.1,
+     "flor": "amarilla",
+     "flores": 0.07,
+     "follaje": "#6c7331"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": -0.06,
+     "z": 0.03,
+     "ancho": 0.68,
+     "alto": 0.47,
+     "color": "#a2a9b0"
+    },
+    {
+     "que": "contador",
+     "x": 0.89,
+     "z": 0.0,
+     "ancho": 0.38,
+     "alto": 0.2,
+     "color": "#3f72a8"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     4.15,
+     9.08,
+     3.02,
+     2.08
+    ],
+    [
+     4.2,
+     6.85,
+     9.08,
+     3.02,
+     2.08
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "#b9a692"
+  },
+  "petos": "blanco",
+  "antenas": [
+   {
+    "x": 3.78,
+    "z1": 3.9,
+    "fondo": 9.5
+   },
+   {
+    "x": 4.34,
+    "z1": 3.6,
+    "fondo": 9.5
+   }
+  ],
+  "parabolicas": [
+   {
+    "x": 3.74,
+    "z": 3.2,
+    "fondo": 9.0
+   }
+  ]
+ },
+ "nota": "Tapia baja de azulejo blanco con balaustres crema, medio tapada: a la izquierda matas oscuras y a la derecha un arbusto de flor amarilla que llega al suelo. La puerta negra acaba en pico, con un arco de hierro fino detrás, y las copas se juntan por encima como un techo verde."
+}

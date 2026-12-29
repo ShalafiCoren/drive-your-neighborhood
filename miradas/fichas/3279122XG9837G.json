@@ -1,0 +1,190 @@
+{
+ "id": "3279122XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "E": {
+   "tramos": [],
+   "vista": [
+    [
+     -1.0,
+     10.55,
+     6.34,
+     -7.13,
+     1.965
+    ]
+   ],
+   "linea": [
+    [
+     99.9,
+     -341.24
+    ],
+    [
+     120.6,
+     -310.78
+    ]
+   ]
+  },
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 6.8,
+     "que": "muro",
+     "alto": 2.1,
+     "color": "#e6d6c5",
+     "acabado": "aplacado"
+    },
+    {
+     "de": 6.8,
+     "a": 9.6,
+     "que": "muro",
+     "alto": 1.55,
+     "color": "#e6d6c5",
+     "acabado": "aplacado"
+    },
+    {
+     "de": 9.6,
+     "a": 11.2,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "#e6d6c5",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 11.2,
+     "a": 12.9,
+     "que": "puerta",
+     "alto": 1.75,
+     "color": "#aeb0ad",
+     "hoja": "chapa",
+     "hojas": 2
+    },
+    {
+     "de": 12.9,
+     "a": 14.9,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "#e6d6c5",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 14.9,
+     "a": 27.2,
+     "que": "muro",
+     "alto": 1.5,
+     "color": "#e6d6c5",
+     "acabado": "aplacado"
+    },
+    {
+     "de": 27.2,
+     "a": 29.0,
+     "que": "cochera",
+     "alto": 1.5,
+     "color": "#aeb0ad",
+     "hoja": "chapa"
+    },
+    {
+     "de": 29.0,
+     "a": 30.18,
+     "que": "pilar",
+     "alto": 1.5,
+     "color": "#e6d6c5",
+     "acabado": "aplacado",
+     "remate": "plano"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 23.0,
+     "z": 0.0,
+     "ancho": 1.35,
+     "alto": 1.15,
+     "color": "#c9ccca"
+    },
+    {
+     "que": "contador",
+     "x": 19.5,
+     "z": 0.15,
+     "ancho": 0.7,
+     "alto": 0.4,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     1.85,
+     3.83,
+     2.81,
+     2.17
+    ],
+    [
+     1.9,
+     10.55,
+     3.83,
+     2.81,
+     2.17
+    ],
+    [
+     10.6,
+     18.4,
+     3.62,
+     18.03,
+     2.04
+    ],
+    [
+     18.45,
+     25.25,
+     3.62,
+     18.03,
+     2.04
+    ],
+    [
+     25.3,
+     31.15,
+     3.62,
+     33.22,
+     1.975
+    ]
+   ],
+   "linea": [
+    [
+     75.41,
+     -329.45
+    ],
+    [
+     100.43,
+     -346.33
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "viviendas": [
+   {
+    "de": 0.0,
+    "a": 36.83,
+    "tipo": "residencia",
+    "frente": "E"
+   },
+   {
+    "de": 0.0,
+    "a": 26.9,
+    "tipo": "residencia_sur",
+    "frente": "A"
+   }
+  ],
+  "color": "#cdb8a6",
+  "acabado": "aplacado",
+  "cubierta": {
+   "tipo": "plana",
+   "pretil": 0.6
+  }
+ },
+ "nota": "Residencia de mayores de tres alturas, forrada de losas de piedra rosada. El remate sube en curva, como una ola, hasta una torre; a la izquierda, letras azules enormes con una ola celeste."
+}

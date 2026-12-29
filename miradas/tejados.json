@@ -1,0 +1,7103 @@
+{
+"001900100XG98G": [
+{
+"color": "#a1756f",
+"parte": 0.52,
+"teja": 0.31
+},
+{
+"color": "#a87e78",
+"parte": 0.3,
+"teja": 0.29
+},
+{
+"color": "#926b63",
+"parte": 0.07,
+"teja": 0.32
+},
+{
+"color": "#5e4037",
+"parte": 0.06,
+"teja": 0.42
+},
+{
+"color": "#79564d",
+"parte": 0.04,
+"teja": 0.36
+}
+],
+"001900200XG98G": [
+{
+"color": "#847a70",
+"parte": 0.31,
+"teja": 0.15
+},
+{
+"color": "#766b65",
+"parte": 0.22,
+"teja": 0.15
+},
+{
+"color": "#aca397",
+"parte": 0.19,
+"teja": 0.13
+},
+{
+"color": "#3c3a39",
+"parte": 0.17,
+"teja": 0.04
+},
+{
+"color": "#988f83",
+"parte": 0.11,
+"teja": 0.13
+}
+],
+"001900300XG98G": [
+{
+"color": "#7f7670",
+"parte": 0.32,
+"teja": 0.12
+},
+{
+"color": "#9e8d81",
+"parte": 0.23,
+"teja": 0.19
+},
+{
+"color": "#7b6e66",
+"parte": 0.21,
+"teja": 0.17
+},
+{
+"color": "#aa988b",
+"parte": 0.13,
+"teja": 0.18
+},
+{
+"color": "#968576",
+"parte": 0.11,
+"teja": 0.21
+}
+],
+"001900400XG98G": [
+{
+"color": "#675e5a",
+"parte": 0.3,
+"teja": 0.13
+},
+{
+"color": "#706761",
+"parte": 0.23,
+"teja": 0.13
+},
+{
+"color": "#96897d",
+"parte": 0.21,
+"teja": 0.17
+},
+{
+"color": "#908377",
+"parte": 0.2,
+"teja": 0.17
+},
+{
+"color": "#a99e94",
+"parte": 0.06,
+"teja": 0.12
+}
+],
+"001900500XG98G": [
+{
+"color": "#b6a08d",
+"parte": 0.35,
+"teja": 0.22
+},
+{
+"color": "#947d73",
+"parte": 0.33,
+"teja": 0.22
+},
+{
+"color": "#8b716a",
+"parte": 0.19,
+"teja": 0.24
+},
+{
+"color": "#725b54",
+"parte": 0.07,
+"teja": 0.26
+},
+{
+"color": "#a28d82",
+"parte": 0.07,
+"teja": 0.2
+}
+],
+"30035A01100079": [
+{
+"color": "#c4c2ba",
+"parte": 0.41,
+"teja": 0.05
+},
+{
+"color": "#ada094",
+"parte": 0.4,
+"teja": 0.14
+},
+{
+"color": "#94867a",
+"parte": 0.09,
+"teja": 0.17
+},
+{
+"color": "#74685e",
+"parte": 0.06,
+"teja": 0.19
+},
+{
+"color": "#52463d",
+"parte": 0.04,
+"teja": 0.26
+}
+],
+"3076901XG9837E": [
+{
+"color": "#928376",
+"parte": 0.4,
+"teja": 0.19
+},
+{
+"color": "#a99585",
+"parte": 0.35,
+"teja": 0.22
+},
+{
+"color": "#b2a093",
+"parte": 0.15,
+"teja": 0.17
+},
+{
+"color": "#c4b8af",
+"parte": 0.07,
+"teja": 0.1
+},
+{
+"color": "#716258",
+"parte": 0.02,
+"teja": 0.22
+}
+],
+"3076902XG9837E": [
+{
+"color": "#acaca5",
+"parte": 0.49,
+"teja": 0.04
+},
+{
+"color": "#a09a90",
+"parte": 0.29,
+"teja": 0.1
+},
+{
+"color": "#928376",
+"parte": 0.12,
+"teja": 0.19
+},
+{
+"color": "#c0beb8",
+"parte": 0.06,
+"teja": 0.04
+},
+{
+"color": "#43413c",
+"parte": 0.05,
+"teja": 0.1
+}
+],
+"3076903XG9837E": [
+{
+"color": "#8d8075",
+"parte": 0.45,
+"teja": 0.17
+},
+{
+"color": "#ac9a89",
+"parte": 0.28,
+"teja": 0.21
+},
+{
+"color": "#80776e",
+"parte": 0.2,
+"teja": 0.14
+},
+{
+"color": "#b7aa9c",
+"parte": 0.05,
+"teja": 0.14
+},
+{
+"color": "#d1d0c9",
+"parte": 0.02,
+"teja": 0.04
+}
+],
+"3176301XG9837E": [
+{
+"color": "#958577",
+"parte": 0.29,
+"teja": 0.21
+},
+{
+"color": "#aa9785",
+"parte": 0.27,
+"teja": 0.22
+},
+{
+"color": "#8f7e70",
+"parte": 0.21,
+"teja": 0.22
+},
+{
+"color": "#a08f7e",
+"parte": 0.16,
+"teja": 0.22
+},
+{
+"color": "#827467",
+"parte": 0.08,
+"teja": 0.21
+}
+],
+"3176302XG9837E": [
+{
+"color": "#a8a9a2",
+"parte": 0.33,
+"teja": 0.03
+},
+{
+"color": "#908172",
+"parte": 0.23,
+"teja": 0.21
+},
+{
+"color": "#a89684",
+"parte": 0.21,
+"teja": 0.22
+},
+{
+"color": "#93887d",
+"parte": 0.16,
+"teja": 0.15
+},
+{
+"color": "#81786d",
+"parte": 0.07,
+"teja": 0.16
+}
+],
+"3177902XG9837G": [
+{
+"color": "#ad9a84",
+"parte": 0.37,
+"teja": 0.23
+},
+{
+"color": "#938272",
+"parte": 0.33,
+"teja": 0.22
+},
+{
+"color": "#9e8d7d",
+"parte": 0.2,
+"teja": 0.21
+},
+{
+"color": "#b5a595",
+"parte": 0.07,
+"teja": 0.18
+},
+{
+"color": "#c7b8aa",
+"parte": 0.03,
+"teja": 0.14
+}
+],
+"3177903XG9837G": [
+{
+"color": "#ac9884",
+"parte": 0.32,
+"teja": 0.23
+},
+{
+"color": "#937c6d",
+"parte": 0.28,
+"teja": 0.26
+},
+{
+"color": "#ceccc7",
+"parte": 0.23,
+"teja": 0.03
+},
+{
+"color": "#806e5f",
+"parte": 0.09,
+"teja": 0.26
+},
+{
+"color": "#b7a392",
+"parte": 0.08,
+"teja": 0.2
+}
+],
+"3177904XG9837G": [
+{
+"color": "#948171",
+"parte": 0.34,
+"teja": 0.24
+},
+{
+"color": "#ac9684",
+"parte": 0.29,
+"teja": 0.23
+},
+{
+"color": "#a58f7f",
+"parte": 0.19,
+"teja": 0.23
+},
+{
+"color": "#8a7668",
+"parte": 0.13,
+"teja": 0.25
+},
+{
+"color": "#b8a494",
+"parte": 0.04,
+"teja": 0.19
+}
+],
+"3177905XG9837G": [
+{
+"color": "#927f70",
+"parte": 0.41,
+"teja": 0.23
+},
+{
+"color": "#ab9986",
+"parte": 0.25,
+"teja": 0.22
+},
+{
+"color": "#a59180",
+"parte": 0.18,
+"teja": 0.23
+},
+{
+"color": "#887567",
+"parte": 0.11,
+"teja": 0.24
+},
+{
+"color": "#b9a999",
+"parte": 0.04,
+"teja": 0.17
+}
+],
+"3177906XG9837E": [
+{
+"color": "#b6927f",
+"parte": 0.39,
+"teja": 0.3
+},
+{
+"color": "#ae8875",
+"parte": 0.35,
+"teja": 0.32
+},
+{
+"color": "#be9b87",
+"parte": 0.22,
+"teja": 0.29
+},
+{
+"color": "#cfc3bb",
+"parte": 0.03,
+"teja": 0.09
+},
+{
+"color": "#c3b2a6",
+"parte": 0.02,
+"teja": 0.15
+}
+],
+"3177907XG9837E": [
+{
+"color": "#aa887a",
+"parte": 0.45,
+"teja": 0.28
+},
+{
+"color": "#9e786a",
+"parte": 0.26,
+"teja": 0.33
+},
+{
+"color": "#796861",
+"parte": 0.13,
+"teja": 0.19
+},
+{
+"color": "#bc998a",
+"parte": 0.13,
+"teja": 0.27
+},
+{
+"color": "#dad0c5",
+"parte": 0.03,
+"teja": 0.09
+}
+],
+"3177908XG9837E": [
+{
+"color": "#978374",
+"parte": 0.33,
+"teja": 0.23
+},
+{
+"color": "#ad9885",
+"parte": 0.25,
+"teja": 0.23
+},
+{
+"color": "#a6917e",
+"parte": 0.24,
+"teja": 0.24
+},
+{
+"color": "#917b6b",
+"parte": 0.18,
+"teja": 0.26
+},
+{
+"color": "#c2ac99",
+"parte": 0.01,
+"teja": 0.21
+}
+],
+"3177909XG9837E": [
+{
+"color": "#928172",
+"parte": 0.32,
+"teja": 0.22
+},
+{
+"color": "#a58f7e",
+"parte": 0.32,
+"teja": 0.24
+},
+{
+"color": "#b19988",
+"parte": 0.26,
+"teja": 0.23
+},
+{
+"color": "#bba698",
+"parte": 0.07,
+"teja": 0.19
+},
+{
+"color": "#554943",
+"parte": 0.03,
+"teja": 0.22
+}
+],
+"3177910XG9837E": [
+{
+"color": "#8e7d6e",
+"parte": 0.41,
+"teja": 0.23
+},
+{
+"color": "#aa9785",
+"parte": 0.23,
+"teja": 0.22
+},
+{
+"color": "#a38f7b",
+"parte": 0.21,
+"teja": 0.24
+},
+{
+"color": "#53443d",
+"parte": 0.08,
+"teja": 0.27
+},
+{
+"color": "#7f6e60",
+"parte": 0.06,
+"teja": 0.25
+}
+],
+"3177911XG9837E": [
+{
+"color": "#a49080",
+"parte": 0.34,
+"teja": 0.22
+},
+{
+"color": "#8d7a6b",
+"parte": 0.32,
+"teja": 0.25
+},
+{
+"color": "#daddd9",
+"parte": 0.2,
+"teja": 0.01
+},
+{
+"color": "#d1d0c8",
+"parte": 0.1,
+"teja": 0.04
+},
+{
+"color": "#b7b3a9",
+"parte": 0.04,
+"teja": 0.08
+}
+],
+"3178601XG9837G": [
+{
+"color": "#98877b",
+"parte": 0.39,
+"teja": 0.19
+},
+{
+"color": "#a29082",
+"parte": 0.34,
+"teja": 0.2
+},
+{
+"color": "#9e9993",
+"parte": 0.21,
+"teja": 0.07
+},
+{
+"color": "#c3b4a9",
+"parte": 0.04,
+"teja": 0.13
+},
+{
+"color": "#736a5d",
+"parte": 0.01,
+"teja": 0.19
+}
+],
+"3178602XG9837G": [
+{
+"color": "#978578",
+"parte": 0.35,
+"teja": 0.2
+},
+{
+"color": "#9d8a7c",
+"parte": 0.28,
+"teja": 0.21
+},
+{
+"color": "#a18e80",
+"parte": 0.2,
+"teja": 0.21
+},
+{
+"color": "#928174",
+"parte": 0.17,
+"teja": 0.2
+},
+{
+"color": "#ae9c92",
+"parte": 0.01,
+"teja": 0.16
+}
+],
+"3178603XG9837G": [
+{
+"color": "#9f8d7f",
+"parte": 0.41,
+"teja": 0.21
+},
+{
+"color": "#998679",
+"parte": 0.37,
+"teja": 0.21
+},
+{
+"color": "#a89687",
+"parte": 0.16,
+"teja": 0.19
+},
+{
+"color": "#b8ada1",
+"parte": 0.04,
+"teja": 0.13
+},
+{
+"color": "#4d3e38",
+"parte": 0.01,
+"teja": 0.26
+}
+],
+"3178604XG9837G": [
+{
+"color": "#978577",
+"parte": 0.49,
+"teja": 0.21
+},
+{
+"color": "#a08e7f",
+"parte": 0.3,
+"teja": 0.21
+},
+{
+"color": "#d7d6cf",
+"parte": 0.14,
+"teja": 0.04
+},
+{
+"color": "#645850",
+"parte": 0.05,
+"teja": 0.2
+},
+{
+"color": "#bab2a7",
+"parte": 0.02,
+"teja": 0.1
+}
+],
+"3178605XG9837G": [
+{
+"color": "#a08e7f",
+"parte": 0.39,
+"teja": 0.21
+},
+{
+"color": "#a89685",
+"parte": 0.31,
+"teja": 0.21
+},
+{
+"color": "#978477",
+"parte": 0.27,
+"teja": 0.21
+},
+{
+"color": "#624d40",
+"parte": 0.02,
+"teja": 0.35
+},
+{
+"color": "#cbb9ac",
+"parte": 0.02,
+"teja": 0.15
+}
+],
+"3178606XG9837G": [
+{
+"color": "#988577",
+"parte": 0.28,
+"teja": 0.22
+},
+{
+"color": "#9d8a7c",
+"parte": 0.25,
+"teja": 0.21
+},
+{
+"color": "#a49280",
+"parte": 0.22,
+"teja": 0.22
+},
+{
+"color": "#a99685",
+"parte": 0.16,
+"teja": 0.22
+},
+{
+"color": "#928072",
+"parte": 0.09,
+"teja": 0.22
+}
+],
+"3178607XG9837G": [
+{
+"color": "#9c897c",
+"parte": 0.3,
+"teja": 0.21
+},
+{
+"color": "#968376",
+"parte": 0.27,
+"teja": 0.21
+},
+{
+"color": "#a38f81",
+"parte": 0.24,
+"teja": 0.21
+},
+{
+"color": "#a99686",
+"parte": 0.15,
+"teja": 0.21
+},
+{
+"color": "#b3a093",
+"parte": 0.04,
+"teja": 0.18
+}
+],
+"3178608XG9837G": [
+{
+"color": "#9f8d7e",
+"parte": 0.52,
+"teja": 0.21
+},
+{
+"color": "#998679",
+"parte": 0.35,
+"teja": 0.21
+},
+{
+"color": "#a99687",
+"parte": 0.1,
+"teja": 0.2
+},
+{
+"color": "#897366",
+"parte": 0.02,
+"teja": 0.25
+},
+{
+"color": "#bca89a",
+"parte": 0.01,
+"teja": 0.18
+}
+],
+"3178609XG9837G": [
+{
+"color": "#b89485",
+"parte": 0.39,
+"teja": 0.28
+},
+{
+"color": "#b69180",
+"parte": 0.3,
+"teja": 0.3
+},
+{
+"color": "#b8968b",
+"parte": 0.18,
+"teja": 0.24
+},
+{
+"color": "#b28d7c",
+"parte": 0.12,
+"teja": 0.31
+},
+{
+"color": "#a78170",
+"parte": 0.01,
+"teja": 0.33
+}
+],
+"3178610XG9837G": [
+{
+"color": "#b99382",
+"parte": 0.42,
+"teja": 0.3
+},
+{
+"color": "#b69180",
+"parte": 0.34,
+"teja": 0.3
+},
+{
+"color": "#ba9587",
+"parte": 0.12,
+"teja": 0.27
+},
+{
+"color": "#b28e7c",
+"parte": 0.12,
+"teja": 0.31
+},
+{
+"color": "#aa8573",
+"parte": 0.01,
+"teja": 0.32
+}
+],
+"3178611XG9837G": [
+{
+"color": "#a38f80",
+"parte": 0.44,
+"teja": 0.21
+},
+{
+"color": "#a08b7c",
+"parte": 0.39,
+"teja": 0.22
+},
+{
+"color": "#ac9585",
+"parte": 0.09,
+"teja": 0.23
+},
+{
+"color": "#998373",
+"parte": 0.07,
+"teja": 0.25
+},
+{
+"color": "#bfab9c",
+"parte": 0.01,
+"teja": 0.18
+}
+],
+"3178612XG9837G": [
+{
+"color": "#a08d7e",
+"parte": 0.37,
+"teja": 0.21
+},
+{
+"color": "#9c897a",
+"parte": 0.28,
+"teja": 0.22
+},
+{
+"color": "#978475",
+"parte": 0.16,
+"teja": 0.22
+},
+{
+"color": "#a69384",
+"parte": 0.13,
+"teja": 0.2
+},
+{
+"color": "#907d6e",
+"parte": 0.05,
+"teja": 0.23
+}
+],
+"3178613XG9837G": [
+{
+"color": "#9c897c",
+"parte": 0.58,
+"teja": 0.21
+},
+{
+"color": "#a59284",
+"parte": 0.32,
+"teja": 0.2
+},
+{
+"color": "#e6e2dd",
+"parte": 0.05,
+"teja": 0.04
+},
+{
+"color": "#bcaea3",
+"parte": 0.04,
+"teja": 0.13
+},
+{
+"color": "#665a50",
+"parte": 0.02,
+"teja": 0.21
+}
+],
+"3178614XG9837G": [
+{
+"color": "#957e74",
+"parte": 0.37,
+"teja": 0.22
+},
+{
+"color": "#8a756b",
+"parte": 0.29,
+"teja": 0.23
+},
+{
+"color": "#574947",
+"parte": 0.14,
+"teja": 0.19
+},
+{
+"color": "#a6938b",
+"parte": 0.11,
+"teja": 0.17
+},
+{
+"color": "#d9d5d0",
+"parte": 0.08,
+"teja": 0.04
+}
+],
+"3178615XG9837G": [
+{
+"color": "#997e71",
+"parte": 0.37,
+"teja": 0.26
+},
+{
+"color": "#92796d",
+"parte": 0.35,
+"teja": 0.25
+},
+{
+"color": "#9f8678",
+"parte": 0.22,
+"teja": 0.25
+},
+{
+"color": "#b0998e",
+"parte": 0.04,
+"teja": 0.19
+},
+{
+"color": "#ccb6ac",
+"parte": 0.01,
+"teja": 0.16
+}
+],
+"3178616XG9837G": [
+{
+"color": "#997e72",
+"parte": 0.43,
+"teja": 0.25
+},
+{
+"color": "#92796d",
+"parte": 0.31,
+"teja": 0.25
+},
+{
+"color": "#a2867a",
+"parte": 0.12,
+"teja": 0.25
+},
+{
+"color": "#8b7266",
+"parte": 0.09,
+"teja": 0.26
+},
+{
+"color": "#81655a",
+"parte": 0.05,
+"teja": 0.3
+}
+],
+"3178617XG9837G": [
+{
+"color": "#927a6f",
+"parte": 0.42,
+"teja": 0.24
+},
+{
+"color": "#9a8075",
+"parte": 0.29,
+"teja": 0.24
+},
+{
+"color": "#867268",
+"parte": 0.16,
+"teja": 0.22
+},
+{
+"color": "#ab9487",
+"parte": 0.07,
+"teja": 0.21
+},
+{
+"color": "#c5aea1",
+"parte": 0.06,
+"teja": 0.18
+}
+],
+"3178618XG9837G": [
+{
+"color": "#937b6e",
+"parte": 0.45,
+"teja": 0.25
+},
+{
+"color": "#9c8375",
+"parte": 0.39,
+"teja": 0.25
+},
+{
+"color": "#867263",
+"parte": 0.11,
+"teja": 0.26
+},
+{
+"color": "#b1998c",
+"parte": 0.05,
+"teja": 0.21
+},
+{
+"color": "#624b40",
+"parte": 0.01,
+"teja": 0.35
+}
+],
+"3178619XG9837G": [
+{
+"color": "#9d877a",
+"parte": 0.47,
+"teja": 0.22
+},
+{
+"color": "#968073",
+"parte": 0.25,
+"teja": 0.23
+},
+{
+"color": "#a48d80",
+"parte": 0.19,
+"teja": 0.22
+},
+{
+"color": "#8d7469",
+"parte": 0.08,
+"teja": 0.26
+},
+{
+"color": "#b19a8c",
+"parte": 0.02,
+"teja": 0.21
+}
+],
+"3178620XG9837G": [
+{
+"color": "#9c887a",
+"parte": 0.49,
+"teja": 0.22
+},
+{
+"color": "#a08c7e",
+"parte": 0.3,
+"teja": 0.21
+},
+{
+"color": "#978273",
+"parte": 0.15,
+"teja": 0.24
+},
+{
+"color": "#8f786a",
+"parte": 0.04,
+"teja": 0.26
+},
+{
+"color": "#7f685a",
+"parte": 0.02,
+"teja": 0.29
+}
+],
+"3178621XG9837G": [
+{
+"color": "#9d8a7b",
+"parte": 0.48,
+"teja": 0.21
+},
+{
+"color": "#988575",
+"parte": 0.36,
+"teja": 0.23
+},
+{
+"color": "#a59283",
+"parte": 0.08,
+"teja": 0.21
+},
+{
+"color": "#af9b8c",
+"parte": 0.06,
+"teja": 0.2
+},
+{
+"color": "#bdab9d",
+"parte": 0.02,
+"teja": 0.17
+}
+],
+"3178622XG9837G": [
+{
+"color": "#9b8879",
+"parte": 0.55,
+"teja": 0.22
+},
+{
+"color": "#938172",
+"parte": 0.26,
+"teja": 0.22
+},
+{
+"color": "#a99589",
+"parte": 0.1,
+"teja": 0.19
+},
+{
+"color": "#c3b2a8",
+"parte": 0.06,
+"teja": 0.14
+},
+{
+"color": "#d8ccc3",
+"parte": 0.03,
+"teja": 0.1
+}
+],
+"3178623XG9837G": [
+{
+"color": "#9b897a",
+"parte": 0.51,
+"teja": 0.22
+},
+{
+"color": "#968374",
+"parte": 0.29,
+"teja": 0.23
+},
+{
+"color": "#a29182",
+"parte": 0.16,
+"teja": 0.2
+},
+{
+"color": "#b7a496",
+"parte": 0.03,
+"teja": 0.18
+},
+{
+"color": "#7d685a",
+"parte": 0.01,
+"teja": 0.28
+}
+],
+"3178624XG9837G": [
+{
+"color": "#958476",
+"parte": 0.51,
+"teja": 0.21
+},
+{
+"color": "#a08f80",
+"parte": 0.28,
+"teja": 0.2
+},
+{
+"color": "#b5aca3",
+"parte": 0.13,
+"teja": 0.1
+},
+{
+"color": "#423833",
+"parte": 0.06,
+"teja": 0.22
+},
+{
+"color": "#ded3c8",
+"parte": 0.02,
+"teja": 0.1
+}
+],
+"3178625XG9837G": [
+{
+"color": "#9a8a7b",
+"parte": 0.46,
+"teja": 0.2
+},
+{
+"color": "#938476",
+"parte": 0.22,
+"teja": 0.2
+},
+{
+"color": "#a29080",
+"parte": 0.22,
+"teja": 0.21
+},
+{
+"color": "#b0a091",
+"parte": 0.06,
+"teja": 0.18
+},
+{
+"color": "#c3b3a3",
+"parte": 0.04,
+"teja": 0.16
+}
+],
+"3178626XG9837G": [
+{
+"color": "#9c897b",
+"parte": 0.5,
+"teja": 0.21
+},
+{
+"color": "#958475",
+"parte": 0.27,
+"teja": 0.21
+},
+{
+"color": "#a18f80",
+"parte": 0.2,
+"teja": 0.2
+},
+{
+"color": "#aea195",
+"parte": 0.02,
+"teja": 0.14
+},
+{
+"color": "#6a6054",
+"parte": 0.0,
+"teja": 0.21
+}
+],
+"3178627XG9837G": [
+{
+"color": "#9a8777",
+"parte": 0.56,
+"teja": 0.22
+},
+{
+"color": "#9f8d7c",
+"parte": 0.22,
+"teja": 0.22
+},
+{
+"color": "#948271",
+"parte": 0.12,
+"teja": 0.24
+},
+{
+"color": "#a89686",
+"parte": 0.08,
+"teja": 0.2
+},
+{
+"color": "#b8a697",
+"parte": 0.03,
+"teja": 0.18
+}
+],
+"3178628XG9837G": [
+{
+"color": "#9b8879",
+"parte": 0.46,
+"teja": 0.22
+},
+{
+"color": "#a2907d",
+"parte": 0.29,
+"teja": 0.23
+},
+{
+"color": "#928172",
+"parte": 0.17,
+"teja": 0.22
+},
+{
+"color": "#aba291",
+"parte": 0.05,
+"teja": 0.15
+},
+{
+"color": "#bbb3a6",
+"parte": 0.03,
+"teja": 0.11
+}
+],
+"3178629XG9837G": [
+{
+"color": "#9c8a7a",
+"parte": 0.7,
+"teja": 0.22
+},
+{
+"color": "#8e7e71",
+"parte": 0.13,
+"teja": 0.2
+},
+{
+"color": "#a89a8d",
+"parte": 0.07,
+"teja": 0.16
+},
+{
+"color": "#beb2a6",
+"parte": 0.06,
+"teja": 0.13
+},
+{
+"color": "#dbcfc2",
+"parte": 0.03,
+"teja": 0.11
+}
+],
+"3178630XG9837G": [
+{
+"color": "#9f8b7c",
+"parte": 0.4,
+"teja": 0.22
+},
+{
+"color": "#a4907d",
+"parte": 0.32,
+"teja": 0.24
+},
+{
+"color": "#968474",
+"parte": 0.16,
+"teja": 0.23
+},
+{
+"color": "#ab9786",
+"parte": 0.1,
+"teja": 0.21
+},
+{
+"color": "#baa799",
+"parte": 0.02,
+"teja": 0.17
+}
+],
+"3178631XG9837G": [
+{
+"color": "#988577",
+"parte": 0.45,
+"teja": 0.22
+},
+{
+"color": "#9f8c7d",
+"parte": 0.41,
+"teja": 0.21
+},
+{
+"color": "#a99789",
+"parte": 0.08,
+"teja": 0.19
+},
+{
+"color": "#87796f",
+"parte": 0.05,
+"teja": 0.18
+},
+{
+"color": "#b9b1aa",
+"parte": 0.01,
+"teja": 0.08
+}
+],
+"3178632XG9837G": [
+{
+"color": "#9f8c7c",
+"parte": 0.46,
+"teja": 0.22
+},
+{
+"color": "#9a8878",
+"parte": 0.31,
+"teja": 0.22
+},
+{
+"color": "#a59382",
+"parte": 0.16,
+"teja": 0.22
+},
+{
+"color": "#917f70",
+"parte": 0.06,
+"teja": 0.23
+},
+{
+"color": "#bdaa98",
+"parte": 0.01,
+"teja": 0.19
+}
+],
+"3178633XG9837G": [
+{
+"color": "#9e8e80",
+"parte": 0.45,
+"teja": 0.19
+},
+{
+"color": "#938577",
+"parte": 0.4,
+"teja": 0.19
+},
+{
+"color": "#7d7064",
+"parte": 0.08,
+"teja": 0.2
+},
+{
+"color": "#b8aca4",
+"parte": 0.05,
+"teja": 0.11
+},
+{
+"color": "#594d44",
+"parte": 0.02,
+"teja": 0.24
+}
+],
+"3178634XG9837G": [
+{
+"color": "#b5a99c",
+"parte": 0.47,
+"teja": 0.14
+},
+{
+"color": "#c4b9ae",
+"parte": 0.28,
+"teja": 0.11
+},
+{
+"color": "#9a8d82",
+"parte": 0.1,
+"teja": 0.16
+},
+{
+"color": "#43362c",
+"parte": 0.08,
+"teja": 0.34
+},
+{
+"color": "#74675c",
+"parte": 0.07,
+"teja": 0.21
+}
+],
+"3178635XG9837G": [
+{
+"color": "#9c8a79",
+"parte": 0.43,
+"teja": 0.23
+},
+{
+"color": "#a28f7e",
+"parte": 0.28,
+"teja": 0.22
+},
+{
+"color": "#958272",
+"parte": 0.22,
+"teja": 0.24
+},
+{
+"color": "#ac998a",
+"parte": 0.05,
+"teja": 0.2
+},
+{
+"color": "#c4b3a4",
+"parte": 0.01,
+"teja": 0.16
+}
+],
+"3178636XG9837G": [
+{
+"color": "#998576",
+"parte": 0.38,
+"teja": 0.23
+},
+{
+"color": "#9e8a7b",
+"parte": 0.33,
+"teja": 0.22
+},
+{
+"color": "#958070",
+"parte": 0.17,
+"teja": 0.24
+},
+{
+"color": "#a69281",
+"parte": 0.08,
+"teja": 0.22
+},
+{
+"color": "#b5a191",
+"parte": 0.04,
+"teja": 0.2
+}
+],
+"3178637XG9837G": [
+{
+"color": "#9d8878",
+"parte": 0.31,
+"teja": 0.23
+},
+{
+"color": "#998575",
+"parte": 0.24,
+"teja": 0.24
+},
+{
+"color": "#968170",
+"parte": 0.22,
+"teja": 0.25
+},
+{
+"color": "#a18d7d",
+"parte": 0.14,
+"teja": 0.23
+},
+{
+"color": "#907b6a",
+"parte": 0.08,
+"teja": 0.26
+}
+],
+"3178638XG9837G": [
+{
+"color": "#9d8b7c",
+"parte": 0.34,
+"teja": 0.21
+},
+{
+"color": "#998778",
+"parte": 0.26,
+"teja": 0.22
+},
+{
+"color": "#948274",
+"parte": 0.23,
+"teja": 0.22
+},
+{
+"color": "#a19082",
+"parte": 0.1,
+"teja": 0.19
+},
+{
+"color": "#8d7b6d",
+"parte": 0.07,
+"teja": 0.22
+}
+],
+"3178639XG9837G": [
+{
+"color": "#8b766b",
+"parte": 0.48,
+"teja": 0.23
+},
+{
+"color": "#948075",
+"parte": 0.2,
+"teja": 0.21
+},
+{
+"color": "#534d4e",
+"parte": 0.13,
+"teja": 0.06
+},
+{
+"color": "#645f5f",
+"parte": 0.12,
+"teja": 0.05
+},
+{
+"color": "#a6958b",
+"parte": 0.06,
+"teja": 0.16
+}
+],
+"3178640XG9837G": [
+{
+"color": "#977d70",
+"parte": 0.43,
+"teja": 0.26
+},
+{
+"color": "#91796c",
+"parte": 0.3,
+"teja": 0.25
+},
+{
+"color": "#8b7367",
+"parte": 0.12,
+"teja": 0.26
+},
+{
+"color": "#9f877b",
+"parte": 0.1,
+"teja": 0.23
+},
+{
+"color": "#aa9185",
+"parte": 0.04,
+"teja": 0.22
+}
+],
+"3178641XG9837G": [
+{
+"color": "#93796c",
+"parte": 0.5,
+"teja": 0.27
+},
+{
+"color": "#867165",
+"parte": 0.3,
+"teja": 0.25
+},
+{
+"color": "#9c8275",
+"parte": 0.15,
+"teja": 0.25
+},
+{
+"color": "#b7a69a",
+"parte": 0.03,
+"teja": 0.16
+},
+{
+"color": "#483937",
+"parte": 0.02,
+"teja": 0.23
+}
+],
+"3178642XG9837G": [
+{
+"color": "#90786b",
+"parte": 0.6,
+"teja": 0.26
+},
+{
+"color": "#9c8377",
+"parte": 0.27,
+"teja": 0.24
+},
+{
+"color": "#75655a",
+"parte": 0.05,
+"teja": 0.23
+},
+{
+"color": "#e7e5de",
+"parte": 0.04,
+"teja": 0.04
+},
+{
+"color": "#bfb0a5",
+"parte": 0.04,
+"teja": 0.14
+}
+],
+"3178643XG9837G": [
+{
+"color": "#91776c",
+"parte": 0.54,
+"teja": 0.26
+},
+{
+"color": "#987e73",
+"parte": 0.18,
+"teja": 0.25
+},
+{
+"color": "#897265",
+"parte": 0.17,
+"teja": 0.26
+},
+{
+"color": "#a38b80",
+"parte": 0.08,
+"teja": 0.21
+},
+{
+"color": "#b5a399",
+"parte": 0.03,
+"teja": 0.16
+}
+],
+"3178644XG9837G": [
+{
+"color": "#988576",
+"parte": 0.52,
+"teja": 0.23
+},
+{
+"color": "#a08d7d",
+"parte": 0.35,
+"teja": 0.22
+},
+{
+"color": "#b1a193",
+"parte": 0.08,
+"teja": 0.17
+},
+{
+"color": "#827264",
+"parte": 0.03,
+"teja": 0.23
+},
+{
+"color": "#cec1b5",
+"parte": 0.02,
+"teja": 0.12
+}
+],
+"3178645XG9837G": [
+{
+"color": "#9c8778",
+"parte": 0.32,
+"teja": 0.23
+},
+{
+"color": "#998473",
+"parte": 0.25,
+"teja": 0.24
+},
+{
+"color": "#a58d7c",
+"parte": 0.21,
+"teja": 0.25
+},
+{
+"color": "#a38775",
+"parte": 0.21,
+"teja": 0.28
+},
+{
+"color": "#b09887",
+"parte": 0.01,
+"teja": 0.24
+}
+],
+"3178646XG9837G": [
+{
+"color": "#b18c78",
+"parte": 0.42,
+"teja": 0.32
+},
+{
+"color": "#b6917c",
+"parte": 0.42,
+"teja": 0.32
+},
+{
+"color": "#ab8571",
+"parte": 0.08,
+"teja": 0.34
+},
+{
+"color": "#be9985",
+"parte": 0.06,
+"teja": 0.3
+},
+{
+"color": "#997360",
+"parte": 0.02,
+"teja": 0.37
+}
+],
+"3178647XG9837G": [
+{
+"color": "#b28d79",
+"parte": 0.29,
+"teja": 0.32
+},
+{
+"color": "#b5907d",
+"parte": 0.27,
+"teja": 0.31
+},
+{
+"color": "#b99581",
+"parte": 0.22,
+"teja": 0.3
+},
+{
+"color": "#b08975",
+"parte": 0.19,
+"teja": 0.33
+},
+{
+"color": "#a5816f",
+"parte": 0.02,
+"teja": 0.33
+}
+],
+"3178648XG9837G": [
+{
+"color": "#a28c7b",
+"parte": 0.42,
+"teja": 0.24
+},
+{
+"color": "#9b8678",
+"parte": 0.36,
+"teja": 0.23
+},
+{
+"color": "#a99282",
+"parte": 0.15,
+"teja": 0.23
+},
+{
+"color": "#8e796b",
+"parte": 0.04,
+"teja": 0.25
+},
+{
+"color": "#b1a294",
+"parte": 0.03,
+"teja": 0.16
+}
+],
+"3178649XG9837G": [
+{
+"color": "#9c8a7b",
+"parte": 0.38,
+"teja": 0.21
+},
+{
+"color": "#988678",
+"parte": 0.29,
+"teja": 0.21
+},
+{
+"color": "#a08d7f",
+"parte": 0.21,
+"teja": 0.21
+},
+{
+"color": "#a89586",
+"parte": 0.06,
+"teja": 0.2
+},
+{
+"color": "#908173",
+"parte": 0.06,
+"teja": 0.2
+}
+],
+"3178650XG9837G": [
+{
+"color": "#9d897a",
+"parte": 0.32,
+"teja": 0.22
+},
+{
+"color": "#a08d7c",
+"parte": 0.24,
+"teja": 0.22
+},
+{
+"color": "#9b8676",
+"parte": 0.18,
+"teja": 0.24
+},
+{
+"color": "#a49180",
+"parte": 0.16,
+"teja": 0.22
+},
+{
+"color": "#a99686",
+"parte": 0.09,
+"teja": 0.21
+}
+],
+"3178651XG9837G": [
+{
+"color": "#9d8a7b",
+"parte": 0.41,
+"teja": 0.22
+},
+{
+"color": "#a28f7f",
+"parte": 0.35,
+"teja": 0.22
+},
+{
+"color": "#958475",
+"parte": 0.15,
+"teja": 0.21
+},
+{
+"color": "#a99586",
+"parte": 0.07,
+"teja": 0.21
+},
+{
+"color": "#b8a396",
+"parte": 0.02,
+"teja": 0.18
+}
+],
+"3178652XG9837G": [
+{
+"color": "#99877b",
+"parte": 0.47,
+"teja": 0.2
+},
+{
+"color": "#a99a91",
+"parte": 0.18,
+"teja": 0.14
+},
+{
+"color": "#545153",
+"parte": 0.16,
+"teja": 0.01
+},
+{
+"color": "#413b39",
+"parte": 0.1,
+"teja": 0.13
+},
+{
+"color": "#6e6968",
+"parte": 0.09,
+"teja": 0.05
+}
+],
+"3178653XG9837G": [
+{
+"color": "#a08e7f",
+"parte": 0.45,
+"teja": 0.21
+},
+{
+"color": "#988577",
+"parte": 0.41,
+"teja": 0.22
+},
+{
+"color": "#886f66",
+"parte": 0.09,
+"teja": 0.25
+},
+{
+"color": "#3f322a",
+"parte": 0.03,
+"teja": 0.33
+},
+{
+"color": "#c7b4ac",
+"parte": 0.01,
+"teja": 0.14
+}
+],
+"3178654XG9837G": [
+{
+"color": "#9e8b7b",
+"parte": 0.44,
+"teja": 0.22
+},
+{
+"color": "#998777",
+"parte": 0.31,
+"teja": 0.23
+},
+{
+"color": "#a18e7f",
+"parte": 0.2,
+"teja": 0.21
+},
+{
+"color": "#a69487",
+"parte": 0.03,
+"teja": 0.19
+},
+{
+"color": "#8d7a68",
+"parte": 0.02,
+"teja": 0.26
+}
+],
+"3178655XG9837G": [
+{
+"color": "#9a8676",
+"parte": 0.37,
+"teja": 0.23
+},
+{
+"color": "#9d897a",
+"parte": 0.35,
+"teja": 0.22
+},
+{
+"color": "#958373",
+"parte": 0.16,
+"teja": 0.23
+},
+{
+"color": "#a48e7f",
+"parte": 0.1,
+"teja": 0.22
+},
+{
+"color": "#8b7968",
+"parte": 0.03,
+"teja": 0.25
+}
+],
+"3178656XG9837G": [
+{
+"color": "#9f887d",
+"parte": 0.47,
+"teja": 0.21
+},
+{
+"color": "#95786d",
+"parte": 0.43,
+"teja": 0.27
+},
+{
+"color": "#af978c",
+"parte": 0.08,
+"teja": 0.2
+},
+{
+"color": "#6a4f46",
+"parte": 0.02,
+"teja": 0.34
+},
+{
+"color": "#d2bfb1",
+"parte": 0.01,
+"teja": 0.15
+}
+],
+"3179301XG9838A": [
+{
+"color": "#c4c1bb",
+"parte": 0.36,
+"teja": 0.04
+},
+{
+"color": "#9c887b",
+"parte": 0.25,
+"teja": 0.21
+},
+{
+"color": "#aa9789",
+"parte": 0.21,
+"teja": 0.2
+},
+{
+"color": "#bbaa9e",
+"parte": 0.11,
+"teja": 0.16
+},
+{
+"color": "#8d6e62",
+"parte": 0.06,
+"teja": 0.3
+}
+],
+"3179302XG9838A": [
+{
+"color": "#b38c7b",
+"parte": 0.43,
+"teja": 0.32
+},
+{
+"color": "#ad8674",
+"parte": 0.34,
+"teja": 0.33
+},
+{
+"color": "#b99b8d",
+"parte": 0.19,
+"teja": 0.24
+},
+{
+"color": "#c9b7af",
+"parte": 0.04,
+"teja": 0.13
+},
+{
+"color": "#f4e6de",
+"parte": 0.0,
+"teja": 0.09
+}
+],
+"3179303XG9838A": [
+{
+"color": "#a88a7d",
+"parte": 0.57,
+"teja": 0.26
+},
+{
+"color": "#987869",
+"parte": 0.27,
+"teja": 0.31
+},
+{
+"color": "#bdaba1",
+"parte": 0.08,
+"teja": 0.15
+},
+{
+"color": "#d4d1c9",
+"parte": 0.04,
+"teja": 0.05
+},
+{
+"color": "#f3f0ea",
+"parte": 0.04,
+"teja": 0.04
+}
+],
+"3179304XG9837G": [
+{
+"color": "#8d756b",
+"parte": 0.38,
+"teja": 0.24
+},
+{
+"color": "#a98e83",
+"parte": 0.38,
+"teja": 0.23
+},
+{
+"color": "#e2d3cb",
+"parte": 0.09,
+"teja": 0.1
+},
+{
+"color": "#c0aaa0",
+"parte": 0.08,
+"teja": 0.16
+},
+{
+"color": "#75594e",
+"parte": 0.07,
+"teja": 0.33
+}
+],
+"3179305XG9837G": [
+{
+"color": "#9f907e",
+"parte": 0.56,
+"teja": 0.21
+},
+{
+"color": "#cfccc4",
+"parte": 0.17,
+"teja": 0.05
+},
+{
+"color": "#b6ada3",
+"parte": 0.14,
+"teja": 0.1
+},
+{
+"color": "#4f4843",
+"parte": 0.09,
+"teja": 0.16
+},
+{
+"color": "#7f7971",
+"parte": 0.03,
+"teja": 0.12
+}
+],
+"3179306XG9837G": [
+{
+"color": "#6d6563",
+"parte": 0.36,
+"teja": 0.09
+},
+{
+"color": "#8f8278",
+"parte": 0.24,
+"teja": 0.16
+},
+{
+"color": "#5b5656",
+"parte": 0.18,
+"teja": 0.05
+},
+{
+"color": "#a7998e",
+"parte": 0.14,
+"teja": 0.15
+},
+{
+"color": "#3b3a3e",
+"parte": 0.08,
+"teja": -0.05
+}
+],
+"3179307XG9837G": [
+{
+"color": "#9b8678",
+"parte": 0.32,
+"teja": 0.22
+},
+{
+"color": "#a89385",
+"parte": 0.28,
+"teja": 0.21
+},
+{
+"color": "#ae8d7c",
+"parte": 0.24,
+"teja": 0.29
+},
+{
+"color": "#c0b1a8",
+"parte": 0.11,
+"teja": 0.13
+},
+{
+"color": "#d4c6bb",
+"parte": 0.06,
+"teja": 0.12
+}
+],
+"3179308XG9837G": [
+{
+"color": "#9c887b",
+"parte": 0.42,
+"teja": 0.21
+},
+{
+"color": "#a69485",
+"parte": 0.34,
+"teja": 0.2
+},
+{
+"color": "#937970",
+"parte": 0.1,
+"teja": 0.24
+},
+{
+"color": "#7a6359",
+"parte": 0.07,
+"teja": 0.27
+},
+{
+"color": "#644f42",
+"parte": 0.07,
+"teja": 0.34
+}
+],
+"3179309XG9837G": [
+{
+"color": "#a59586",
+"parte": 0.43,
+"teja": 0.18
+},
+{
+"color": "#9b8a7a",
+"parte": 0.34,
+"teja": 0.21
+},
+{
+"color": "#b8aca0",
+"parte": 0.09,
+"teja": 0.13
+},
+{
+"color": "#cdcecb",
+"parte": 0.09,
+"teja": 0.01
+},
+{
+"color": "#e4e4e0",
+"parte": 0.06,
+"teja": 0.02
+}
+],
+"3179310XG9837G": [
+{
+"color": "#d7d8d5",
+"parte": 0.3,
+"teja": 0.01
+},
+{
+"color": "#a8988a",
+"parte": 0.26,
+"teja": 0.18
+},
+{
+"color": "#9a8a7d",
+"parte": 0.23,
+"teja": 0.19
+},
+{
+"color": "#c3bcb5",
+"parte": 0.16,
+"teja": 0.07
+},
+{
+"color": "#756d67",
+"parte": 0.05,
+"teja": 0.12
+}
+],
+"3179311XG9837G": [
+{
+"color": "#9f8c7e",
+"parte": 0.42,
+"teja": 0.21
+},
+{
+"color": "#9a877a",
+"parte": 0.4,
+"teja": 0.21
+},
+{
+"color": "#a69384",
+"parte": 0.13,
+"teja": 0.21
+},
+{
+"color": "#8c7a6c",
+"parte": 0.04,
+"teja": 0.23
+},
+{
+"color": "#b2a091",
+"parte": 0.02,
+"teja": 0.18
+}
+],
+"3179312XG9837G": [
+{
+"color": "#9a8578",
+"parte": 0.36,
+"teja": 0.22
+},
+{
+"color": "#a99486",
+"parte": 0.28,
+"teja": 0.21
+},
+{
+"color": "#877267",
+"parte": 0.22,
+"teja": 0.24
+},
+{
+"color": "#bcaa9e",
+"parte": 0.09,
+"teja": 0.16
+},
+{
+"color": "#5f4f45",
+"parte": 0.05,
+"teja": 0.28
+}
+],
+"3179313XG9837G": [
+{
+"color": "#a49282",
+"parte": 0.45,
+"teja": 0.21
+},
+{
+"color": "#b6b5b3",
+"parte": 0.29,
+"teja": 0.02
+},
+{
+"color": "#958578",
+"parte": 0.21,
+"teja": 0.2
+},
+{
+"color": "#655b57",
+"parte": 0.03,
+"teja": 0.14
+},
+{
+"color": "#3e3430",
+"parte": 0.02,
+"teja": 0.22
+}
+],
+"3179314XG9837G": [
+{
+"color": "#9e8b7e",
+"parte": 0.42,
+"teja": 0.2
+},
+{
+"color": "#ac9f93",
+"parte": 0.31,
+"teja": 0.15
+},
+{
+"color": "#c9beb2",
+"parte": 0.12,
+"teja": 0.11
+},
+{
+"color": "#857771",
+"parte": 0.1,
+"teja": 0.15
+},
+{
+"color": "#615855",
+"parte": 0.04,
+"teja": 0.12
+}
+],
+"3179315XG9837G": [
+{
+"color": "#938579",
+"parte": 0.34,
+"teja": 0.18
+},
+{
+"color": "#939491",
+"parte": 0.32,
+"teja": 0.02
+},
+{
+"color": "#ab9a8a",
+"parte": 0.19,
+"teja": 0.19
+},
+{
+"color": "#5a5750",
+"parte": 0.09,
+"teja": 0.11
+},
+{
+"color": "#cbcac2",
+"parte": 0.06,
+"teja": 0.05
+}
+],
+"3179316XG9837G": [
+{
+"color": "#958577",
+"parte": 0.49,
+"teja": 0.2
+},
+{
+"color": "#a79689",
+"parte": 0.23,
+"teja": 0.18
+},
+{
+"color": "#bfb0a4",
+"parte": 0.1,
+"teja": 0.14
+},
+{
+"color": "#78685c",
+"parte": 0.1,
+"teja": 0.23
+},
+{
+"color": "#4f3f34",
+"parte": 0.08,
+"teja": 0.34
+}
+],
+"3179317XG9837G": [
+{
+"color": "#978477",
+"parte": 0.42,
+"teja": 0.21
+},
+{
+"color": "#ad9b8e",
+"parte": 0.25,
+"teja": 0.18
+},
+{
+"color": "#d5d8d4",
+"parte": 0.17,
+"teja": 0.0
+},
+{
+"color": "#504a49",
+"parte": 0.09,
+"teja": 0.08
+},
+{
+"color": "#786b63",
+"parte": 0.07,
+"teja": 0.17
+}
+],
+"3179318XG9837G": [
+{
+"color": "#9a8676",
+"parte": 0.43,
+"teja": 0.23
+},
+{
+"color": "#ab9888",
+"parte": 0.23,
+"teja": 0.2
+},
+{
+"color": "#84746a",
+"parte": 0.22,
+"teja": 0.2
+},
+{
+"color": "#56463e",
+"parte": 0.06,
+"teja": 0.27
+},
+{
+"color": "#ccc9c7",
+"parte": 0.05,
+"teja": 0.02
+}
+],
+"3179319XG9837G": [
+{
+"color": "#9b8678",
+"parte": 0.42,
+"teja": 0.22
+},
+{
+"color": "#8d786c",
+"parte": 0.3,
+"teja": 0.24
+},
+{
+"color": "#ae9887",
+"parte": 0.22,
+"teja": 0.22
+},
+{
+"color": "#4b413c",
+"parte": 0.04,
+"teja": 0.19
+},
+{
+"color": "#6d5f57",
+"parte": 0.03,
+"teja": 0.19
+}
+],
+"3179320XG9837G": [
+{
+"color": "#937b6e",
+"parte": 0.39,
+"teja": 0.25
+},
+{
+"color": "#9f8979",
+"parte": 0.32,
+"teja": 0.24
+},
+{
+"color": "#ad9987",
+"parte": 0.21,
+"teja": 0.22
+},
+{
+"color": "#4b423e",
+"parte": 0.04,
+"teja": 0.17
+},
+{
+"color": "#71625b",
+"parte": 0.03,
+"teja": 0.2
+}
+],
+"3179321XG9837G": [
+{
+"color": "#ad9984",
+"parte": 0.41,
+"teja": 0.24
+},
+{
+"color": "#9d8475",
+"parte": 0.25,
+"teja": 0.25
+},
+{
+"color": "#a67566",
+"parte": 0.2,
+"teja": 0.39
+},
+{
+"color": "#8e7063",
+"parte": 0.1,
+"teja": 0.3
+},
+{
+"color": "#503b36",
+"parte": 0.05,
+"teja": 0.32
+}
+],
+"3179323XG9837G": [
+{
+"color": "#9b8f83",
+"parte": 0.37,
+"teja": 0.16
+},
+{
+"color": "#b6a697",
+"parte": 0.25,
+"teja": 0.17
+},
+{
+"color": "#84766b",
+"parte": 0.17,
+"teja": 0.19
+},
+{
+"color": "#cfc7bd",
+"parte": 0.12,
+"teja": 0.08
+},
+{
+"color": "#4c473e",
+"parte": 0.08,
+"teja": 0.19
+}
+],
+"3276401XG9837E": [
+{
+"color": "#82766c",
+"parte": 0.47,
+"teja": 0.16
+},
+{
+"color": "#938678",
+"parte": 0.29,
+"teja": 0.18
+},
+{
+"color": "#a69a8f",
+"parte": 0.12,
+"teja": 0.14
+},
+{
+"color": "#bcb1a7",
+"parte": 0.08,
+"teja": 0.11
+},
+{
+"color": "#584e4a",
+"parte": 0.05,
+"teja": 0.16
+}
+],
+"3276402XG9837E": [
+{
+"color": "#81766d",
+"parte": 0.56,
+"teja": 0.16
+},
+{
+"color": "#998b80",
+"parte": 0.22,
+"teja": 0.16
+},
+{
+"color": "#423d3f",
+"parte": 0.1,
+"teja": 0.05
+},
+{
+"color": "#bbb1a8",
+"parte": 0.07,
+"teja": 0.11
+},
+{
+"color": "#685f58",
+"parte": 0.06,
+"teja": 0.16
+}
+],
+"3276403XG9837E": [
+{
+"color": "#82756b",
+"parte": 0.43,
+"teja": 0.18
+},
+{
+"color": "#9d8d80",
+"parte": 0.39,
+"teja": 0.19
+},
+{
+"color": "#e8dfd6",
+"parte": 0.08,
+"teja": 0.07
+},
+{
+"color": "#c0b6ad",
+"parte": 0.06,
+"teja": 0.1
+},
+{
+"color": "#5c5047",
+"parte": 0.04,
+"teja": 0.23
+}
+],
+"3276404XG9837E": [
+{
+"color": "#9a8a7c",
+"parte": 0.33,
+"teja": 0.19
+},
+{
+"color": "#877a6f",
+"parte": 0.29,
+"teja": 0.18
+},
+{
+"color": "#7c6f64",
+"parte": 0.22,
+"teja": 0.19
+},
+{
+"color": "#a89b8e",
+"parte": 0.11,
+"teja": 0.16
+},
+{
+"color": "#c3b7ab",
+"parte": 0.04,
+"teja": 0.12
+}
+],
+"3276405XG9837E": [
+{
+"color": "#9b8d80",
+"parte": 0.34,
+"teja": 0.17
+},
+{
+"color": "#887c72",
+"parte": 0.34,
+"teja": 0.16
+},
+{
+"color": "#7d7269",
+"parte": 0.21,
+"teja": 0.16
+},
+{
+"color": "#b3a79c",
+"parte": 0.07,
+"teja": 0.13
+},
+{
+"color": "#d4cbc2",
+"parte": 0.05,
+"teja": 0.09
+}
+],
+"3276406XG9837E": [
+{
+"color": "#84776f",
+"parte": 0.37,
+"teja": 0.16
+},
+{
+"color": "#97897d",
+"parte": 0.36,
+"teja": 0.17
+},
+{
+"color": "#776c64",
+"parte": 0.16,
+"teja": 0.16
+},
+{
+"color": "#b4a99f",
+"parte": 0.06,
+"teja": 0.12
+},
+{
+"color": "#d2c9bf",
+"parte": 0.04,
+"teja": 0.09
+}
+],
+"3276412XG9837E": [
+{
+"color": "#8f8175",
+"parte": 0.59,
+"teja": 0.18
+},
+{
+"color": "#998d83",
+"parte": 0.17,
+"teja": 0.14
+},
+{
+"color": "#5b5750",
+"parte": 0.09,
+"teja": 0.11
+},
+{
+"color": "#7a7067",
+"parte": 0.09,
+"teja": 0.16
+},
+{
+"color": "#b0a9a0",
+"parte": 0.06,
+"teja": 0.09
+}
+],
+"3276413XG9837E": [
+{
+"color": "#a4948a",
+"parte": 0.64,
+"teja": 0.16
+},
+{
+"color": "#b0a7a0",
+"parte": 0.15,
+"teja": 0.09
+},
+{
+"color": "#c8c2bc",
+"parte": 0.09,
+"teja": 0.06
+},
+{
+"color": "#e1ddd7",
+"parte": 0.08,
+"teja": 0.05
+},
+{
+"color": "#5d534f",
+"parte": 0.03,
+"teja": 0.15
+}
+],
+"3276414XG9837E": [
+{
+"color": "#9e8e81",
+"parte": 0.47,
+"teja": 0.18
+},
+{
+"color": "#8e8175",
+"parte": 0.32,
+"teja": 0.18
+},
+{
+"color": "#bab0a6",
+"parte": 0.1,
+"teja": 0.11
+},
+{
+"color": "#ded6ce",
+"parte": 0.09,
+"teja": 0.07
+},
+{
+"color": "#605449",
+"parte": 0.03,
+"teja": 0.24
+}
+],
+"3276415XG9837E": [
+{
+"color": "#9d8e80",
+"parte": 0.35,
+"teja": 0.19
+},
+{
+"color": "#8b7f74",
+"parte": 0.31,
+"teja": 0.17
+},
+{
+"color": "#807368",
+"parte": 0.14,
+"teja": 0.18
+},
+{
+"color": "#b3a99d",
+"parte": 0.12,
+"teja": 0.12
+},
+{
+"color": "#ccc1b6",
+"parte": 0.08,
+"teja": 0.11
+}
+],
+"3277501XG9837G": [
+{
+"color": "#92847a",
+"parte": 0.37,
+"teja": 0.17
+},
+{
+"color": "#aa968d",
+"parte": 0.33,
+"teja": 0.17
+},
+{
+"color": "#453a37",
+"parte": 0.15,
+"teja": 0.2
+},
+{
+"color": "#cfc9bf",
+"parte": 0.08,
+"teja": 0.08
+},
+{
+"color": "#70625a",
+"parte": 0.07,
+"teja": 0.2
+}
+],
+"3277502XG9837G": [
+{
+"color": "#7d7169",
+"parte": 0.46,
+"teja": 0.16
+},
+{
+"color": "#8f8278",
+"parte": 0.25,
+"teja": 0.16
+},
+{
+"color": "#a5968c",
+"parte": 0.17,
+"teja": 0.15
+},
+{
+"color": "#ccc3ba",
+"parte": 0.08,
+"teja": 0.09
+},
+{
+"color": "#444241",
+"parte": 0.05,
+"teja": 0.04
+}
+],
+"3277503XG9837G": [
+{
+"color": "#786d65",
+"parte": 0.4,
+"teja": 0.15
+},
+{
+"color": "#97897c",
+"parte": 0.33,
+"teja": 0.18
+},
+{
+"color": "#55554c",
+"parte": 0.15,
+"teja": 0.11
+},
+{
+"color": "#3f443e",
+"parte": 0.08,
+"teja": 0.02
+},
+{
+"color": "#bab1a7",
+"parte": 0.05,
+"teja": 0.1
+}
+],
+"3277504XG9837E": [
+{
+"color": "#8c7d71",
+"parte": 0.56,
+"teja": 0.19
+},
+{
+"color": "#9a8f83",
+"parte": 0.2,
+"teja": 0.15
+},
+{
+"color": "#766b60",
+"parte": 0.1,
+"teja": 0.18
+},
+{
+"color": "#beb8ae",
+"parte": 0.09,
+"teja": 0.09
+},
+{
+"color": "#423933",
+"parte": 0.06,
+"teja": 0.23
+}
+],
+"3277505XG9837E": [
+{
+"color": "#857a70",
+"parte": 0.45,
+"teja": 0.16
+},
+{
+"color": "#7a7066",
+"parte": 0.25,
+"teja": 0.16
+},
+{
+"color": "#968a81",
+"parte": 0.18,
+"teja": 0.14
+},
+{
+"color": "#b1aaa2",
+"parte": 0.06,
+"teja": 0.09
+},
+{
+"color": "#d2cbc2",
+"parte": 0.06,
+"teja": 0.07
+}
+],
+"3277506XG9837E": [
+{
+"color": "#9b8d82",
+"parte": 0.44,
+"teja": 0.16
+},
+{
+"color": "#8e8176",
+"parte": 0.3,
+"teja": 0.17
+},
+{
+"color": "#aea198",
+"parte": 0.13,
+"teja": 0.13
+},
+{
+"color": "#c9beb4",
+"parte": 0.09,
+"teja": 0.1
+},
+{
+"color": "#52473e",
+"parte": 0.04,
+"teja": 0.24
+}
+],
+"3277507XG9837G": [
+{
+"color": "#a28e84",
+"parte": 0.45,
+"teja": 0.19
+},
+{
+"color": "#958379",
+"parte": 0.32,
+"teja": 0.19
+},
+{
+"color": "#ded6cf",
+"parte": 0.1,
+"teja": 0.07
+},
+{
+"color": "#bcb3ab",
+"parte": 0.09,
+"teja": 0.09
+},
+{
+"color": "#68625b",
+"parte": 0.04,
+"teja": 0.13
+}
+],
+"3277508XG9837G": [
+{
+"color": "#8a7d73",
+"parte": 0.53,
+"teja": 0.16
+},
+{
+"color": "#9a918a",
+"parte": 0.16,
+"teja": 0.11
+},
+{
+"color": "#b5b1aa",
+"parte": 0.16,
+"teja": 0.06
+},
+{
+"color": "#cecac5",
+"parte": 0.09,
+"teja": 0.05
+},
+{
+"color": "#e7e3de",
+"parte": 0.06,
+"teja": 0.04
+}
+],
+"3277509XG9837G": [
+{
+"color": "#928275",
+"parte": 0.48,
+"teja": 0.2
+},
+{
+"color": "#85786b",
+"parte": 0.35,
+"teja": 0.19
+},
+{
+"color": "#a19589",
+"parte": 0.09,
+"teja": 0.14
+},
+{
+"color": "#beb4a9",
+"parte": 0.06,
+"teja": 0.11
+},
+{
+"color": "#564b40",
+"parte": 0.03,
+"teja": 0.26
+}
+],
+"3277510XG9837G": [
+{
+"color": "#7c7067",
+"parte": 0.35,
+"teja": 0.17
+},
+{
+"color": "#897c72",
+"parte": 0.31,
+"teja": 0.17
+},
+{
+"color": "#a89484",
+"parte": 0.22,
+"teja": 0.21
+},
+{
+"color": "#b5aca3",
+"parte": 0.06,
+"teja": 0.1
+},
+{
+"color": "#cfccc4",
+"parte": 0.06,
+"teja": 0.05
+}
+],
+"3277511XG9837G": [
+{
+"color": "#81776c",
+"parte": 0.36,
+"teja": 0.16
+},
+{
+"color": "#95897d",
+"parte": 0.29,
+"teja": 0.16
+},
+{
+"color": "#434742",
+"parte": 0.21,
+"teja": 0.02
+},
+{
+"color": "#5d5d57",
+"parte": 0.11,
+"teja": 0.06
+},
+{
+"color": "#aea59c",
+"parte": 0.03,
+"teja": 0.1
+}
+],
+"3277512XG9837G": [
+{
+"color": "#686461",
+"parte": 0.53,
+"teja": 0.07
+},
+{
+"color": "#7e7872",
+"parte": 0.29,
+"teja": 0.09
+},
+{
+"color": "#484646",
+"parte": 0.08,
+"teja": 0.02
+},
+{
+"color": "#cac6bf",
+"parte": 0.06,
+"teja": 0.06
+},
+{
+"color": "#99938d",
+"parte": 0.05,
+"teja": 0.08
+}
+],
+"3279104XG9837G": [
+{
+"color": "#ac998a",
+"parte": 0.32,
+"teja": 0.2
+},
+{
+"color": "#948378",
+"parte": 0.29,
+"teja": 0.19
+},
+{
+"color": "#afaca3",
+"parte": 0.28,
+"teja": 0.07
+},
+{
+"color": "#8e7d6f",
+"parte": 0.08,
+"teja": 0.22
+},
+{
+"color": "#7c695b",
+"parte": 0.03,
+"teja": 0.27
+}
+],
+"3279105XG9837G": [
+{
+"color": "#b2b0a8",
+"parte": 0.31,
+"teja": 0.06
+},
+{
+"color": "#ae9c8b",
+"parte": 0.31,
+"teja": 0.2
+},
+{
+"color": "#8b7c73",
+"parte": 0.2,
+"teja": 0.17
+},
+{
+"color": "#948378",
+"parte": 0.11,
+"teja": 0.19
+},
+{
+"color": "#7d6f65",
+"parte": 0.07,
+"teja": 0.19
+}
+],
+"3279106XG9837G": [
+{
+"color": "#918075",
+"parte": 0.37,
+"teja": 0.19
+},
+{
+"color": "#b19f90",
+"parte": 0.34,
+"teja": 0.19
+},
+{
+"color": "#cec8c1",
+"parte": 0.19,
+"teja": 0.06
+},
+{
+"color": "#77645a",
+"parte": 0.05,
+"teja": 0.24
+},
+{
+"color": "#3d312a",
+"parte": 0.04,
+"teja": 0.31
+}
+],
+"3279107XG9837G": [
+{
+"color": "#bab1a5",
+"parte": 0.32,
+"teja": 0.11
+},
+{
+"color": "#ae9b88",
+"parte": 0.3,
+"teja": 0.22
+},
+{
+"color": "#938276",
+"parte": 0.21,
+"teja": 0.2
+},
+{
+"color": "#8a7a6e",
+"parte": 0.14,
+"teja": 0.21
+},
+{
+"color": "#736052",
+"parte": 0.03,
+"teja": 0.29
+}
+],
+"3279108XG9837G": [
+{
+"color": "#8f7f74",
+"parte": 0.35,
+"teja": 0.19
+},
+{
+"color": "#ad9c8c",
+"parte": 0.3,
+"teja": 0.19
+},
+{
+"color": "#b6b1a6",
+"parte": 0.27,
+"teja": 0.09
+},
+{
+"color": "#776558",
+"parte": 0.04,
+"teja": 0.26
+},
+{
+"color": "#453a30",
+"parte": 0.03,
+"teja": 0.31
+}
+],
+"3279109XG9837G": [
+{
+"color": "#9d8274",
+"parte": 0.35,
+"teja": 0.26
+},
+{
+"color": "#927c70",
+"parte": 0.25,
+"teja": 0.23
+},
+{
+"color": "#aca9a0",
+"parte": 0.21,
+"teja": 0.07
+},
+{
+"color": "#a3a196",
+"parte": 0.1,
+"teja": 0.08
+},
+{
+"color": "#a78f80",
+"parte": 0.09,
+"teja": 0.23
+}
+],
+"3279110XG9837G": [
+{
+"color": "#ae9888",
+"parte": 0.28,
+"teja": 0.22
+},
+{
+"color": "#907e71",
+"parte": 0.27,
+"teja": 0.21
+},
+{
+"color": "#a69180",
+"parte": 0.21,
+"teja": 0.23
+},
+{
+"color": "#867569",
+"parte": 0.2,
+"teja": 0.22
+},
+{
+"color": "#765e4f",
+"parte": 0.04,
+"teja": 0.33
+}
+],
+"3279111XG9837G": [
+{
+"color": "#aa937f",
+"parte": 0.44,
+"teja": 0.25
+},
+{
+"color": "#88786a",
+"parte": 0.3,
+"teja": 0.22
+},
+{
+"color": "#8e7f72",
+"parte": 0.18,
+"teja": 0.2
+},
+{
+"color": "#796657",
+"parte": 0.06,
+"teja": 0.29
+},
+{
+"color": "#c1ad9b",
+"parte": 0.02,
+"teja": 0.2
+}
+],
+"3279112XG9837G": [
+{
+"color": "#a59281",
+"parte": 0.37,
+"teja": 0.21
+},
+{
+"color": "#87776c",
+"parte": 0.3,
+"teja": 0.2
+},
+{
+"color": "#363a3c",
+"parte": 0.15,
+"teja": -0.11
+},
+{
+"color": "#aaa499",
+"parte": 0.09,
+"teja": 0.1
+},
+{
+"color": "#70645a",
+"parte": 0.08,
+"teja": 0.2
+}
+],
+"3279113XG9837G": [
+{
+"color": "#a89585",
+"parte": 0.39,
+"teja": 0.21
+},
+{
+"color": "#877a6e",
+"parte": 0.35,
+"teja": 0.19
+},
+{
+"color": "#3c3932",
+"parte": 0.14,
+"teja": 0.17
+},
+{
+"color": "#685c51",
+"parte": 0.08,
+"teja": 0.22
+},
+{
+"color": "#d2cac2",
+"parte": 0.05,
+"teja": 0.07
+}
+],
+"3279114XG9837G": [
+{
+"color": "#927f74",
+"parte": 0.44,
+"teja": 0.21
+},
+{
+"color": "#af988a",
+"parte": 0.4,
+"teja": 0.21
+},
+{
+"color": "#d3cdc4",
+"parte": 0.06,
+"teja": 0.07
+},
+{
+"color": "#756257",
+"parte": 0.05,
+"teja": 0.26
+},
+{
+"color": "#45362b",
+"parte": 0.04,
+"teja": 0.37
+}
+],
+"3279115XG9837G": [
+{
+"color": "#aca99f",
+"parte": 0.31,
+"teja": 0.07
+},
+{
+"color": "#8a7a70",
+"parte": 0.25,
+"teja": 0.18
+},
+{
+"color": "#a38075",
+"parte": 0.23,
+"teja": 0.29
+},
+{
+"color": "#826f65",
+"parte": 0.1,
+"teja": 0.22
+},
+{
+"color": "#aa8a7f",
+"parte": 0.1,
+"teja": 0.25
+}
+],
+"3279116XG9837G": [
+{
+"color": "#8a7b71",
+"parte": 0.31,
+"teja": 0.18
+},
+{
+"color": "#a9a8a2",
+"parte": 0.31,
+"teja": 0.04
+},
+{
+"color": "#aa9886",
+"parte": 0.27,
+"teja": 0.21
+},
+{
+"color": "#b7a494",
+"parte": 0.06,
+"teja": 0.19
+},
+{
+"color": "#7a695d",
+"parte": 0.05,
+"teja": 0.24
+}
+],
+"3279117XG9837G": [
+{
+"color": "#aaa89f",
+"parte": 0.33,
+"teja": 0.06
+},
+{
+"color": "#ac9987",
+"parte": 0.29,
+"teja": 0.21
+},
+{
+"color": "#928277",
+"parte": 0.2,
+"teja": 0.19
+},
+{
+"color": "#8b7a6f",
+"parte": 0.14,
+"teja": 0.2
+},
+{
+"color": "#7c695c",
+"parte": 0.03,
+"teja": 0.26
+}
+],
+"3279118XG9837G": [
+{
+"color": "#918075",
+"parte": 0.35,
+"teja": 0.19
+},
+{
+"color": "#aaa59b",
+"parte": 0.29,
+"teja": 0.09
+},
+{
+"color": "#ac9b8b",
+"parte": 0.19,
+"teja": 0.19
+},
+{
+"color": "#a79584",
+"parte": 0.13,
+"teja": 0.21
+},
+{
+"color": "#877466",
+"parte": 0.04,
+"teja": 0.25
+}
+],
+"3279119XG9837G": [
+{
+"color": "#a6887c",
+"parte": 0.29,
+"teja": 0.25
+},
+{
+"color": "#8c716a",
+"parte": 0.25,
+"teja": 0.25
+},
+{
+"color": "#4f534d",
+"parte": 0.24,
+"teja": 0.03
+},
+{
+"color": "#7b635d",
+"parte": 0.21,
+"teja": 0.24
+},
+{
+"color": "#c7c8c2",
+"parte": 0.02,
+"teja": 0.02
+}
+],
+"3279120XG9837G": [
+{
+"color": "#d5dad8",
+"parte": 0.3,
+"teja": -0.01
+},
+{
+"color": "#af988c",
+"parte": 0.29,
+"teja": 0.2
+},
+{
+"color": "#645b5d",
+"parte": 0.22,
+"teja": 0.07
+},
+{
+"color": "#716261",
+"parte": 0.16,
+"teja": 0.14
+},
+{
+"color": "#927c75",
+"parte": 0.03,
+"teja": 0.2
+}
+],
+"3279121XG9837G": [
+{
+"color": "#ab9a89",
+"parte": 0.29,
+"teja": 0.2
+},
+{
+"color": "#a3a299",
+"parte": 0.25,
+"teja": 0.06
+},
+{
+"color": "#987a71",
+"parte": 0.23,
+"teja": 0.26
+},
+{
+"color": "#8d7168",
+"parte": 0.12,
+"teja": 0.26
+},
+{
+"color": "#a18a7f",
+"parte": 0.11,
+"teja": 0.21
+}
+],
+"3279122XG9837G": [
+{
+"color": "#bebeb9",
+"parte": 0.58,
+"teja": 0.02
+},
+{
+"color": "#c8c8c4",
+"parte": 0.23,
+"teja": 0.02
+},
+{
+"color": "#4b4845",
+"parte": 0.08,
+"teja": 0.08
+},
+{
+"color": "#a19f98",
+"parte": 0.07,
+"teja": 0.05
+},
+{
+"color": "#77746d",
+"parte": 0.05,
+"teja": 0.09
+}
+],
+"3377701XG9837E": [
+{
+"color": "#b7b3aa",
+"parte": 0.44,
+"teja": 0.07
+},
+{
+"color": "#d3d4ce",
+"parte": 0.3,
+"teja": 0.02
+},
+{
+"color": "#5f5f5f",
+"parte": 0.11,
+"teja": 0.0
+},
+{
+"color": "#423f3b",
+"parte": 0.08,
+"teja": 0.11
+},
+{
+"color": "#8a8885",
+"parte": 0.07,
+"teja": 0.04
+}
+],
+"3377702XG9837E": [
+{
+"color": "#cac6bf",
+"parte": 0.38,
+"teja": 0.06
+},
+{
+"color": "#aba497",
+"parte": 0.31,
+"teja": 0.12
+},
+{
+"color": "#4b4a42",
+"parte": 0.14,
+"teja": 0.13
+},
+{
+"color": "#e0ddd6",
+"parte": 0.12,
+"teja": 0.04
+},
+{
+"color": "#7d7970",
+"parte": 0.05,
+"teja": 0.1
+}
+],
+"3377704XG9837E": [
+{
+"color": "#675e54",
+"parte": 0.27,
+"teja": 0.18
+},
+{
+"color": "#c1b3a4",
+"parte": 0.24,
+"teja": 0.15
+},
+{
+"color": "#514e46",
+"parte": 0.23,
+"teja": 0.14
+},
+{
+"color": "#a5988a",
+"parte": 0.13,
+"teja": 0.17
+},
+{
+"color": "#86796d",
+"parte": 0.13,
+"teja": 0.18
+}
+],
+"3377705XG9837E": [
+{
+"color": "#b9b6af",
+"parte": 0.56,
+"teja": 0.06
+},
+{
+"color": "#b2b0a8",
+"parte": 0.16,
+"teja": 0.05
+},
+{
+"color": "#c2c1bb",
+"parte": 0.13,
+"teja": 0.04
+},
+{
+"color": "#cfcec8",
+"parte": 0.1,
+"teja": 0.03
+},
+{
+"color": "#d9dad4",
+"parte": 0.05,
+"teja": 0.03
+}
+],
+"3377710XG9837E": [
+{
+"color": "#b0a99e",
+"parte": 0.57,
+"teja": 0.1
+},
+{
+"color": "#bdbcb6",
+"parte": 0.2,
+"teja": 0.04
+},
+{
+"color": "#d0cfc9",
+"parte": 0.1,
+"teja": 0.03
+},
+{
+"color": "#4a4540",
+"parte": 0.08,
+"teja": 0.14
+},
+{
+"color": "#7c7771",
+"parte": 0.06,
+"teja": 0.09
+}
+],
+"3377901XG9837G": [
+{
+"color": "#73625f",
+"parte": 0.44,
+"teja": 0.17
+},
+{
+"color": "#907b73",
+"parte": 0.32,
+"teja": 0.2
+},
+{
+"color": "#d5d6cf",
+"parte": 0.1,
+"teja": 0.03
+},
+{
+"color": "#49403f",
+"parte": 0.1,
+"teja": 0.14
+},
+{
+"color": "#ab9c94",
+"parte": 0.04,
+"teja": 0.13
+}
+],
+"3377903XG9837G": [
+{
+"color": "#666562",
+"parte": 0.57,
+"teja": 0.04
+},
+{
+"color": "#dbd9cf",
+"parte": 0.14,
+"teja": 0.06
+},
+{
+"color": "#88837b",
+"parte": 0.11,
+"teja": 0.09
+},
+{
+"color": "#bbb6ac",
+"parte": 0.1,
+"teja": 0.08
+},
+{
+"color": "#4d4842",
+"parte": 0.09,
+"teja": 0.14
+}
+],
+"3377904XG9837G": [
+{
+"color": "#9e8a7a",
+"parte": 0.49,
+"teja": 0.23
+},
+{
+"color": "#b5a291",
+"parte": 0.32,
+"teja": 0.2
+},
+{
+"color": "#7f7169",
+"parte": 0.09,
+"teja": 0.17
+},
+{
+"color": "#c3b4a7",
+"parte": 0.05,
+"teja": 0.14
+},
+{
+"color": "#4d423d",
+"parte": 0.04,
+"teja": 0.2
+}
+],
+"3377911XG9837G": [
+{
+"color": "#877b70",
+"parte": 0.42,
+"teja": 0.17
+},
+{
+"color": "#a79a8d",
+"parte": 0.34,
+"teja": 0.16
+},
+{
+"color": "#6e625b",
+"parte": 0.11,
+"teja": 0.17
+},
+{
+"color": "#453e3b",
+"parte": 0.1,
+"teja": 0.15
+},
+{
+"color": "#ccc1b9",
+"parte": 0.02,
+"teja": 0.1
+}
+],
+"3377913XG9837G": [
+{
+"color": "#81665f",
+"parte": 0.42,
+"teja": 0.26
+},
+{
+"color": "#90766d",
+"parte": 0.38,
+"teja": 0.24
+},
+{
+"color": "#a99991",
+"parte": 0.1,
+"teja": 0.14
+},
+{
+"color": "#cfc7bd",
+"parte": 0.05,
+"teja": 0.09
+},
+{
+"color": "#5c4b45",
+"parte": 0.05,
+"teja": 0.25
+}
+],
+"3377914XG9837G": [
+{
+"color": "#897b70",
+"parte": 0.36,
+"teja": 0.18
+},
+{
+"color": "#958578",
+"parte": 0.33,
+"teja": 0.2
+},
+{
+"color": "#807267",
+"parte": 0.17,
+"teja": 0.19
+},
+{
+"color": "#a79f96",
+"parte": 0.08,
+"teja": 0.1
+},
+{
+"color": "#c3bdb6",
+"parte": 0.05,
+"teja": 0.07
+}
+],
+"3378501XG9837G": [
+{
+"color": "#91867c",
+"parte": 0.5,
+"teja": 0.15
+},
+{
+"color": "#4a4644",
+"parte": 0.16,
+"teja": 0.08
+},
+{
+"color": "#d8d5d0",
+"parte": 0.15,
+"teja": 0.04
+},
+{
+"color": "#b3aea7",
+"parte": 0.11,
+"teja": 0.07
+},
+{
+"color": "#686461",
+"parte": 0.09,
+"teja": 0.07
+}
+],
+"3378502XG9837G": [
+{
+"color": "#877a70",
+"parte": 0.44,
+"teja": 0.17
+},
+{
+"color": "#988d84",
+"parte": 0.21,
+"teja": 0.13
+},
+{
+"color": "#554f4a",
+"parte": 0.16,
+"teja": 0.14
+},
+{
+"color": "#dfd9d2",
+"parte": 0.11,
+"teja": 0.06
+},
+{
+"color": "#b8b2aa",
+"parte": 0.09,
+"teja": 0.08
+}
+],
+"3378503XG9837G": [
+{
+"color": "#94877c",
+"parte": 0.63,
+"teja": 0.16
+},
+{
+"color": "#a5a098",
+"parte": 0.15,
+"teja": 0.08
+},
+{
+"color": "#c6c3bd",
+"parte": 0.1,
+"teja": 0.05
+},
+{
+"color": "#e9e7e1",
+"parte": 0.07,
+"teja": 0.04
+},
+{
+"color": "#5f5c57",
+"parte": 0.04,
+"teja": 0.09
+}
+],
+"3378504XG9837G": [
+{
+"color": "#95897d",
+"parte": 0.4,
+"teja": 0.16
+},
+{
+"color": "#887c70",
+"parte": 0.36,
+"teja": 0.18
+},
+{
+"color": "#afa79f",
+"parte": 0.1,
+"teja": 0.09
+},
+{
+"color": "#d0cac1",
+"parte": 0.07,
+"teja": 0.07
+},
+{
+"color": "#534941",
+"parte": 0.06,
+"teja": 0.22
+}
+],
+"3378505XG9837G": [
+{
+"color": "#96887a",
+"parte": 0.45,
+"teja": 0.18
+},
+{
+"color": "#887b70",
+"parte": 0.35,
+"teja": 0.18
+},
+{
+"color": "#ccc4ba",
+"parte": 0.08,
+"teja": 0.09
+},
+{
+"color": "#afa69b",
+"parte": 0.08,
+"teja": 0.11
+},
+{
+"color": "#4b4139",
+"parte": 0.05,
+"teja": 0.24
+}
+],
+"3378506XG9837G": [
+{
+"color": "#937b6e",
+"parte": 0.59,
+"teja": 0.25
+},
+{
+"color": "#9a887d",
+"parte": 0.23,
+"teja": 0.19
+},
+{
+"color": "#493c33",
+"parte": 0.08,
+"teja": 0.3
+},
+{
+"color": "#6a6258",
+"parte": 0.08,
+"teja": 0.17
+},
+{
+"color": "#e4d8d3",
+"parte": 0.01,
+"teja": 0.07
+}
+],
+"3378511XG9837G": [
+{
+"color": "#80776e",
+"parte": 0.42,
+"teja": 0.14
+},
+{
+"color": "#988b7f",
+"parte": 0.28,
+"teja": 0.17
+},
+{
+"color": "#3e4241",
+"parte": 0.12,
+"teja": -0.04
+},
+{
+"color": "#5d5b57",
+"parte": 0.1,
+"teja": 0.06
+},
+{
+"color": "#a99d92",
+"parte": 0.08,
+"teja": 0.14
+}
+],
+"3378512XG9837G": [
+{
+"color": "#8d8176",
+"parte": 0.56,
+"teja": 0.16
+},
+{
+"color": "#797168",
+"parte": 0.15,
+"teja": 0.15
+},
+{
+"color": "#d4cfc8",
+"parte": 0.12,
+"teja": 0.06
+},
+{
+"color": "#aaa59e",
+"parte": 0.11,
+"teja": 0.07
+},
+{
+"color": "#403d3a",
+"parte": 0.07,
+"teja": 0.08
+}
+],
+"3378513XG9837G": [
+{
+"color": "#7e746a",
+"parte": 0.4,
+"teja": 0.16
+},
+{
+"color": "#8d837a",
+"parte": 0.26,
+"teja": 0.14
+},
+{
+"color": "#454a42",
+"parte": 0.13,
+"teja": 0.04
+},
+{
+"color": "#afaba4",
+"parte": 0.11,
+"teja": 0.07
+},
+{
+"color": "#d6d1ca",
+"parte": 0.1,
+"teja": 0.05
+}
+],
+"3378514XG9837G": [
+{
+"color": "#8d8074",
+"parte": 0.61,
+"teja": 0.18
+},
+{
+"color": "#a49a90",
+"parte": 0.15,
+"teja": 0.12
+},
+{
+"color": "#756c60",
+"parte": 0.11,
+"teja": 0.18
+},
+{
+"color": "#c3bab0",
+"parte": 0.09,
+"teja": 0.1
+},
+{
+"color": "#4c473d",
+"parte": 0.04,
+"teja": 0.21
+}
+],
+"3378515XG9837G": [
+{
+"color": "#837167",
+"parte": 0.41,
+"teja": 0.21
+},
+{
+"color": "#937f74",
+"parte": 0.28,
+"teja": 0.22
+},
+{
+"color": "#79675d",
+"parte": 0.21,
+"teja": 0.23
+},
+{
+"color": "#daccc4",
+"parte": 0.05,
+"teja": 0.1
+},
+{
+"color": "#b3a69d",
+"parte": 0.05,
+"teja": 0.12
+}
+],
+"3378516XG9837G": [
+{
+"color": "#7e7469",
+"parte": 0.48,
+"teja": 0.17
+},
+{
+"color": "#998b7e",
+"parte": 0.36,
+"teja": 0.18
+},
+{
+"color": "#aa9d91",
+"parte": 0.1,
+"teja": 0.15
+},
+{
+"color": "#58544d",
+"parte": 0.05,
+"teja": 0.13
+},
+{
+"color": "#cec3bb",
+"parte": 0.02,
+"teja": 0.09
+}
+],
+"3378517XG9837G": [
+{
+"color": "#8f7f75",
+"parte": 0.56,
+"teja": 0.19
+},
+{
+"color": "#a19690",
+"parte": 0.16,
+"teja": 0.11
+},
+{
+"color": "#5a534f",
+"parte": 0.12,
+"teja": 0.13
+},
+{
+"color": "#c0b7b0",
+"parte": 0.11,
+"teja": 0.08
+},
+{
+"color": "#e5ddd7",
+"parte": 0.06,
+"teja": 0.06
+}
+],
+"3379401XG9837G": [
+{
+"color": "#97877b",
+"parte": 0.43,
+"teja": 0.18
+},
+{
+"color": "#b09f8e",
+"parte": 0.41,
+"teja": 0.19
+},
+{
+"color": "#8a7d72",
+"parte": 0.11,
+"teja": 0.18
+},
+{
+"color": "#c2b6ab",
+"parte": 0.03,
+"teja": 0.12
+},
+{
+"color": "#6d5f51",
+"parte": 0.02,
+"teja": 0.26
+}
+],
+"3379402XG9837G": [
+{
+"color": "#958375",
+"parte": 0.33,
+"teja": 0.21
+},
+{
+"color": "#9a897c",
+"parte": 0.3,
+"teja": 0.2
+},
+{
+"color": "#b7a492",
+"parte": 0.23,
+"teja": 0.2
+},
+{
+"color": "#ae9c8a",
+"parte": 0.12,
+"teja": 0.21
+},
+{
+"color": "#857467",
+"parte": 0.03,
+"teja": 0.23
+}
+],
+"3379403XG9837G": [
+{
+"color": "#b09f8f",
+"parte": 0.3,
+"teja": 0.18
+},
+{
+"color": "#928275",
+"parte": 0.26,
+"teja": 0.2
+},
+{
+"color": "#8b7d70",
+"parte": 0.24,
+"teja": 0.19
+},
+{
+"color": "#9b8a7d",
+"parte": 0.14,
+"teja": 0.2
+},
+{
+"color": "#bba99a",
+"parte": 0.06,
+"teja": 0.18
+}
+],
+"3379404XG9837G": [
+{
+"color": "#8e7e72",
+"parte": 0.32,
+"teja": 0.2
+},
+{
+"color": "#ae9c8c",
+"parte": 0.23,
+"teja": 0.19
+},
+{
+"color": "#968478",
+"parte": 0.21,
+"teja": 0.2
+},
+{
+"color": "#a79586",
+"parte": 0.16,
+"teja": 0.2
+},
+{
+"color": "#b4a192",
+"parte": 0.08,
+"teja": 0.19
+}
+],
+"3379405XG9837G": [
+{
+"color": "#948375",
+"parte": 0.3,
+"teja": 0.21
+},
+{
+"color": "#a79482",
+"parte": 0.25,
+"teja": 0.22
+},
+{
+"color": "#ae9b8b",
+"parte": 0.16,
+"teja": 0.2
+},
+{
+"color": "#8e7c6e",
+"parte": 0.15,
+"teja": 0.23
+},
+{
+"color": "#9c8a7b",
+"parte": 0.14,
+"teja": 0.21
+}
+],
+"3379406XG9837G": [
+{
+"color": "#b29f90",
+"parte": 0.33,
+"teja": 0.19
+},
+{
+"color": "#9c8678",
+"parte": 0.32,
+"teja": 0.23
+},
+{
+"color": "#a89587",
+"parte": 0.28,
+"teja": 0.2
+},
+{
+"color": "#847162",
+"parte": 0.05,
+"teja": 0.26
+},
+{
+"color": "#5b4939",
+"parte": 0.01,
+"teja": 0.37
+}
+],
+"3379407XG9837G": [
+{
+"color": "#b0a192",
+"parte": 0.4,
+"teja": 0.17
+},
+{
+"color": "#c9c7c0",
+"parte": 0.27,
+"teja": 0.04
+},
+{
+"color": "#b8b5ad",
+"parte": 0.19,
+"teja": 0.06
+},
+{
+"color": "#877a6d",
+"parte": 0.08,
+"teja": 0.19
+},
+{
+"color": "#635045",
+"parte": 0.05,
+"teja": 0.3
+}
+],
+"3379408XG9837G": [
+{
+"color": "#9e9f9a",
+"parte": 0.38,
+"teja": 0.03
+},
+{
+"color": "#a9aaa5",
+"parte": 0.24,
+"teja": 0.03
+},
+{
+"color": "#959791",
+"parte": 0.22,
+"teja": 0.02
+},
+{
+"color": "#bdbcb7",
+"parte": 0.09,
+"teja": 0.03
+},
+{
+"color": "#cfcfcb",
+"parte": 0.06,
+"teja": 0.02
+}
+],
+"3379409XG9838A": [
+{
+"color": "#a7998a",
+"parte": 0.36,
+"teja": 0.17
+},
+{
+"color": "#baac9e",
+"parte": 0.31,
+"teja": 0.15
+},
+{
+"color": "#d7cec2",
+"parte": 0.12,
+"teja": 0.1
+},
+{
+"color": "#55453b",
+"parte": 0.11,
+"teja": 0.31
+},
+{
+"color": "#84776c",
+"parte": 0.1,
+"teja": 0.18
+}
+],
+"3379410XG9838A": [
+{
+"color": "#a49181",
+"parte": 0.42,
+"teja": 0.21
+},
+{
+"color": "#b2a090",
+"parte": 0.37,
+"teja": 0.19
+},
+{
+"color": "#4f413a",
+"parte": 0.11,
+"teja": 0.27
+},
+{
+"color": "#76675e",
+"parte": 0.08,
+"teja": 0.2
+},
+{
+"color": "#d5cec2",
+"parte": 0.01,
+"teja": 0.09
+}
+],
+"3379413XG9838A": [
+{
+"color": "#b2a598",
+"parte": 0.36,
+"teja": 0.15
+},
+{
+"color": "#9a8d80",
+"parte": 0.29,
+"teja": 0.17
+},
+{
+"color": "#4d433e",
+"parte": 0.13,
+"teja": 0.2
+},
+{
+"color": "#736962",
+"parte": 0.12,
+"teja": 0.15
+},
+{
+"color": "#d2c9bf",
+"parte": 0.1,
+"teja": 0.09
+}
+],
+"3380601XG9838A": [
+{
+"color": "#99756d",
+"parte": 0.31,
+"teja": 0.29
+},
+{
+"color": "#a9827a",
+"parte": 0.27,
+"teja": 0.28
+},
+{
+"color": "#8d6f68",
+"parte": 0.19,
+"teja": 0.26
+},
+{
+"color": "#af8a82",
+"parte": 0.12,
+"teja": 0.26
+},
+{
+"color": "#80655d",
+"parte": 0.11,
+"teja": 0.27
+}
+],
+"3380602XG9838A": [
+{
+"color": "#958375",
+"parte": 0.42,
+"teja": 0.21
+},
+{
+"color": "#b19d8d",
+"parte": 0.37,
+"teja": 0.2
+},
+{
+"color": "#9f8b7d",
+"parte": 0.16,
+"teja": 0.22
+},
+{
+"color": "#837569",
+"parte": 0.03,
+"teja": 0.2
+},
+{
+"color": "#c9c3bb",
+"parte": 0.02,
+"teja": 0.07
+}
+],
+"3380603XG9838A": [
+{
+"color": "#ab9888",
+"parte": 0.3,
+"teja": 0.21
+},
+{
+"color": "#968477",
+"parte": 0.28,
+"teja": 0.2
+},
+{
+"color": "#8d7a6f",
+"parte": 0.18,
+"teja": 0.21
+},
+{
+"color": "#816e64",
+"parte": 0.15,
+"teja": 0.23
+},
+{
+"color": "#b4a193",
+"parte": 0.09,
+"teja": 0.18
+}
+],
+"3380604XG9838A": [
+{
+"color": "#9d8375",
+"parte": 0.29,
+"teja": 0.25
+},
+{
+"color": "#a1877a",
+"parte": 0.28,
+"teja": 0.25
+},
+{
+"color": "#987e70",
+"parte": 0.22,
+"teja": 0.26
+},
+{
+"color": "#a98e81",
+"parte": 0.12,
+"teja": 0.24
+},
+{
+"color": "#937969",
+"parte": 0.08,
+"teja": 0.28
+}
+],
+"3380605XG9838A": [
+{
+"color": "#9e726c",
+"parte": 0.5,
+"teja": 0.31
+},
+{
+"color": "#aa867f",
+"parte": 0.18,
+"teja": 0.25
+},
+{
+"color": "#524c51",
+"parte": 0.17,
+"teja": 0.02
+},
+{
+"color": "#6c6468",
+"parte": 0.11,
+"teja": 0.04
+},
+{
+"color": "#c9ada6",
+"parte": 0.04,
+"teja": 0.17
+}
+],
+"3380606XG9838A": [
+{
+"color": "#a18d7f",
+"parte": 0.42,
+"teja": 0.21
+},
+{
+"color": "#a89283",
+"parte": 0.25,
+"teja": 0.22
+},
+{
+"color": "#9b8879",
+"parte": 0.19,
+"teja": 0.22
+},
+{
+"color": "#8a7769",
+"parte": 0.08,
+"teja": 0.24
+},
+{
+"color": "#b29e90",
+"parte": 0.07,
+"teja": 0.19
+}
+],
+"3380607XG9838A": [
+{
+"color": "#a16b66",
+"parte": 0.44,
+"teja": 0.37
+},
+{
+"color": "#936160",
+"parte": 0.32,
+"teja": 0.35
+},
+{
+"color": "#8e6869",
+"parte": 0.11,
+"teja": 0.26
+},
+{
+"color": "#a77672",
+"parte": 0.08,
+"teja": 0.32
+},
+{
+"color": "#885856",
+"parte": 0.05,
+"teja": 0.37
+}
+],
+"3380608XG9838A": [
+{
+"color": "#b3a596",
+"parte": 0.36,
+"teja": 0.16
+},
+{
+"color": "#9f9183",
+"parte": 0.3,
+"teja": 0.18
+},
+{
+"color": "#817266",
+"parte": 0.16,
+"teja": 0.21
+},
+{
+"color": "#50433b",
+"parte": 0.12,
+"teja": 0.26
+},
+{
+"color": "#d6cec3",
+"parte": 0.07,
+"teja": 0.09
+}
+],
+"3380611XG9838A": [
+{
+"color": "#a79586",
+"parte": 0.41,
+"teja": 0.2
+},
+{
+"color": "#a18f81",
+"parte": 0.34,
+"teja": 0.2
+},
+{
+"color": "#ae9b8c",
+"parte": 0.16,
+"teja": 0.19
+},
+{
+"color": "#978779",
+"parte": 0.08,
+"teja": 0.2
+},
+{
+"color": "#bfb1a3",
+"parte": 0.01,
+"teja": 0.15
+}
+],
+"3380612XG9838A": [
+{
+"color": "#a59281",
+"parte": 0.33,
+"teja": 0.22
+},
+{
+"color": "#aa9686",
+"parte": 0.29,
+"teja": 0.21
+},
+{
+"color": "#9f8c7d",
+"parte": 0.24,
+"teja": 0.21
+},
+{
+"color": "#988577",
+"parte": 0.11,
+"teja": 0.22
+},
+{
+"color": "#8f7c6e",
+"parte": 0.03,
+"teja": 0.23
+}
+],
+"3380613XG9838A": [
+{
+"color": "#a58278",
+"parte": 0.36,
+"teja": 0.27
+},
+{
+"color": "#946f67",
+"parte": 0.23,
+"teja": 0.3
+},
+{
+"color": "#aa887d",
+"parte": 0.22,
+"teja": 0.26
+},
+{
+"color": "#9e7a71",
+"parte": 0.19,
+"teja": 0.29
+},
+{
+"color": "#c0a097",
+"parte": 0.0,
+"teja": 0.22
+}
+],
+"3381901XG9838A": [
+{
+"color": "#b49683",
+"parte": 0.4,
+"teja": 0.27
+},
+{
+"color": "#af9280",
+"parte": 0.35,
+"teja": 0.27
+},
+{
+"color": "#a68c7b",
+"parte": 0.14,
+"teja": 0.26
+},
+{
+"color": "#9a8373",
+"parte": 0.06,
+"teja": 0.25
+},
+{
+"color": "#8d7668",
+"parte": 0.05,
+"teja": 0.26
+}
+],
+"3381902XG9838A": [
+{
+"color": "#d3d6d3",
+"parte": 0.49,
+"teja": 0.0
+},
+{
+"color": "#9f8c7c",
+"parte": 0.21,
+"teja": 0.22
+},
+{
+"color": "#92776b",
+"parte": 0.18,
+"teja": 0.27
+},
+{
+"color": "#ac9d8f",
+"parte": 0.09,
+"teja": 0.17
+},
+{
+"color": "#473933",
+"parte": 0.03,
+"teja": 0.28
+}
+],
+"3381903XG9838A": [
+{
+"color": "#8b796c",
+"parte": 0.44,
+"teja": 0.22
+},
+{
+"color": "#d9dcd8",
+"parte": 0.26,
+"teja": 0.0
+},
+{
+"color": "#9c8b7e",
+"parte": 0.26,
+"teja": 0.2
+},
+{
+"color": "#b8b4ab",
+"parte": 0.03,
+"teja": 0.07
+},
+{
+"color": "#4d4033",
+"parte": 0.01,
+"teja": 0.34
+}
+],
+"3381906XG9838A": [
+{
+"color": "#9b8c7e",
+"parte": 0.39,
+"teja": 0.18
+},
+{
+"color": "#8c7d73",
+"parte": 0.3,
+"teja": 0.18
+},
+{
+"color": "#ad9f92",
+"parte": 0.24,
+"teja": 0.15
+},
+{
+"color": "#6e665f",
+"parte": 0.05,
+"teja": 0.13
+},
+{
+"color": "#4c3d35",
+"parte": 0.02,
+"teja": 0.3
+}
+],
+"3381908XG9838A": [
+{
+"color": "#a59484",
+"parte": 0.54,
+"teja": 0.2
+},
+{
+"color": "#8f7f72",
+"parte": 0.19,
+"teja": 0.21
+},
+{
+"color": "#b5a697",
+"parte": 0.17,
+"teja": 0.16
+},
+{
+"color": "#6b6158",
+"parte": 0.06,
+"teja": 0.18
+},
+{
+"color": "#4f4136",
+"parte": 0.04,
+"teja": 0.31
+}
+],
+"3476301XG9837E": [
+{
+"color": "#ada69a",
+"parte": 0.38,
+"teja": 0.11
+},
+{
+"color": "#d4d4cf",
+"parte": 0.33,
+"teja": 0.03
+},
+{
+"color": "#585952",
+"parte": 0.11,
+"teja": 0.07
+},
+{
+"color": "#403c35",
+"parte": 0.09,
+"teja": 0.17
+},
+{
+"color": "#84827b",
+"parte": 0.09,
+"teja": 0.07
+}
+],
+"3476302XG9837E": [
+{
+"color": "#bdb8ae",
+"parte": 0.4,
+"teja": 0.08
+},
+{
+"color": "#aaa59b",
+"parte": 0.28,
+"teja": 0.08
+},
+{
+"color": "#46423d",
+"parte": 0.12,
+"teja": 0.13
+},
+{
+"color": "#cfccc5",
+"parte": 0.11,
+"teja": 0.05
+},
+{
+"color": "#746f6a",
+"parte": 0.08,
+"teja": 0.09
+}
+],
+"3476303XG9837E": [
+{
+"color": "#d0ccc5",
+"parte": 0.45,
+"teja": 0.05
+},
+{
+"color": "#9f9a8f",
+"parte": 0.26,
+"teja": 0.1
+},
+{
+"color": "#b9b6af",
+"parte": 0.18,
+"teja": 0.05
+},
+{
+"color": "#474440",
+"parte": 0.06,
+"teja": 0.11
+},
+{
+"color": "#76736c",
+"parte": 0.05,
+"teja": 0.09
+}
+],
+"3477402XG9837G": [
+{
+"color": "#ceccc6",
+"parte": 0.42,
+"teja": 0.04
+},
+{
+"color": "#ddd9d2",
+"parte": 0.35,
+"teja": 0.05
+},
+{
+"color": "#b3b0a9",
+"parte": 0.13,
+"teja": 0.06
+},
+{
+"color": "#423f42",
+"parte": 0.06,
+"teja": -0.0
+},
+{
+"color": "#86847f",
+"parte": 0.05,
+"teja": 0.05
+}
+],
+"3477601XG9837E": [
+{
+"color": "#ccc9c4",
+"parte": 0.41,
+"teja": 0.04
+},
+{
+"color": "#b3afa7",
+"parte": 0.29,
+"teja": 0.07
+},
+{
+"color": "#635e5c",
+"parte": 0.1,
+"teja": 0.08
+},
+{
+"color": "#918c86",
+"parte": 0.1,
+"teja": 0.08
+},
+{
+"color": "#47413e",
+"parte": 0.1,
+"teja": 0.12
+}
+],
+"3477602XG9837E": [
+{
+"color": "#ada79b",
+"parte": 0.46,
+"teja": 0.11
+},
+{
+"color": "#beb8ad",
+"parte": 0.3,
+"teja": 0.09
+},
+{
+"color": "#e3e0d9",
+"parte": 0.11,
+"teja": 0.04
+},
+{
+"color": "#8c877d",
+"parte": 0.1,
+"teja": 0.11
+},
+{
+"color": "#534e46",
+"parte": 0.04,
+"teja": 0.15
+}
+],
+"3477603XG9837E": [
+{
+"color": "#aba499",
+"parte": 0.51,
+"teja": 0.1
+},
+{
+"color": "#beb9af",
+"parte": 0.21,
+"teja": 0.08
+},
+{
+"color": "#969085",
+"parte": 0.11,
+"teja": 0.11
+},
+{
+"color": "#5d564e",
+"parte": 0.1,
+"teja": 0.16
+},
+{
+"color": "#d2cfc5",
+"parte": 0.07,
+"teja": 0.06
+}
+],
+"3477604XG9837E": [
+{
+"color": "#c8c7c1",
+"parte": 0.35,
+"teja": 0.04
+},
+{
+"color": "#44423f",
+"parte": 0.22,
+"teja": 0.08
+},
+{
+"color": "#d9d9d4",
+"parte": 0.19,
+"teja": 0.02
+},
+{
+"color": "#9f9d97",
+"parte": 0.12,
+"teja": 0.05
+},
+{
+"color": "#6e6d6c",
+"parte": 0.12,
+"teja": 0.03
+}
+],
+"3477605XG9837E": [
+{
+"color": "#8d8b85",
+"parte": 0.37,
+"teja": 0.05
+},
+{
+"color": "#545657",
+"parte": 0.21,
+"teja": -0.03
+},
+{
+"color": "#6e6f6e",
+"parte": 0.18,
+"teja": -0.0
+},
+{
+"color": "#a4a49f",
+"parte": 0.14,
+"teja": 0.03
+},
+{
+"color": "#d5d6d3",
+"parte": 0.09,
+"teja": 0.01
+}
+],
+"3576319XG9837F": [
+{
+"color": "#97897f",
+"parte": 0.36,
+"teja": 0.16
+},
+{
+"color": "#9d8f85",
+"parte": 0.28,
+"teja": 0.15
+},
+{
+"color": "#908178",
+"parte": 0.2,
+"teja": 0.16
+},
+{
+"color": "#a39691",
+"parte": 0.1,
+"teja": 0.11
+},
+{
+"color": "#afa39e",
+"parte": 0.05,
+"teja": 0.09
+}
+],
+"3576320XG9837F": [
+{
+"color": "#aea99f",
+"parte": 0.5,
+"teja": 0.09
+},
+{
+"color": "#998c80",
+"parte": 0.25,
+"teja": 0.16
+},
+{
+"color": "#cccdc5",
+"parte": 0.13,
+"teja": 0.03
+},
+{
+"color": "#3d3e38",
+"parte": 0.06,
+"teja": 0.08
+},
+{
+"color": "#5d605a",
+"parte": 0.06,
+"teja": 0.04
+}
+],
+"3576321XG9837F": [
+{
+"color": "#ada89d",
+"parte": 0.75,
+"teja": 0.09
+},
+{
+"color": "#bab6ad",
+"parte": 0.15,
+"teja": 0.07
+},
+{
+"color": "#817d76",
+"parte": 0.04,
+"teja": 0.09
+},
+{
+"color": "#d5d1c7",
+"parte": 0.04,
+"teja": 0.07
+},
+{
+"color": "#3d3a3a",
+"parte": 0.03,
+"teja": 0.04
+}
+],
+"3576323XG9837F": [
+{
+"color": "#dadad4",
+"parte": 0.36,
+"teja": 0.03
+},
+{
+"color": "#c5c4be",
+"parte": 0.25,
+"teja": 0.04
+},
+{
+"color": "#aba79e",
+"parte": 0.22,
+"teja": 0.08
+},
+{
+"color": "#4c483f",
+"parte": 0.1,
+"teja": 0.16
+},
+{
+"color": "#7c7871",
+"parte": 0.07,
+"teja": 0.09
+}
+],
+"3577301XG9837G": [
+{
+"color": "#97897b",
+"parte": 0.4,
+"teja": 0.19
+},
+{
+"color": "#887b6e",
+"parte": 0.39,
+"teja": 0.19
+},
+{
+"color": "#bab1a6",
+"parte": 0.09,
+"teja": 0.11
+},
+{
+"color": "#dbd1c7",
+"parte": 0.08,
+"teja": 0.09
+},
+{
+"color": "#61594d",
+"parte": 0.05,
+"teja": 0.21
+}
+],
+"3577302XG9837G": [
+{
+"color": "#908379",
+"parte": 0.52,
+"teja": 0.16
+},
+{
+"color": "#7e746b",
+"parte": 0.25,
+"teja": 0.15
+},
+{
+"color": "#d9d3cc",
+"parte": 0.1,
+"teja": 0.06
+},
+{
+"color": "#b3aca5",
+"parte": 0.1,
+"teja": 0.08
+},
+{
+"color": "#443f37",
+"parte": 0.03,
+"teja": 0.2
+}
+],
+"3577303XG9837H": [
+{
+"color": "#97887c",
+"parte": 0.49,
+"teja": 0.18
+},
+{
+"color": "#897c71",
+"parte": 0.34,
+"teja": 0.18
+},
+{
+"color": "#676259",
+"parte": 0.07,
+"teja": 0.14
+},
+{
+"color": "#b3a99e",
+"parte": 0.06,
+"teja": 0.11
+},
+{
+"color": "#dad0c6",
+"parte": 0.04,
+"teja": 0.1
+}
+],
+"3577304XG9837H": [
+{
+"color": "#988a7c",
+"parte": 0.54,
+"teja": 0.18
+},
+{
+"color": "#83796d",
+"parte": 0.28,
+"teja": 0.17
+},
+{
+"color": "#b2a89d",
+"parte": 0.08,
+"teja": 0.12
+},
+{
+"color": "#504a3e",
+"parte": 0.05,
+"teja": 0.23
+},
+{
+"color": "#dfd7cc",
+"parte": 0.05,
+"teja": 0.09
+}
+],
+"3577305XG9837H": [
+{
+"color": "#958980",
+"parte": 0.33,
+"teja": 0.14
+},
+{
+"color": "#83786f",
+"parte": 0.31,
+"teja": 0.15
+},
+{
+"color": "#4c4948",
+"parte": 0.16,
+"teja": 0.05
+},
+{
+"color": "#eae8e4",
+"parte": 0.11,
+"teja": 0.03
+},
+{
+"color": "#bdbab4",
+"parte": 0.1,
+"teja": 0.05
+}
+],
+"3577306XG9837H": [
+{
+"color": "#938478",
+"parte": 0.61,
+"teja": 0.19
+},
+{
+"color": "#817368",
+"parte": 0.24,
+"teja": 0.19
+},
+{
+"color": "#ded7ce",
+"parte": 0.07,
+"teja": 0.07
+},
+{
+"color": "#b6ada3",
+"parte": 0.06,
+"teja": 0.1
+},
+{
+"color": "#433a31",
+"parte": 0.02,
+"teja": 0.27
+}
+],
+"3577307XG9837H": [
+{
+"color": "#998a7e",
+"parte": 0.47,
+"teja": 0.18
+},
+{
+"color": "#8b7e73",
+"parte": 0.34,
+"teja": 0.17
+},
+{
+"color": "#afa49b",
+"parte": 0.09,
+"teja": 0.11
+},
+{
+"color": "#cac2bc",
+"parte": 0.06,
+"teja": 0.07
+},
+{
+"color": "#5d554f",
+"parte": 0.04,
+"teja": 0.15
+}
+],
+"3577308XG9837H": [
+{
+"color": "#9e9082",
+"parte": 0.48,
+"teja": 0.17
+},
+{
+"color": "#8d8077",
+"parte": 0.35,
+"teja": 0.16
+},
+{
+"color": "#eee7df",
+"parte": 0.07,
+"teja": 0.06
+},
+{
+"color": "#beb4ac",
+"parte": 0.06,
+"teja": 0.1
+},
+{
+"color": "#494037",
+"parte": 0.03,
+"teja": 0.24
+}
+],
+"3577309XG9837H": [
+{
+"color": "#a69a8b",
+"parte": 0.37,
+"teja": 0.16
+},
+{
+"color": "#94897c",
+"parte": 0.27,
+"teja": 0.17
+},
+{
+"color": "#7f756b",
+"parte": 0.18,
+"teja": 0.16
+},
+{
+"color": "#b9ada0",
+"parte": 0.13,
+"teja": 0.14
+},
+{
+"color": "#564c42",
+"parte": 0.05,
+"teja": 0.24
+}
+],
+"3577310XG9837H": [
+{
+"color": "#908478",
+"parte": 0.47,
+"teja": 0.17
+},
+{
+"color": "#9b8e82",
+"parte": 0.22,
+"teja": 0.16
+},
+{
+"color": "#b4b0a8",
+"parte": 0.16,
+"teja": 0.07
+},
+{
+"color": "#83786d",
+"parte": 0.09,
+"teja": 0.17
+},
+{
+"color": "#dbd3c9",
+"parte": 0.05,
+"teja": 0.08
+}
+],
+"3577311XG9837H": [
+{
+"color": "#a27c70",
+"parte": 0.37,
+"teja": 0.31
+},
+{
+"color": "#906f64",
+"parte": 0.25,
+"teja": 0.3
+},
+{
+"color": "#af897a",
+"parte": 0.24,
+"teja": 0.3
+},
+{
+"color": "#be9d8a",
+"parte": 0.11,
+"teja": 0.27
+},
+{
+"color": "#6c4b41",
+"parte": 0.03,
+"teja": 0.4
+}
+],
+"3577312XG9837H": [
+{
+"color": "#887c70",
+"parte": 0.45,
+"teja": 0.18
+},
+{
+"color": "#96887c",
+"parte": 0.43,
+"teja": 0.17
+},
+{
+"color": "#b5aca1",
+"parte": 0.06,
+"teja": 0.11
+},
+{
+"color": "#dbd2c9",
+"parte": 0.04,
+"teja": 0.08
+},
+{
+"color": "#4c4139",
+"parte": 0.03,
+"teja": 0.26
+}
+],
+"3577313XG9837H": [
+{
+"color": "#8d8075",
+"parte": 0.52,
+"teja": 0.17
+},
+{
+"color": "#978a7f",
+"parte": 0.32,
+"teja": 0.16
+},
+{
+"color": "#b9b1a8",
+"parte": 0.07,
+"teja": 0.09
+},
+{
+"color": "#e1dbd3",
+"parte": 0.06,
+"teja": 0.06
+},
+{
+"color": "#72675e",
+"parte": 0.04,
+"teja": 0.17
+}
+],
+"3577314XG9837H": [
+{
+"color": "#8f8277",
+"parte": 0.69,
+"teja": 0.17
+},
+{
+"color": "#a1958a",
+"parte": 0.11,
+"teja": 0.14
+},
+{
+"color": "#7d7166",
+"parte": 0.1,
+"teja": 0.18
+},
+{
+"color": "#c1b6ad",
+"parte": 0.07,
+"teja": 0.1
+},
+{
+"color": "#4c4139",
+"parte": 0.03,
+"teja": 0.25
+}
+],
+"3577315XG9837G": [
+{
+"color": "#92857a",
+"parte": 0.43,
+"teja": 0.16
+},
+{
+"color": "#85796f",
+"parte": 0.31,
+"teja": 0.17
+},
+{
+"color": "#b3aba3",
+"parte": 0.09,
+"teja": 0.09
+},
+{
+"color": "#d7d0c8",
+"parte": 0.09,
+"teja": 0.07
+},
+{
+"color": "#4b4540",
+"parte": 0.07,
+"teja": 0.14
+}
+],
+"3577316XG9837G": [
+{
+"color": "#86796f",
+"parte": 0.49,
+"teja": 0.17
+},
+{
+"color": "#94857b",
+"parte": 0.39,
+"teja": 0.17
+},
+{
+"color": "#b2a59b",
+"parte": 0.06,
+"teja": 0.13
+},
+{
+"color": "#dfd5cc",
+"parte": 0.03,
+"teja": 0.08
+},
+{
+"color": "#4f433a",
+"parte": 0.02,
+"teja": 0.27
+}
+],
+"3578901XG9837H": [
+{
+"color": "#867970",
+"parte": 0.4,
+"teja": 0.17
+},
+{
+"color": "#9c8e81",
+"parte": 0.33,
+"teja": 0.18
+},
+{
+"color": "#776c64",
+"parte": 0.13,
+"teja": 0.16
+},
+{
+"color": "#b6aea4",
+"parte": 0.09,
+"teja": 0.09
+},
+{
+"color": "#dcd4ca",
+"parte": 0.05,
+"teja": 0.08
+}
+],
+"3578902XG9837H": [
+{
+"color": "#85786d",
+"parte": 0.45,
+"teja": 0.18
+},
+{
+"color": "#9b8c7f",
+"parte": 0.33,
+"teja": 0.18
+},
+{
+"color": "#d8d0c6",
+"parte": 0.1,
+"teja": 0.08
+},
+{
+"color": "#b7aea5",
+"parte": 0.08,
+"teja": 0.1
+},
+{
+"color": "#5c5850",
+"parte": 0.04,
+"teja": 0.12
+}
+],
+"3578903XG9837H": [
+{
+"color": "#83746a",
+"parte": 0.43,
+"teja": 0.19
+},
+{
+"color": "#99887c",
+"parte": 0.29,
+"teja": 0.19
+},
+{
+"color": "#a8988e",
+"parte": 0.17,
+"teja": 0.15
+},
+{
+"color": "#c0b6ad",
+"parte": 0.09,
+"teja": 0.1
+},
+{
+"color": "#4f4740",
+"parte": 0.01,
+"teja": 0.19
+}
+],
+"3578904XG9837H": [
+{
+"color": "#9a8c80",
+"parte": 0.34,
+"teja": 0.17
+},
+{
+"color": "#86796f",
+"parte": 0.33,
+"teja": 0.17
+},
+{
+"color": "#776c63",
+"parte": 0.13,
+"teja": 0.17
+},
+{
+"color": "#b3aea7",
+"parte": 0.12,
+"teja": 0.07
+},
+{
+"color": "#dcd5cc",
+"parte": 0.08,
+"teja": 0.07
+}
+],
+"3578905XG9837H": [
+{
+"color": "#82756b",
+"parte": 0.45,
+"teja": 0.17
+},
+{
+"color": "#96887c",
+"parte": 0.35,
+"teja": 0.17
+},
+{
+"color": "#a89e95",
+"parte": 0.1,
+"teja": 0.12
+},
+{
+"color": "#c4beb6",
+"parte": 0.08,
+"teja": 0.07
+},
+{
+"color": "#564d47",
+"parte": 0.02,
+"teja": 0.18
+}
+],
+"3578906XG9837H": [
+{
+"color": "#80756d",
+"parte": 0.5,
+"teja": 0.15
+},
+{
+"color": "#9a8d84",
+"parte": 0.24,
+"teja": 0.14
+},
+{
+"color": "#575453",
+"parte": 0.09,
+"teja": 0.04
+},
+{
+"color": "#dbd6ce",
+"parte": 0.09,
+"teja": 0.06
+},
+{
+"color": "#b5aea6",
+"parte": 0.08,
+"teja": 0.08
+}
+],
+"3578907XG9837H": [
+{
+"color": "#84786e",
+"parte": 0.41,
+"teja": 0.17
+},
+{
+"color": "#9d8d81",
+"parte": 0.35,
+"teja": 0.18
+},
+{
+"color": "#73685f",
+"parte": 0.1,
+"teja": 0.17
+},
+{
+"color": "#bbb2ab",
+"parte": 0.08,
+"teja": 0.09
+},
+{
+"color": "#ddd4cd",
+"parte": 0.06,
+"teja": 0.07
+}
+],
+"3578908XG9837H": [
+{
+"color": "#9e8f83",
+"parte": 0.32,
+"teja": 0.17
+},
+{
+"color": "#8b7d73",
+"parte": 0.31,
+"teja": 0.17
+},
+{
+"color": "#7e7369",
+"parte": 0.21,
+"teja": 0.17
+},
+{
+"color": "#b9b0a6",
+"parte": 0.09,
+"teja": 0.1
+},
+{
+"color": "#dbd4cb",
+"parte": 0.07,
+"teja": 0.07
+}
+],
+"3578909XG9837H": [
+{
+"color": "#9d8c7f",
+"parte": 0.39,
+"teja": 0.19
+},
+{
+"color": "#867970",
+"parte": 0.32,
+"teja": 0.16
+},
+{
+"color": "#756b63",
+"parte": 0.15,
+"teja": 0.15
+},
+{
+"color": "#afa59c",
+"parte": 0.08,
+"teja": 0.11
+},
+{
+"color": "#d4cbc3",
+"parte": 0.06,
+"teja": 0.08
+}
+],
+"3578910XG9837H": [
+{
+"color": "#9b8b7e",
+"parte": 0.42,
+"teja": 0.19
+},
+{
+"color": "#7f746b",
+"parte": 0.34,
+"teja": 0.16
+},
+{
+"color": "#a99f95",
+"parte": 0.13,
+"teja": 0.11
+},
+{
+"color": "#c3bab1",
+"parte": 0.08,
+"teja": 0.09
+},
+{
+"color": "#3b3a36",
+"parte": 0.03,
+"teja": 0.1
+}
+],
+"3578911XG9837H": [
+{
+"color": "#9a8177",
+"parte": 0.47,
+"teja": 0.22
+},
+{
+"color": "#7e6c64",
+"parte": 0.31,
+"teja": 0.2
+},
+{
+"color": "#b3a8a1",
+"parte": 0.11,
+"teja": 0.1
+},
+{
+"color": "#d7cdc7",
+"parte": 0.08,
+"teja": 0.07
+},
+{
+"color": "#453831",
+"parte": 0.02,
+"teja": 0.3
+}
+],
+"3578912XG9837H": [
+{
+"color": "#9c8a7c",
+"parte": 0.38,
+"teja": 0.21
+},
+{
+"color": "#8c7c71",
+"parte": 0.31,
+"teja": 0.19
+},
+{
+"color": "#7f7065",
+"parte": 0.16,
+"teja": 0.21
+},
+{
+"color": "#a69588",
+"parte": 0.14,
+"teja": 0.18
+},
+{
+"color": "#473b34",
+"parte": 0.01,
+"teja": 0.27
+}
+],
+"3578913XG9837H": [
+{
+"color": "#8a7d74",
+"parte": 0.31,
+"teja": 0.16
+},
+{
+"color": "#786e66",
+"parte": 0.26,
+"teja": 0.16
+},
+{
+"color": "#a29890",
+"parte": 0.2,
+"teja": 0.11
+},
+{
+"color": "#544d49",
+"parte": 0.11,
+"teja": 0.13
+},
+{
+"color": "#c9c2bc",
+"parte": 0.11,
+"teja": 0.07
+}
+],
+"3578914XG9837H": [
+{
+"color": "#9c8c7f",
+"parte": 0.41,
+"teja": 0.18
+},
+{
+"color": "#82756d",
+"parte": 0.35,
+"teja": 0.17
+},
+{
+"color": "#b7afa8",
+"parte": 0.12,
+"teja": 0.08
+},
+{
+"color": "#d8d0c9",
+"parte": 0.08,
+"teja": 0.07
+},
+{
+"color": "#5a4f4a",
+"parte": 0.04,
+"teja": 0.17
+}
+],
+"3578915XG9837H": [
+{
+"color": "#9e8e80",
+"parte": 0.37,
+"teja": 0.19
+},
+{
+"color": "#897c72",
+"parte": 0.29,
+"teja": 0.17
+},
+{
+"color": "#7b6f66",
+"parte": 0.18,
+"teja": 0.17
+},
+{
+"color": "#b2a79e",
+"parte": 0.08,
+"teja": 0.11
+},
+{
+"color": "#cbc2ba",
+"parte": 0.07,
+"teja": 0.08
+}
+],
+"3578916XG9837H": [
+{
+"color": "#857970",
+"parte": 0.37,
+"teja": 0.16
+},
+{
+"color": "#9d8f83",
+"parte": 0.3,
+"teja": 0.16
+},
+{
+"color": "#beb6af",
+"parte": 0.13,
+"teja": 0.08
+},
+{
+"color": "#e4ded7",
+"parte": 0.1,
+"teja": 0.06
+},
+{
+"color": "#5b5758",
+"parte": 0.09,
+"teja": 0.03
+}
+],
+"3579901XG9837H": [
+{
+"color": "#8a7c72",
+"parte": 0.48,
+"teja": 0.17
+},
+{
+"color": "#9f8f82",
+"parte": 0.42,
+"teja": 0.18
+},
+{
+"color": "#baaea5",
+"parte": 0.06,
+"teja": 0.11
+},
+{
+"color": "#71665d",
+"parte": 0.02,
+"teja": 0.18
+},
+{
+"color": "#ddd1c9",
+"parte": 0.02,
+"teja": 0.09
+}
+],
+"3579902XG9837H": [
+{
+"color": "#897c71",
+"parte": 0.4,
+"teja": 0.17
+},
+{
+"color": "#9c8d7f",
+"parte": 0.34,
+"teja": 0.18
+},
+{
+"color": "#7c7065",
+"parte": 0.17,
+"teja": 0.18
+},
+{
+"color": "#b5a99d",
+"parte": 0.06,
+"teja": 0.13
+},
+{
+"color": "#d9cdc2",
+"parte": 0.03,
+"teja": 0.11
+}
+],
+"3579903XG9837H": [
+{
+"color": "#988a7d",
+"parte": 0.37,
+"teja": 0.18
+},
+{
+"color": "#867970",
+"parte": 0.32,
+"teja": 0.16
+},
+{
+"color": "#7a6f65",
+"parte": 0.18,
+"teja": 0.17
+},
+{
+"color": "#aea498",
+"parte": 0.07,
+"teja": 0.13
+},
+{
+"color": "#cbc2b6",
+"parte": 0.05,
+"teja": 0.1
+}
+],
+"3579904XG9837H": [
+{
+"color": "#84776d",
+"parte": 0.42,
+"teja": 0.18
+},
+{
+"color": "#9a897d",
+"parte": 0.37,
+"teja": 0.19
+},
+{
+"color": "#766961",
+"parte": 0.11,
+"teja": 0.18
+},
+{
+"color": "#b8aea3",
+"parte": 0.08,
+"teja": 0.12
+},
+{
+"color": "#dbd0c7",
+"parte": 0.03,
+"teja": 0.09
+}
+],
+"3579905XG9837H": [
+{
+"color": "#81756c",
+"parte": 0.49,
+"teja": 0.17
+},
+{
+"color": "#97897d",
+"parte": 0.34,
+"teja": 0.17
+},
+{
+"color": "#dcd6cf",
+"parte": 0.07,
+"teja": 0.06
+},
+{
+"color": "#b6ada6",
+"parte": 0.07,
+"teja": 0.09
+},
+{
+"color": "#424341",
+"parte": 0.04,
+"teja": 0.02
+}
+],
+"3579906XG9837G": [
+{
+"color": "#98897b",
+"parte": 0.34,
+"teja": 0.19
+},
+{
+"color": "#857970",
+"parte": 0.34,
+"teja": 0.16
+},
+{
+"color": "#7a6f66",
+"parte": 0.2,
+"teja": 0.17
+},
+{
+"color": "#aea094",
+"parte": 0.08,
+"teja": 0.15
+},
+{
+"color": "#d0c2b7",
+"parte": 0.03,
+"teja": 0.12
+}
+],
+"3579907XG9837G": [
+{
+"color": "#80746a",
+"parte": 0.5,
+"teja": 0.17
+},
+{
+"color": "#9b8c7f",
+"parte": 0.35,
+"teja": 0.18
+},
+{
+"color": "#b9b0a5",
+"parte": 0.08,
+"teja": 0.11
+},
+{
+"color": "#4d4740",
+"parte": 0.05,
+"teja": 0.17
+},
+{
+"color": "#dcd3ca",
+"parte": 0.03,
+"teja": 0.08
+}
+],
+"3579908XG9837G": [
+{
+"color": "#7f766d",
+"parte": 0.41,
+"teja": 0.15
+},
+{
+"color": "#9b8f84",
+"parte": 0.29,
+"teja": 0.15
+},
+{
+"color": "#595756",
+"parte": 0.11,
+"teja": 0.03
+},
+{
+"color": "#b9b4ad",
+"parte": 0.1,
+"teja": 0.07
+},
+{
+"color": "#d9d5cd",
+"parte": 0.08,
+"teja": 0.05
+}
+],
+"3579909XG9837G": [
+{
+"color": "#99897d",
+"parte": 0.44,
+"teja": 0.19
+},
+{
+"color": "#80746a",
+"parte": 0.34,
+"teja": 0.17
+},
+{
+"color": "#a99f95",
+"parte": 0.13,
+"teja": 0.12
+},
+{
+"color": "#473f3c",
+"parte": 0.04,
+"teja": 0.15
+},
+{
+"color": "#c5bcb1",
+"parte": 0.04,
+"teja": 0.1
+}
+],
+"3579910XG9837G": [
+{
+"color": "#7b7169",
+"parte": 0.4,
+"teja": 0.15
+},
+{
+"color": "#958679",
+"parte": 0.4,
+"teja": 0.19
+},
+{
+"color": "#a69f97",
+"parte": 0.08,
+"teja": 0.09
+},
+{
+"color": "#c3bcb5",
+"parte": 0.06,
+"teja": 0.07
+},
+{
+"color": "#454440",
+"parte": 0.06,
+"teja": 0.08
+}
+],
+"3579911XG9837G": [
+{
+"color": "#9a8a7e",
+"parte": 0.41,
+"teja": 0.18
+},
+{
+"color": "#7f7369",
+"parte": 0.35,
+"teja": 0.17
+},
+{
+"color": "#aba095",
+"parte": 0.13,
+"teja": 0.13
+},
+{
+"color": "#c8bfb5",
+"parte": 0.06,
+"teja": 0.1
+},
+{
+"color": "#41413e",
+"parte": 0.05,
+"teja": 0.04
+}
+],
+"3579912XG9837H": [
+{
+"color": "#84786e",
+"parte": 0.39,
+"teja": 0.16
+},
+{
+"color": "#9b8c7f",
+"parte": 0.39,
+"teja": 0.18
+},
+{
+"color": "#b3aca3",
+"parte": 0.09,
+"teja": 0.09
+},
+{
+"color": "#d5cfc6",
+"parte": 0.08,
+"teja": 0.07
+},
+{
+"color": "#635d56",
+"parte": 0.04,
+"teja": 0.14
+}
+],
+"3579913XG9837H": [
+{
+"color": "#a08e7f",
+"parte": 0.42,
+"teja": 0.21
+},
+{
+"color": "#83766d",
+"parte": 0.4,
+"teja": 0.17
+},
+{
+"color": "#b6a79a",
+"parte": 0.1,
+"teja": 0.15
+},
+{
+"color": "#dacfc5",
+"parte": 0.05,
+"teja": 0.1
+},
+{
+"color": "#4b3f39",
+"parte": 0.03,
+"teja": 0.24
+}
+],
+"3579914XG9837H": [
+{
+"color": "#9e8e81",
+"parte": 0.35,
+"teja": 0.18
+},
+{
+"color": "#8f8276",
+"parte": 0.33,
+"teja": 0.17
+},
+{
+"color": "#80756c",
+"parte": 0.17,
+"teja": 0.16
+},
+{
+"color": "#b6ada4",
+"parte": 0.08,
+"teja": 0.1
+},
+{
+"color": "#dbd4cd",
+"parte": 0.07,
+"teja": 0.07
+}
+],
+"3579915XG9837G": [
+{
+"color": "#98887b",
+"parte": 0.68,
+"teja": 0.19
+},
+{
+"color": "#b5aaa0",
+"parte": 0.13,
+"teja": 0.11
+},
+{
+"color": "#dcd5cc",
+"parte": 0.11,
+"teja": 0.07
+},
+{
+"color": "#383534",
+"parte": 0.05,
+"teja": 0.07
+},
+{
+"color": "#6e655c",
+"parte": 0.04,
+"teja": 0.16
+}
+],
+"3579916XG9837G": [
+{
+"color": "#908377",
+"parte": 0.66,
+"teja": 0.17
+},
+{
+"color": "#9e9388",
+"parte": 0.2,
+"teja": 0.14
+},
+{
+"color": "#c0b9b2",
+"parte": 0.09,
+"teja": 0.07
+},
+{
+"color": "#e7e1da",
+"parte": 0.05,
+"teja": 0.05
+},
+{
+"color": "#524940",
+"parte": 0.01,
+"teja": 0.22
+}
+],
+"3579917XG9837G": [
+{
+"color": "#968679",
+"parte": 0.61,
+"teja": 0.19
+},
+{
+"color": "#85786d",
+"parte": 0.2,
+"teja": 0.18
+},
+{
+"color": "#aa9e93",
+"parte": 0.1,
+"teja": 0.13
+},
+{
+"color": "#d2c8bf",
+"parte": 0.08,
+"teja": 0.09
+},
+{
+"color": "#534438",
+"parte": 0.01,
+"teja": 0.32
+}
+],
+"3579918XG9837G": [
+{
+"color": "#918377",
+"parte": 0.52,
+"teja": 0.18
+},
+{
+"color": "#84786d",
+"parte": 0.28,
+"teja": 0.18
+},
+{
+"color": "#a99e93",
+"parte": 0.13,
+"teja": 0.13
+},
+{
+"color": "#cbc0b5",
+"parte": 0.05,
+"teja": 0.11
+},
+{
+"color": "#4b443e",
+"parte": 0.03,
+"teja": 0.17
+}
+],
+"3579919XG9837G": [
+{
+"color": "#8c7c71",
+"parte": 0.46,
+"teja": 0.19
+},
+{
+"color": "#99897c",
+"parte": 0.31,
+"teja": 0.19
+},
+{
+"color": "#7c6b60",
+"parte": 0.09,
+"teja": 0.22
+},
+{
+"color": "#b2a399",
+"parte": 0.08,
+"teja": 0.14
+},
+{
+"color": "#cec3b9",
+"parte": 0.05,
+"teja": 0.1
+}
+],
+"3678206XG9837H": [
+{
+"color": "#877c73",
+"parte": 0.44,
+"teja": 0.15
+},
+{
+"color": "#9e9188",
+"parte": 0.37,
+"teja": 0.14
+},
+{
+"color": "#e2dcd5",
+"parte": 0.09,
+"teja": 0.06
+},
+{
+"color": "#bcb4ac",
+"parte": 0.07,
+"teja": 0.08
+},
+{
+"color": "#665d54",
+"parte": 0.02,
+"teja": 0.17
+}
+],
+"3678207XG9837H": [
+{
+"color": "#897c72",
+"parte": 0.37,
+"teja": 0.16
+},
+{
+"color": "#9e8e82",
+"parte": 0.34,
+"teja": 0.18
+},
+{
+"color": "#796d63",
+"parte": 0.14,
+"teja": 0.18
+},
+{
+"color": "#b9afa6",
+"parte": 0.08,
+"teja": 0.1
+},
+{
+"color": "#ddd5cc",
+"parte": 0.07,
+"teja": 0.08
+}
+],
+"3678208XG9837H": [
+{
+"color": "#867a71",
+"parte": 0.35,
+"teja": 0.16
+},
+{
+"color": "#9b8c80",
+"parte": 0.34,
+"teja": 0.18
+},
+{
+"color": "#7a6f66",
+"parte": 0.17,
+"teja": 0.16
+},
+{
+"color": "#b5aba3",
+"parte": 0.08,
+"teja": 0.1
+},
+{
+"color": "#d7cec5",
+"parte": 0.06,
+"teja": 0.09
+}
+],
+"3678209XG9837H": [
+{
+"color": "#9d8e81",
+"parte": 0.39,
+"teja": 0.18
+},
+{
+"color": "#80756c",
+"parte": 0.38,
+"teja": 0.16
+},
+{
+"color": "#b7afa6",
+"parte": 0.12,
+"teja": 0.09
+},
+{
+"color": "#d8d3ca",
+"parte": 0.09,
+"teja": 0.06
+},
+{
+"color": "#49433f",
+"parte": 0.02,
+"teja": 0.14
+}
+],
+"3678210XG9837H": [
+{
+"color": "#9f8f83",
+"parte": 0.39,
+"teja": 0.18
+},
+{
+"color": "#86796f",
+"parte": 0.35,
+"teja": 0.17
+},
+{
+"color": "#bab6af",
+"parte": 0.14,
+"teja": 0.06
+},
+{
+"color": "#e4ded6",
+"parte": 0.1,
+"teja": 0.06
+},
+{
+"color": "#403835",
+"parte": 0.03,
+"teja": 0.17
+}
+],
+"3678211XG9837H": [
+{
+"color": "#9d7a78",
+"parte": 0.32,
+"teja": 0.24
+},
+{
+"color": "#846966",
+"parte": 0.29,
+"teja": 0.23
+},
+{
+"color": "#504142",
+"parte": 0.21,
+"teja": 0.17
+},
+{
+"color": "#b19c9a",
+"parte": 0.09,
+"teja": 0.13
+},
+{
+"color": "#d7c9c7",
+"parte": 0.08,
+"teja": 0.08
+}
+],
+"3678212XG9837H": [
+{
+"color": "#9d8c7f",
+"parte": 0.44,
+"teja": 0.19
+},
+{
+"color": "#84766e",
+"parte": 0.4,
+"teja": 0.17
+},
+{
+"color": "#ac9f95",
+"parte": 0.08,
+"teja": 0.13
+},
+{
+"color": "#c2bcb5",
+"parte": 0.06,
+"teja": 0.07
+},
+{
+"color": "#463f3d",
+"parte": 0.01,
+"teja": 0.13
+}
+],
+"30036A00400097": [
+{
+"color": "#926e61",
+"parte": 0.45,
+"teja": 0.34
+},
+{
+"color": "#c4c8c5",
+"parte": 0.19,
+"teja": -0.01
+},
+{
+"color": "#a88373",
+"parte": 0.18,
+"teja": 0.32
+},
+{
+"color": "#d4d7d5",
+"parte": 0.09,
+"teja": -0.01
+},
+{
+"color": "#9ea39f",
+"parte": 0.08,
+"teja": -0.01
+}
+]
+}

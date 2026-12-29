@@ -1,0 +1,334 @@
+#c Avenida del Mirador, de oeste a este. x en la regla de franja/lamina con el desnivel del laser. Lado sur (acera rosa) y lado norte (via de servicio).
+calle Avenida del Mirador
+
+#c ---------------------------------------------------------------- lado sur, de oeste a este
+## 3378517 .9 reformada
+f A
+L 246.65,-277.97 225.65,-267.26
+t 23.58 muro 1.97 base=.88:blanco:cal encima=lamas:antracita
+v seto 0-23.58 1.9-2.95 f=.35
+c rotulo 21.1 .33 .58x.27 #2b3350 texto=AVENIDA_DEL_MIRADOR
+f C
+t 1.0 muro 1.98 blanco:cal
+c rotulo .1 1.05 .78x.36 #2b3350 texto=URBANIZACIÓN_VIRGEN_DE_LORETO
+f B
+t 2.1 muro 1.98 blanco:cal
+t 2.8 puerta 1.9 antracita hoja=lamas
+t 3.5 pilar 1.97 blanco:cal remate=redondo
+t 16.35 muro 1.7 base=.7:blanco:cal encima=lamas:antracita
+t 17.15 pilar 2.05 blanco:cal remate=redondo
+t 19.2 cochera 1.98 antracita hoja=lamas hojas=2
+t 19.95 pilar 2.1 blanco:cal remate=redondo
+t 21.2 pilar 1.95 blanco:cal remate=redondo
+c rotulo 4.0 .35 .4x.25 #2b3350 texto=CALLE_ISLAS_CÍES
+c escalon 2.0 0 .9x.2 #a9583f
+v seto 3.4-16.6 1.65-2.75 f=.25 follaje=#66803a
+v yuca 4.5-5.7 2.6-4.0 f=1.5
+v yuca 5.6-6.9 2.6-3.9 f=2
+v excelsa 6.4-7.6 2.6-4.4 f=2.5
+v buganvilla -.9-2.9 1.7-2.65 f=.3 flor=fucsia flores=.06
+v platanera 1.6-2.9 1.8-2.4 f=.5
+v pimentero 16.4-20.2 2.2-5.6 f=4 follaje=#93a05a denso=.5
+k blanco:cal teja:teja_marron remate=blanco petos=blanco aguas=perpendicular hastial=blanco
+q 16.6 3.9 .6 blanco f=7 forma=torre
+n Es la esquina del semáforo: murete blanco encalado, tres tablas anchas gris antracita con poste cada dos metros y un seto de ciprés espeso por encima; detrás asoman dos piñones blancos lisos.
+
+## 3378501 .9 retocada
+f A
+L 264.28,-287.70 246.55,-278.26
+t 2.67 cochera 1.9 blanco hoja=chapa hojas=1
+t 3.4 pilar 2.0 blanco:cal remate=redondo
+t 19.6 muro .87 blanco:cal
+t 20.09 pilar 2.15 blanco:cal remate=redondo
+v hiedra 3.35-19.75 .87-2.1 f=0 recortada follaje=#5d6b37
+v pindo 8.9-11.3 2.1-4.2 f=2.5 follaje=#8a9a4a
+v cheflera 11.0-13.2 2.1-4.2 f=2 follaje=#5f7a3a
+v olivo 13.4-19.8 2.1-4.3 f=2.5 follaje=#8f957f
+v buganvilla 16.8-20 2.1-3.0 f=1 flores=.05 follaje=#6b4a42
+v yuca 1.9-2.75 2.0-2.85 f=4
+k blanco:cal teja:teja_marron remate=blanco petos=blanco hastial=blanco
+q 8.1 4.35 .62 blanco f=9 forma=torre
+a 7.3 4.9 f=9
+h ventana 2.85 1.35 .45x.75 f=8 reja marco=blanco
+h ventana 3.55 1.35 .75x.75 f=8 reja marco=blanco
+n Portón blanco de chapa acanalada, pilar encalado de cabeza redonda y un seto de hiedra cortado a escuadra sobre el murete; detrás, la casa blanca con su chimenea alta.
+
+## 3378502 .9 igual
+f B
+t 2.25 muro 1.95 base=.92:blanco:cal encima=brezo:#5d4c42
+t 4.35 pilar 2.12 blanco:cal remate=redondo
+t 6.68 cochera 2.05 blanco hoja=chapa hojas=1
+t 8.11 pilar 2.1 blanco:cal remate=redondo
+c contador 7.05 .2 .7x.43 blanco
+v cheflera -.9-4.2 1.95-5.3 f=1.2 follaje=#5b6e33
+f A
+L 280.17,-300.39 271.56,-291.81
+e -1.45
+t -.95 pilar 2.05 blanco:cal remate=redondo
+t 12.3 muro 1.97 base=.95:blanco:cal encima=brezo:#5d4c42
+v cardon -1.5-1.2 1.95-3.95 f=1.3 follaje=#4a4a3c
+v pindo 1.0-3.2 1.95-6.9 f=1.5 follaje=#7c8a45
+v pindo 2.7-5.0 1.95-5.6 f=2 follaje=#5f6b3f
+v arbusto 3.2-4.9 1.95-3.1 f=3 follaje=#8f963f
+v palmito 4.95-7.0 1.95-3.7 f=1.3 follaje=#6f7a45
+v cardon 6.95-7.75 1.95-5.9 f=1.2 follaje=#76836a
+v arbusto 9.8-11.5 1.95-2.6 f=3 follaje=#8b9a44
+k blanco:cal teja:teja_marron remate=blanco petos=blanco hastial=blanco
+q 5.45 4.4 .62 blanco f=9.6 forma=torre
+a 5.6 5.1 f=9.6
+h ventana 7.7 1.2 .5x.9 f=9.6 marco=blanco
+h ventana 8.95 1.2 .65x.95 f=9.6 marco=blanco
+n Brezo oscuro sobre murete blanco; por encima, un cactus de columnas de seis metros atado con cuerdas, dos palmeras plumosas y, en la esquina del portón, una palmera altísima con la hiedra trepándole por el tronco.
+
+## 3378503 .85 igual
+f A
+L 295.45,-328.76 283.06,-302.85
+t 2.42 cochera 1.78 granate hoja=barrotes forro=#5a3634 hojas=2
+t 3.75 pilar 2.05 blanco:cal remate=redondo
+t 5.05 muro 1.75 base=.62:blanco:cal encima=lamas:#6b4a38:vertical
+t 5.55 pilar 1.85 blanco:cal remate=redondo
+t 6.3 puerta 1.75 granate hoja=barrotes forro=#6b4a38
+t 6.7 pilar 1.85 blanco:cal remate=redondo
+t 18.45 muro 1.93 base=.24:blanco:cal encima=lona:#4a3b35
+t 28.72 muro 1.9 base=.2:blanco:cal encima=brezo:#85766c
+c contador 3.15 .22 .38x.2 granate
+v olivo -.9-4.1 1.85-4.4 f=1.8
+v olivo 8.8-13 1.9-4.3 f=2.2
+v olivo 12.6-16.4 1.9-4.1 f=4
+v olivo 20-24.9 1.9-4.5 f=2
+f B
+t 2.05 muro 1.95 base=.3:blanco:cal encima=brezo:#85766c
+t 3.29 pilar 2.15 blanco:cal remate=redondo
+v pindo -.3-3.3 2-7.2 f=1.6 follaje=#7c8a45
+k blanco:cal teja:teja_marron remate=blanco petos=blanco hastial=blanco
+n Cancela granate de dos hojas y, al lado, el hueco en V con tablas que llevaban de fábrica estas casas; luego lona marrón y brezo grisáceo sobre un murete muy bajo y desconchado; olivos grandes detrás.
+
+## 3378504 .9 igual
+f A
+e .55
+t 1.35 pilar 2.17 blanco:cal remate=bola
+t 5.25 muro 2.12 base=1.2:blanco:cal encima=chapa:blanco
+t 6.05 pilar 2.17 blanco:cal remate=bola
+t 9.25 muro 2.12 base=1.2:blanco:cal encima=chapa:blanco
+t 10.05 pilar 2.17 blanco:cal remate=bola
+t 13.4 muro 2.12 base=1.2:blanco:cal encima=chapa:blanco
+t 14.2 pilar 2.17 blanco:cal remate=bola
+t 17.05 muro 2.12 base=1.2:blanco:cal encima=chapa:blanco
+t 17.85 pilar 2.1 blanco:cal remate=bola
+t 20.55 cochera 2.05 blanco hoja=chapa hojas=3
+t 21.35 pilar 2.1 blanco:cal remate=bola
+t 22.14 muro 2.0 blanco:cal
+c contador 20.95 .15 .8x.5 granate
+c contador 17.3 .35 .36x.22 granate
+v arbol 1.8-3.4 2.1-4.0 f=2.5 follaje=#7f9a4a denso=.6
+v pimentero 8.7-12.2 2.1-4.9 f=2.5
+v olivo 14.1-15.9 2.1-4.1 f=3
+v cipres 17.1-17.7 2.0-3.1 f=1.5
+v hibisco 18.8-22.3 1.9-3.2 f=.6 flor=rosa flores=.06
+k blanco:cal teja:teja_marron remate=blanco petos=blanco hastial=blanco
+q 4.0 4.6 .6 blanco f=5.7 forma=torre
+a 6.0 5.1 f=7
+h ventana 5.0 1.0 1.9x1.0 f=6.5 reja marco=blanco
+h ventana 16.4 1.15 .75x1.1 f=6 reja marco=blanco
+n Tapia blanca alta con pilares rematados en bola y paños de chapa blanca entre ellos; portón blanco de tres hojas; detrás, la chimenea en torre y la franja ancha blanca del porche.
+
+## 3378505 .9 igual
+f A
+e -.35
+t .25 pilar 2.15 blanco:cal remate=redondo
+t 2.5 cochera 1.87 granate hoja=barrotes forro=#7a2f33 hojas=2
+t 3.3 pilar 2.0 blanco:cal remate=redondo
+t 19.8 muro .33 blanco:cal
+c contador -.3 .05 .55x.42 granate
+c contador 2.85 .18 .36x.22 granate
+v seto 3.25-19.8 .3-2.02 f=0 recortada follaje=#3c3f26
+v ficus 3.7-6.9 2.0-3.25 f=3 recortada follaje=#4c5a33
+v arbol 6-10.4 2.0-4.1 f=2.5 follaje=#c0a640 denso=.4
+v seto 13.1-19.8 2.0-2.55 f=9 recortada follaje=#3c3f26
+v arbusto 14.6-18.9 2.0-3.8 f=2.5 follaje=#7a6352 denso=.7
+k blanco:cal teja:teja_marron remate=blanco petos=blanco hastial=blanco
+q 11.75 4.45 .62 blanco f=6 forma=torre
+o 9.9 2.45 3.0 crema f=6
+h ventana 10 1.0 2.7x1.05 f=6.5 reja marco=blanco
+n Seto de ciprés muy denso, cortado a cuchillo a dos metros, sobre un zócalo blanco; cancela granate de dos hojas con chapa por detrás.
+
+## 3378506 .85 reformada
+f B
+L 316.60,-377.86 311.61,-367.08
+t 2.55 muro 2.4 base=.9:blanco:cal encima=brezo:#6a605a
+t 3.1 pilar 2.52 blanco:cal remate=plano
+t 4.1 puerta 2.32 blanco hoja=chapa
+t 5.25 pilar 2.52 blanco:cal remate=plano
+t 8.15 cochera 2.32 blanco hoja=chapa dib=horizontal hojas=1
+t 9.25 pilar 2.52 blanco:cal remate=plano
+t 11.88 muro 2.4 base=.78:blanco:cal encima=brezo:#6a605a
+v arbol 5.6-10.3 2.6-4.2 f=4 follaje=#6c7d44 denso=.6
+k blanco:cal teja:teja_marron remate=blanco petos=blanco
+o 2.3 2.75 8.2 crema f=1.5
+h ventana 3.15 3.3 .55x.4 f=9 marco=antracita
+h ventana 4.6 3.3 .55x.45 f=9 marco=antracita
+n Pilares blancos altos, puerta y portón blancos lisos con el marco gris oscuro y brezo entre medias; por encima, una vela de sombra crema con su viga; casa de dos plantas detrás.
+
+#c ---------------------------------------------------------------- lado norte, de oeste a este
+## 3379413 .85 igual
+f A
+L 165.10,-206.21 247.41,-250.77
+e 1.65
+t 4.1 muro 1.8 base=1.33:#e3d2b8:liso encima=chapa:blanco
+t 6.6 cochera 2.0 blanco hoja=chapa hojas=2 arco
+t 12.55 muro 1.8 base=1.33:#e3d2b8:liso encima=chapa:blanco
+t 13.3 puerta 2.0 blanco hoja=chapa arco
+t 15.05 muro 1.8 base=1.33:#e3d2b8:liso encima=chapa:blanco
+t 17.6 muro 2.05 base=1.38:#e3d2b8:liso encima=chapa:blanco
+t 20.0 cochera 2.25 blanco hoja=chapa hojas=2 arco
+t 21.4 muro 2.05 base=1.33:#e3d2b8:liso encima=chapa:blanco
+t 22.75 muro 1.85 base=1.33:#e3d2b8:liso encima=malla:blanco dib=rombos
+t 25.9 cochera 1.9 #2c3a33 hoja=barrotes forro=#33453a hojas=2
+t 27.45 muro 1.85 base=1.35:#e3d2b8:liso encima=reja:negro
+t 29.95 cochera 2.0 negro hoja=mixta chapa=.35 forro=#8d8370 hojas=2
+t 31.7 muro 1.7 base=1.4:#e3d2b8:liso encima=chapa:#6f7a8a
+t 32.55 puerta 1.7 #6f7a8a hoja=chapa
+t 37.9 muro 1.65 base=1.33:#e3d2b8:liso encima=chapa:#6f7a8a
+t 38.75 muro 1.65 base=1.25:#e3d2b8:liso encima=malla:blanco dib=rombos
+t 41.4 cochera 2.0 #34463f hoja=mixta chapa=.35 forro=#9db0a8 hojas=2 arco adorno
+t 46.2 muro 1.6 base=1.35:#e3d2b8:liso encima=malla:#dfe7e2 dib=rombos
+t 47.1 puerta 1.25 negro hoja=barrotes
+t 52.8 muro 1.38 #e3d2b8:liso
+t 53.5 muro 2.0 base=1.38:#e3d2b8:liso encima=malla:#dfe7e2 dib=rombos
+t 55.9 cochera 1.85 #1f4a3c hoja=barrotes forro=#1d4034 hojas=2
+t 58.5 muro 1.85 base=1.35:#e3d2b8:liso encima=malla:#dfe7e2 dib=rombos
+t 59.3 puerta 1.85 #1f4a3c hoja=barrotes forro=#1d4034
+t 61.2 muro 1.85 base=1.35:#e3d2b8:liso encima=malla:#dfe7e2 dib=rombos
+t 64.6 muro 1.85 base=1.35:blanco:liso encima=cristal:#b4bfc8
+t 67.05 cochera 1.8 antracita hoja=lamas hojas=2
+t 68.25 muro 1.4 crema:liso
+t 71.85 cochera 2.15 blanco hoja=chapa hojas=2
+t 73.1 muro 2.15 base=1.4:#e3d2b8:liso encima=reja:blanco dib=lisa
+t 74.1 muro 1.85 base=1.25:#e3d2b8:liso encima=chapa:blanco
+t 77.6 cochera 1.9 blanco hoja=chapa hojas=2
+t 78.5 muro 1.9 base=1.3:#e3d2b8:liso encima=chapa:blanco
+t 79.1 muro 1.8 base=1.3:#e3d2b8:liso encima=reja:negro
+t 81.5 cochera 1.95 negro hoja=mixta chapa=1.1 color_chapa=#4b5150 adorno hojas=2
+t 82.6 muro 1.85 base=1.35:#e3d2b8:liso encima=reja:negro
+t 83.4 muro 1.65 base=1.35:#e3d2b8:liso encima=chapa:blanco
+t 85.65 cochera 1.85 blanco hoja=chapa hojas=1 arco
+t 88.4 muro 1.65 base=1.33:#e3d2b8:liso encima=chapa:blanco
+t 90.0 muro 2.05 #e3d2b8:liso
+t 90.9 puerta 1.95 #23262e hoja=chapa
+t 94.6 muro 2.05 #e3d2b8:liso
+c contador 15.1 .55 .6x.85 #d8d6cf
+c contador 26.2 .3 .62x1.4 #dcdcd8
+c contador 53.05 .35 .5x1.1 #dcdcd8
+c contador 67.4 .25 .6x1.05 #dcdcd8
+c contador 78.0 .3 .7x.95 #dcdcd8
+c contador 87.7 .3 .55x.9 #dcdcd8
+v olivo 5.95-8.7 1.75-2.85 f=1.2
+v ficus 9.4-12.35 1.75-3.0 f=1 follaje=#5b7a35
+v yuca 30.4-32 1.6-2.9 f=1.5
+v palmito 39.6-42.4 1.8-3.9 f=2.5
+v ficus 42.6-46.7 1.2-4.0 f=.3 follaje=#39452c
+v buganvilla 47.1-49.4 .8-2.5 f=.2 flor=fucsia flores=.35
+v seto 49.4-52.9 1.3-2.9 f=.4 follaje=#5f7a35
+v arbol 55.4-57.6 1.9-4.0 f=2 denso=.6
+v arbusto 57.1-59.6 1.8-2.6 f=1.5
+v arbusto 78.4-80.9 .8-2.2 f=.6 denso=.7
+v yuca 91.2-93.6 1.95-2.4 f=.8
+f B
+L 247.41,-250.77 262.00,-239.00
+t 18.75 muro 2.05 #e3d2b8:liso
+f H
+L 271.30,-232.70 285.43,-220.29
+t 18.8 muro 2.05 #e3d2b8:liso
+k #ece1cf:liso teja:#c0a287 remate=#d7ae6c petos=#ece1cf
+V 11.3-17.3 baja_faldon canto=#d7ae6c canto_bajo=#d7ae6c ala_izq=7.0 placas=izq antena toldo=#e3cbb6 toldo_x=17.3-20.1
+V 20.1-24.75 duplex_fronton eje=23.8 canto=#d7ae6c canto_bajo=#d7ae6c toldo=#e9e0c8 placas=ambas antena parabolica
+V 24.75-29.4 duplex_fronton eje=28.4 canto=#d7ae6c canto_bajo=#d7ae6c placas=izq antena aire arco_porche
+V 29.4-34.0 duplex_fronton eje=33.0 canto=#d7ae6c canto_bajo=#d7ae6c porche=cristal_blanco
+V 39.8-46.1 baja_faldon canto=#d7ae6c canto_bajo=#d7ae6c ala_izq=36.7 toldo=#e6dcb4
+V 57.8-64.0 baja_faldon canto=#d7ae6c canto_bajo=#d7ae6c ala_izq=54.6 ala_der=66.7 placas=izq antena toldo=#c98f93:blanco toldo_x=54.8-57.6
+V 66.75-71.4 duplex_fronton eje=69.7 canto=#74bbea canto_bajo=#4f8fce toldo=#3f5f86:blanco antena
+V 71.4-76.1 duplex_fronton eje=74.3 canto=#d9d3c8 canto_bajo=#7a3b3d peto=#dcd8d0 limatesa=#8a4a45 toldo=#e6dcb4 termo antena
+V 76.1-80.8 duplex_fronton eje=79.1 canto=#d7ae6c canto_bajo=#d7ae6c toldo=#cfc6b8 antena parabolica
+V 83.5-90.0 baja_faldon canto=#d7ae6c canto_bajo=#d7ae6c ala_izq=80.8 ala_der=94.0 antena parabolica toldo=#cfc4b0
+n Una hilera entera con la misma obra: murete beis tostado de 1,35 m y, encima, cada casa lo suyo (chapa blanca, celosía de rombos, reja negra, lamas gris oscuro). Detrás se alternan casas bajas de un solo faldón grande y tríos de dúplex con buhardilla y balcón, cada uno con los cantos de su color.
+
+## 3379408 .85 reformada
+f A
+L 263.09,-259.25 284.09,-273.29
+e .6
+t 1.1 pilar 2.35 blanco:rugoso remate=plano
+t 4.3 muro 2.2 base=1.5:blanco:rugoso encima=lamas:#4c3830
+t 4.85 pilar 2.3 blanco:rugoso remate=plano
+t 7.05 muro 2.2 base=1.5:blanco:rugoso encima=lamas:#4c3830
+t 7.5 pilar 2.4 blanco:rugoso remate=plano
+t 8.6 puerta 2.1 #4c3830 hoja=lamas portada=2.55:blanco:recta
+t 9.05 pilar 2.3 blanco:rugoso remate=plano
+t 11.2 muro 2.2 base=1.5:blanco:rugoso encima=lamas:#4c3830
+t 11.65 pilar 2.3 blanco:rugoso remate=plano
+t 15.4 muro 2.2 base=1.5:blanco:rugoso encima=lamas:#4c3830
+t 15.85 pilar 2.3 blanco:rugoso remate=plano
+t 19.7 muro 2.2 base=1.5:blanco:rugoso encima=lamas:#4c3830
+t 20.05 pilar 2.3 blanco:rugoso remate=plano
+t 24.25 muro 2.2 base=1.5:blanco:rugoso encima=lamas:#4c3830
+t 24.85 pilar 2.35 blanco:rugoso remate=plano
+f C
+t 3.45 muro 2.25 base=1.45:#8f8c87:rugoso encima=lamas:#2e2623
+t 3.95 pilar 2.35 blanco_sucio:rugoso remate=plano
+t 5.8 muro 2.25 base=1.45:#8f8c87:rugoso encima=lamas:#2e2623
+t 10.98 muro 2.4 #a5a29d:bloque
+f D
+L 257.4,-255.0 262.84,-259.62
+t 4.1 muro 1.95 blanco:liso
+t 6.7 cochera 2.0 #2b2d33 hoja=barrotes forro=#2b2d33 forro_delante hojas=1
+t 7.14 pilar 2.0 blanco:rugoso remate=plano
+f E
+L 266.0,-243.2 257.4,-255.0
+t 14.6 muro 1.95 blanco:liso
+f F
+L 270.5,-238.6 266.0,-243.2
+t 6.43 muro 1.95 blanco:liso
+f G
+L 273.5,-237.2 270.5,-238.6
+t 3.31 muro 1.95 blanco:liso
+lado B muro 2.1 blanco:liso
+k blanco:rugoso plana pretil=1.0
+h ventana 2.35 2.25 1.2x.42 f=1.5 marco=gris_claro
+a 11.15 4.6 f=8
+a 15.35 4.6 f=8
+n Casa blanca de cubos sin tejado, revocada con piedra pintada de blanco de relieve en la mitad de arriba; tapia blanca con pilares y tablero imitando madera oscura; delante, la marquesina azul marino del autobús.
+
+## 3579919 .9 igual
+f C
+t 10.83 muro 2.05 base=.93:blanco:cal encima=canizo:#8d8680
+v canaria 2.0-6.9 0-3.1 f=-.6 
+P cipres 300.6,-284.2 11.5 2.6 follaje=#33402a
+P cipres 302.4,-285.7 10 2.3 follaje=#33402a
+v cipres 5.6-7.4 2.2-4.8 f=2.5 follaje=#33402a denso=.6
+P pino 302.0,-289.8 11.2 12 tronco_libre=6.2 follaje=#5c6b34
+f A
+t 29.45 muro 2.12 base=.97:blanco:cal encima=canizo:#8d8680
+t 30.0 pilar 2.5 blanco:cal remate=plano
+t 32.6 cochera 2.05 galvanizado hoja=barrotes forro=#7d7168 hojas=2
+t 33.1 pilar 2.45 blanco:cal remate=plano
+t 43.87 muro 2.2 base=1.2:blanco:cal encima=cristal:#a9b8b8
+P cipres 309.8,-292.8 10.4 1.8 follaje=#3a4630 denso=.7
+P cipres 311.5,-293.8 10.2 1.7 follaje=#3a4630 denso=.7
+P cipres 313.8,-295.1 10.3 2.3 follaje=#3a4630 denso=.8
+P cipres 315.7,-296.2 11.6 2.9 follaje=#3a4630 denso=.8
+P cipres 318.6,-297.9 11.2 2.5 follaje=#35422c
+P cipres 320.9,-299.3 12.4 2.8 follaje=#35422c
+P cipres 324.3,-301.3 15.5 3.8 follaje=#35422c
+P washingtonia 331.0,-303.4 9.2 3.0
+P washingtonia 334.3,-307.2 9.3 3.5
+v pimentero 8.0-12.2 2-4.9 f=1.5 follaje=#93a03f
+v naranjo 26.8-29.6 2.4-3.6 f=3
+v parra 33.8-44 2.3-3.5 f=2.5 
+f D
+t 9.1 muro 2.3 base=1.35:blanco:cal encima=cristal:#a9b8b8
+t 9.4 pilar 2.4 blanco:cal remate=plano
+v olivo 3.7-9.3 2.3-4.5 f=3
+k blanco:liso teja:teja_marron remate=blanco petos=blanco hastial=blanco
+q 30.85 4.3 .55 blanco f=5 forma=torre
+q 36.1 4.55 .3 crema f=6 forma=tubo
+a 35.7 5.8 f=7
+n Murete blanco largo con cañizo gris por encima y, en la segunda mitad, cristal mate verdoso entre postes; cancela de tubo galvanizado; detrás, en la punta del cruce, un pino ancho de dos troncos con dos cipreses pegados y una fila de siete cipreses que va hacia dentro por la linde, cada uno más alto que el anterior, escalera metálica gris al piso de arriba y una parra sobre el patio.

@@ -1,0 +1,186 @@
+{
+ "id": "3577314XG9837H",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.45,
+     "a": 3.0,
+     "que": "cochera",
+     "alto": 1.22,
+     "color": "#5d86b8",
+     "hoja": "barrotes",
+     "hojas": 2,
+     "dibujo": "lisa"
+    },
+    {
+     "de": 3.0,
+     "a": 4.1,
+     "que": "pilar",
+     "alto": 1.72,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 4.1,
+     "a": 19.6,
+     "que": "muro",
+     "alto": 1.7,
+     "base": {
+      "alto": 0.85,
+      "color": "blanco_sucio",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "#5d86b8",
+      "dibujo": "lisa"
+     }
+    },
+    {
+     "de": 19.6,
+     "a": 20.7,
+     "que": "pilar",
+     "alto": 1.65,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    }
+   ],
+   "verde": [
+    {
+     "que": "washingtonia",
+     "x": 1.6,
+     "ancho": 1.4,
+     "z0": 2.4,
+     "z1": 4.2,
+     "fondo": 25.0
+    },
+    {
+     "que": "seto",
+     "x": 12.0,
+     "ancho": 4.2,
+     "z0": 1.0,
+     "z1": 1.95,
+     "fondo": 5.0,
+     "follaje": "#4a5a36"
+    },
+    {
+     "que": "washingtonia",
+     "x": 16.6,
+     "ancho": 3.2,
+     "z0": 0.7,
+     "z1": 13.0,
+     "fondo": 2.5
+    },
+    {
+     "que": "washingtonia",
+     "x": 17.6,
+     "ancho": 2.4,
+     "z0": 0.7,
+     "z1": 13.5,
+     "fondo": 5.0
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 3.2,
+     "z": 0.05,
+     "ancho": 0.42,
+     "alto": 0.32,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     -0.5,
+     16.06,
+     11.52,
+     1.67,
+     2.29
+    ],
+    [
+     16.07,
+     17.69,
+     11.29,
+     16.84,
+     2.29
+    ],
+    [
+     17.7,
+     21.23,
+     11.29,
+     16.84,
+     2.29
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#dcd5c9",
+  "acabado": "cal",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco_sucio"
+  },
+  "petos": "#dcd5c9",
+  "hastial": "#dcd5c9",
+  "chimeneas": [
+   {
+    "x": 9.45,
+    "z1": 4.4,
+    "ancho": 0.75,
+    "color": "blanco_sucio",
+    "fondo": 8.0,
+    "forma": "torre"
+   }
+  ],
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 3.25,
+    "z": 1.65,
+    "ancho": 0.5,
+    "alto": 0.65,
+    "fondo": 7.0,
+    "reja": true,
+    "marco": "blanco"
+   },
+   {
+    "que": "ventana",
+    "x": 4.05,
+    "z": 1.65,
+    "ancho": 0.75,
+    "alto": 0.65,
+    "fondo": 7.0,
+    "reja": true,
+    "marco": "blanco"
+   },
+   {
+    "que": "ventana",
+    "x": 8.75,
+    "z": 1.35,
+    "ancho": 1.85,
+    "alto": 0.85,
+    "fondo": 8.0,
+    "marco": "marron"
+   },
+   {
+    "que": "cochera",
+    "x": 1.15,
+    "z": 1.2,
+    "ancho": 1.0,
+    "alto": 0.85,
+    "fondo": 9.0,
+    "marco": "#46564f"
+   }
+  ]
+ },
+ "nota": "Está como de fábrica y algo dejada: murete bajo desconchado, reja y cancela azules de barrotes redondeados, porche con zócalo de azulejo pequeño gris; se ve toda la casa desde la calle. Dos troncos de palmera altísimos a la derecha."
+}

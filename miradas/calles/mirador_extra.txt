@@ -1,0 +1,39 @@
+#h completa=avenida_mirador.json calle=Avenida_del_Mirador
+#c Lo que falta en avenida_mirador.json (de «Datos»): cosas sueltas y suelo, en metros de la tapia que tienen detras (REF:FRENTE s d). «mapa» = metros del mapa.
+#c que  sitio  clave=valor ...
+marquesina 3379408:A 11.7 3.2 largo=4.0 fondo=1.5 alto=2.45 color=#2a3563 cristal=si panel=izquierda banco=si nota=techo_curvo_azul_marino,_postes_grises,_cartel_con_horarios
+armario 3378517:A 10.2 2.4 ancho=.95 fondo=.45 alto=1.3 color=#cbbd9f
+armario 3378517:A 21.2 3.1 ancho=1.1 fondo=.5 alto=1.45 color=#5e6f62 mueve=armario nota=es_el_de_«Datos»_a_dos_metros_de_donde_estaba
+tapa 3378501:A 1.8 2.55 r=.32 color=#6b6560
+tapa 3378503:A 18.9 3.4 r=.32 color=#8a8578
+tapa 3378504:A 1.55 2.7 r=.3 color=#8a8578
+arqueta 3378517:A 12.1 2.3 lado=.42 color=#8d7a70
+arqueta 3378517:A 19.4 2.35 lado=.45 color=#a08674
+arqueta 3378501:A 15.7 1.95 lado=.45 color=#a08674
+arqueta 3378503:A 17.6 3.5 lado=.42 color=#a08674
+arqueta 3378504:A 16.2 2.9 lado=.42 color=#a08674
+arqueta 3378502:A 10.9 2.5 lado=.42 color=#7a6a62
+#c delante de cada cochera la acera es de adoquin pequeno, de la tapia al bordillo, y el bordillo baja a ras
+adoquin 3378501:A 0:4.0
+adoquin 3378502:B 3.3:8.11
+adoquin 3378503:A 0:3.3
+adoquin 3378504:A 16.9:22.14
+adoquin 3378505:A 0:3.4
+#c acera norte: bordillo pintado
+bordillo_amarillo 3379413:A 0:2.5
+bordillo_amarillo 3379413:A 53.0:58.0
+bordillo_amarillo 3379413:A 67.2:72.2
+bordillo_blanco_negro 3379413:A 86.0:91.6 bloque=.55
+#c el parque de los pinos, enfrente de la hilera: estacion de bombeo y tablon
+bombeo mapa 187.4,-246.7 zona=187.4,-246.7;182.5,-244.2;180.0,-243.0;178.7,-245.3;187.6,-249.9;188.8,-247.6 alto=.75 color=#dfe0dc nota=bloque_bajo_pintado_de_blanco_con_tres_escalones_en_(183.5,-244.1)
+bombeo mapa 181.9,-240.9 zona=181.9,-240.9;178.5,-239.0;171.0,-235.2;167.8,-241.0;178.7,-245.3;182.7,-243.6;181.4,-241.8 alto=.45 color=#b7a68a nota=plataforma_de_hormigon_ocre_con_chapas_metalicas_encima
+armario mapa 182.7,-245.3 ancho=1.3 fondo=.4 alto=1.15 z=.75 color=#2c4f9a marco=#a9adb0
+tubo mapa 180.6,-245.9 alto=.5 z=.6 color=#a9adb0 nota=respiradero_en_cuello_de_cisne
+tubo mapa 174.8,-242.6 alto=.5 z=.45 color=#a9adb0
+tablon mapa 149.2,-232.4 ancho=1.15 alto=2.1 rumbo=62 color=#8a6f52 nota=tablon_de_madera_con_dos_postes
+papelera mapa 156.2,-239.6 alto=.6 color=#3a3733
+explanada mapa 157,-229 zona=163.5,-229.5;150.0,-222.5;150.0,-233.1;157.0,-236.3 color=#8f8f8b nota=entrada_de_asfalto_al_parque,_a_ras_de_la_acera
+#c el final oeste: donde se acaban las casas y empieza el campo
+valla_anuncio mapa 66.6,-159.0 ancho=4.3 alto=3.0 bajo=1.7 rumbo=152 postes=2 color_poste=#e8e8e4 marco=#d8d8d4 fondo=#a8434f franja=#f1efe9 dibujo=casita nota=roja_arriba_y_blanca_abajo;_el_anuncio,_inventado
+poste mapa 64.4,-157.8 alto=6.6 nota=de_madera,_torcido
+caseta mapa 59.8,-154.0 largo=3 ancho=1.8 alto=2.35 rumbo=62 color=#2c5fae color_techo=#e4e4e0 nota=caseta_de_tablas_azules_en_el_olivar

@@ -1,0 +1,137 @@
+{
+ "id": "3178637XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.9,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 1.44,
+     "que": "muro",
+     "alto": 1.97,
+     "base": {
+      "alto": 1.1,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#b5c9d0"
+     },
+     "zocalo": {
+      "alto": 0.2,
+      "color": "gris"
+     }
+    },
+    {
+     "de": 1.44,
+     "a": 1.64,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "gris",
+     "acabado": "liso"
+    },
+    {
+     "de": 1.64,
+     "a": 2.54,
+     "que": "puerta",
+     "alto": 1.95,
+     "color": "blanco",
+     "hoja": "chapa"
+    },
+    {
+     "de": 2.54,
+     "a": 2.94,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "gris",
+     "acabado": "liso"
+    },
+    {
+     "de": 2.94,
+     "a": 5.95,
+     "que": "muro",
+     "alto": 1.97,
+     "base": {
+      "alto": 1.1,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#b5c9d0"
+     },
+     "zocalo": {
+      "alto": 0.2,
+      "color": "gris"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 0.34,
+     "ancho": 2.3,
+     "z0": 2.0,
+     "z1": 2.6,
+     "fondo": 2.0
+    },
+    {
+     "que": "naranjo",
+     "x": 2.84,
+     "ancho": 2.1,
+     "z0": 2.0,
+     "z1": 2.5,
+     "fondo": 2.0
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.21,
+     "z": 0.0,
+     "ancho": 0.65,
+     "alto": 0.85,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     0.35,
+     5.6,
+     5.71,
+     10.03
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "chimeneas": [
+   {
+    "x": 1.54,
+    "z1": 2.95,
+    "ancho": 0.15,
+    "color": "gris_oscuro",
+    "fondo": 5.0,
+    "forma": "tubo"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 2.29,
+    "z1": 4.1
+   }
+  ]
+ },
+ "nota": "Tapia nueva y moderna: blanco liso con zócalo y marcos grises, cristal mate azulado arriba y puerta blanca lisa."
+}

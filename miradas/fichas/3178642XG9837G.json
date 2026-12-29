@@ -1,0 +1,142 @@
+{
+ "id": "3178642XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.16,
+     "a": 1.99,
+     "que": "muro",
+     "alto": 1.9,
+     "base": {
+      "alto": 0.97,
+      "color": "ladrillo_vario",
+      "acabado": "ladrillo",
+      "material": "plaqueta"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#2f8562"
+     }
+    },
+    {
+     "de": 1.99,
+     "a": 2.34,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "ladrillo_vario",
+     "acabado": "ladrillo",
+     "material": "plaqueta",
+     "remate": "piramide"
+    },
+    {
+     "de": 2.34,
+     "a": 4.84,
+     "que": "cochera",
+     "alto": 2.1,
+     "color": "negro",
+     "hoja": "barrotes",
+     "adorno": true,
+     "hojas": 2,
+     "dibujo": "ondas"
+    },
+    {
+     "de": 4.84,
+     "a": 5.21,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "ladrillo_vario",
+     "acabado": "ladrillo",
+     "material": "plaqueta",
+     "remate": "piramide"
+    },
+    {
+     "de": 5.21,
+     "a": 6.2,
+     "que": "muro",
+     "alto": 1.9,
+     "base": {
+      "alto": 0.97,
+      "color": "ladrillo_vario",
+      "acabado": "ladrillo",
+      "material": "plaqueta"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#2f8562"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 0.54,
+     "ancho": 2.1,
+     "z0": 1.8,
+     "z1": 3.6,
+     "fondo": 1.5
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.84,
+     "z": 0.0,
+     "ancho": 0.35,
+     "alto": 0.25,
+     "color": "blanco_roto"
+    }
+   ],
+   "vista": [
+    [
+     0.35,
+     6.02,
+     5.65,
+     1.46
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "toldos": [
+   {
+    "x": 2.44,
+    "z": 2.2,
+    "ancho": 2.6,
+    "color": "verde_agua",
+    "fondo": 5.0,
+    "rayas": "blanco"
+   }
+  ],
+  "color": "crema",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "crema"
+  },
+  "petos": "blanco",
+  "parabolicas": [
+   {
+    "x": 1.04,
+    "z": 3.45
+   }
+  ],
+  "antenas": [
+   {
+    "x": 1.04,
+    "z1": 4.1
+   },
+   {
+    "x": 3.94,
+    "z1": 3.5
+   }
+  ]
+ },
+ "nota": "Plaqueta de ladrillo rústico en rosas, pardos y blancos, dos pilares con pirámide y cancela negra recta."
+}

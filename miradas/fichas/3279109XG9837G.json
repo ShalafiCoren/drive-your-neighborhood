@@ -1,0 +1,151 @@
+{
+ "id": "3279109XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.9,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 3.05,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 1.4,
+      "color": "#cbb596",
+      "acabado": "lajas"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#43806a"
+     }
+    },
+    {
+     "de": 3.05,
+     "a": 3.35,
+     "que": "pilar",
+     "alto": 2.55,
+     "color": "#cbb596",
+     "acabado": "lajas",
+     "remate": "plano"
+    },
+    {
+     "de": 3.35,
+     "a": 4.3,
+     "que": "puerta",
+     "alto": 2.35,
+     "color": "#7a7a7d",
+     "hoja": "mixta",
+     "chapa": 1.4,
+     "adorno": true
+    },
+    {
+     "de": 4.3,
+     "a": 4.65,
+     "que": "pilar",
+     "alto": 2.55,
+     "color": "#cbb596",
+     "acabado": "lajas",
+     "remate": "plano"
+    },
+    {
+     "de": 4.65,
+     "a": 6.6,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 1.4,
+      "color": "#cbb596",
+      "acabado": "lajas"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#4f7a5f"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "buganvilla",
+     "x": 5.0,
+     "ancho": 1.9,
+     "z0": 1.2,
+     "z1": 2.75,
+     "fondo": 0.1,
+     "flor": "fucsia",
+     "flores": 0.18
+    },
+    {
+     "que": "naranjo",
+     "x": 0.3,
+     "ancho": 3.6,
+     "z0": 2.3,
+     "z1": 3.4,
+     "fondo": 2.2,
+     "follaje": "#7b8a3e"
+    },
+    {
+     "que": "arbusto",
+     "x": 4.3,
+     "ancho": 2.3,
+     "z0": 2.3,
+     "z1": 3.4,
+     "fondo": 1.8,
+     "follaje": "#6f8038"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.95,
+     6.71,
+     7.04,
+     2.035
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "toldos": [
+   {
+    "x": 3.4,
+    "z": 2.65,
+    "ancho": 1.0,
+    "color": "#2f62a8",
+    "fondo": 5.0,
+    "rayas": "blanco"
+   }
+  ]
+ },
+ "lados": {
+  "B": {
+   "muro": {
+    "de": 0.0,
+    "a": 1.0,
+    "que": "muro",
+    "alto": 2.0,
+    "base": {
+     "alto": 1.4,
+     "color": "#cbb596",
+     "acabado": "lajas"
+    },
+    "encima": {
+     "que": "reja",
+     "color": "blanco"
+    }
+   }
+  }
+ },
+ "nota": "Tapia de lajas de piedra crema, reja con tela verde y, en la esquina, una buganvilla roja que cae hacia la calle."
+}

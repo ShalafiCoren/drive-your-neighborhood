@@ -1,0 +1,288 @@
+{
+ "id": "3378504XG9837G",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.55,
+     "a": 1.35,
+     "que": "pilar",
+     "alto": 2.17,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "bola"
+    },
+    {
+     "de": 1.35,
+     "a": 5.25,
+     "que": "muro",
+     "alto": 2.12,
+     "base": {
+      "alto": 1.2,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 5.25,
+     "a": 6.05,
+     "que": "pilar",
+     "alto": 2.17,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "bola"
+    },
+    {
+     "de": 6.05,
+     "a": 9.25,
+     "que": "muro",
+     "alto": 2.12,
+     "base": {
+      "alto": 1.2,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 9.25,
+     "a": 10.05,
+     "que": "pilar",
+     "alto": 2.17,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "bola"
+    },
+    {
+     "de": 10.05,
+     "a": 13.4,
+     "que": "muro",
+     "alto": 2.12,
+     "base": {
+      "alto": 1.2,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 13.4,
+     "a": 14.2,
+     "que": "pilar",
+     "alto": 2.17,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "bola"
+    },
+    {
+     "de": 14.2,
+     "a": 17.05,
+     "que": "muro",
+     "alto": 2.12,
+     "base": {
+      "alto": 1.2,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 17.05,
+     "a": 17.85,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "bola"
+    },
+    {
+     "de": 17.85,
+     "a": 20.55,
+     "que": "cochera",
+     "alto": 2.05,
+     "color": "blanco",
+     "hoja": "chapa",
+     "hojas": 3
+    },
+    {
+     "de": 20.55,
+     "a": 21.35,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "bola"
+    },
+    {
+     "de": 21.35,
+     "a": 22.14,
+     "que": "muro",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "cal"
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbol",
+     "x": 1.8,
+     "ancho": 1.6,
+     "z0": 2.1,
+     "z1": 4.0,
+     "fondo": 2.5,
+     "follaje": "#7f9a4a",
+     "denso": 0.6
+    },
+    {
+     "que": "pimentero",
+     "x": 8.7,
+     "ancho": 3.5,
+     "z0": 2.1,
+     "z1": 4.9,
+     "fondo": 2.5
+    },
+    {
+     "que": "olivo",
+     "x": 14.1,
+     "ancho": 1.8,
+     "z0": 2.1,
+     "z1": 4.1,
+     "fondo": 3.0
+    },
+    {
+     "que": "cipres",
+     "x": 17.1,
+     "ancho": 0.6,
+     "z0": 2.0,
+     "z1": 3.1,
+     "fondo": 1.5
+    },
+    {
+     "que": "hibisco",
+     "x": 18.8,
+     "ancho": 3.5,
+     "z0": 1.9,
+     "z1": 3.2,
+     "fondo": 0.6,
+     "flor": "rosa",
+     "flores": 0.06
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 20.95,
+     "z": 0.15,
+     "ancho": 0.8,
+     "alto": 0.5,
+     "color": "granate"
+    },
+    {
+     "que": "contador",
+     "x": 17.3,
+     "z": 0.35,
+     "ancho": 0.36,
+     "alto": 0.22,
+     "color": "granate"
+    }
+   ],
+   "vista": [
+    [
+     -0.49,
+     0.85,
+     10.67,
+     2.27,
+     2.29
+    ],
+    [
+     0.86,
+     15.86,
+     10.67,
+     2.27,
+     2.29
+    ],
+    [
+     15.87,
+     18.63,
+     10.48,
+     17.59,
+     2.29
+    ],
+    [
+     18.64,
+     22.63,
+     10.48,
+     17.59,
+     2.29
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "cal",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco",
+  "chimeneas": [
+   {
+    "x": 4.0,
+    "z1": 4.6,
+    "ancho": 0.6,
+    "color": "blanco",
+    "fondo": 5.7,
+    "forma": "torre"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 6.0,
+    "z1": 5.1,
+    "fondo": 7.0
+   }
+  ],
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 5.0,
+    "z": 1.0,
+    "ancho": 1.9,
+    "alto": 1.0,
+    "fondo": 6.5,
+    "reja": true,
+    "marco": "blanco"
+   },
+   {
+    "que": "ventana",
+    "x": 16.4,
+    "z": 1.15,
+    "ancho": 0.75,
+    "alto": 1.1,
+    "fondo": 6.0,
+    "reja": true,
+    "marco": "blanco"
+   }
+  ]
+ },
+ "nota": "Tapia blanca alta con pilares rematados en bola y paños de chapa blanca entre ellos; portón blanco de tres hojas; detrás, la chimenea en torre y la franja ancha blanca del porche."
+}

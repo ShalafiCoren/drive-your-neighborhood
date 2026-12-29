@@ -1,0 +1,209 @@
+{
+ "id": "3277507XG9837G",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.75,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 15.9,
+     "que": "muro",
+     "alto": 0.85,
+     "color": "blanco",
+     "acabado": "cal"
+    },
+    {
+     "de": 15.9,
+     "a": 16.5,
+     "que": "pilar",
+     "alto": 1.65,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 16.5,
+     "a": 18.2,
+     "que": "muro",
+     "alto": 1.6,
+     "color": "blanco",
+     "acabado": "cal"
+    },
+    {
+     "de": 18.2,
+     "a": 19.85,
+     "que": "pilar",
+     "alto": 1.5,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 19.85,
+     "a": 23.3,
+     "que": "cochera",
+     "alto": 1.35,
+     "color": "granate",
+     "hoja": "barrotes",
+     "hojas": 2
+    },
+    {
+     "de": 23.3,
+     "a": 23.66,
+     "que": "pilar",
+     "alto": 1.5,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": 0.0,
+     "ancho": 16.2,
+     "z0": 0.85,
+     "z1": 1.76,
+     "fondo": 0.2,
+     "recortada": true,
+     "follaje": "#4b5236"
+    }
+   ],
+   "vista": [
+    [
+     -1,
+     24,
+     10.5,
+     14,
+     1.47
+    ]
+   ]
+  },
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.6,
+     "que": "pilar",
+     "alto": 1.62,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 0.6,
+     "a": 22.04,
+     "que": "muro",
+     "alto": 0.5,
+     "color": "blanco",
+     "acabado": "cal"
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": 0.55,
+     "ancho": 21.45,
+     "z0": 0.5,
+     "z1": 1.75,
+     "fondo": 0.2,
+     "recortada": true,
+     "follaje": "#4b5236"
+    },
+    {
+     "que": "arbusto",
+     "x": 1.0,
+     "ancho": 5.4,
+     "z0": 1.7,
+     "z1": 3.6,
+     "fondo": 2.5,
+     "follaje": "#6c7a34"
+    },
+    {
+     "que": "arbusto",
+     "x": 6.4,
+     "ancho": 2.0,
+     "z0": 1.7,
+     "z1": 3.3,
+     "fondo": 3.0,
+     "denso": 0.5,
+     "follaje": "#7d8b3c"
+    },
+    {
+     "que": "arbol",
+     "x": 9.3,
+     "ancho": 3.5,
+     "z0": 1.7,
+     "z1": 4.8,
+     "fondo": 4.0,
+     "denso": 0.25,
+     "follaje": "#8a9a3a"
+    }
+   ],
+   "vista": [
+    [
+     -1,
+     22.5,
+     17.6,
+     7.4,
+     2.08
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#b09781",
+  "acabado": "rugoso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "#8a7663"
+  },
+  "petos": "blanco",
+  "pared_verde": {
+   "cubre": 0.85,
+   "color": "#6f5f50",
+   "seca": true
+  },
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 8.5,
+    "z": 1.32,
+    "ancho": 1.25,
+    "alto": 0.98,
+    "fondo": 7.4,
+    "reja": true,
+    "marco": "negro"
+   }
+  ],
+  "chimeneas": [
+   {
+    "x": 11.4,
+    "z1": 5.3,
+    "ancho": 0.65,
+    "color": "#8a7663",
+    "fondo": 7.4,
+    "forma": "torre"
+   },
+   {
+    "x": 5.2,
+    "z1": 4.3,
+    "ancho": 0.35,
+    "color": "crema",
+    "fondo": 10.0,
+    "forma": "tubo"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 8.2,
+    "z1": 5.5,
+    "fondo": 9.0
+   }
+  ]
+ },
+ "nota": "Es lo que se ve al fondo de Calle Majahonda: seto de ciprés recortado a escuadra sobre un murete blanco encalado y, detrás, un piñón ancho cubierto entero de enredadera, sin hoja en invierno, con la chimenea también cubierta."
+}

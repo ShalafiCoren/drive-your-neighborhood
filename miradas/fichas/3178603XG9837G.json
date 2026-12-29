@@ -1,0 +1,153 @@
+{
+ "id": "3178603XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.9,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.3,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "#eadfc4",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 0.3,
+     "a": 2.1,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 1.05,
+      "color": "#a08f7c",
+      "acabado": "lajas"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "#5b5c60",
+      "forro": "#5b5c60",
+      "dibujo": "puntas"
+     }
+    },
+    {
+     "de": 2.1,
+     "a": 2.5,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "#eadfc4",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 2.5,
+     "a": 3.4,
+     "que": "puerta",
+     "alto": 2.15,
+     "color": "#5b5c60",
+     "hoja": "mixta",
+     "chapa": 1.45,
+     "dibujo": "puntas"
+    },
+    {
+     "de": 3.4,
+     "a": 3.85,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "#eadfc4",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 3.85,
+     "a": 5.7,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 1.05,
+      "color": "#a08f7c",
+      "acabado": "lajas"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "#5b5c60",
+      "forro": "#5b5c60",
+      "dibujo": "puntas"
+     }
+    },
+    {
+     "de": 5.7,
+     "a": 6.2,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "#eadfc4",
+     "acabado": "liso",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "olivo",
+     "x": 0.9,
+     "ancho": 4.6,
+     "z0": 2.2,
+     "z1": 4.1,
+     "fondo": 2.0,
+     "follaje": "#8b9080"
+    },
+    {
+     "que": "arbusto",
+     "x": 4.0,
+     "ancho": 1.4,
+     "z0": 1.9,
+     "z1": 2.3,
+     "fondo": 0.5,
+     "flor": "roja",
+     "flores": 0.2
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.0,
+     "z": 0.0,
+     "ancho": 0.6,
+     "alto": 0.8,
+     "color": "#44474b"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.25,
+     6.35,
+     -1.15,
+     2.195
+    ]
+   ],
+   "linea": [
+    [
+     -6.83,
+     -284.85
+    ],
+    [
+     -12.06,
+     -281.42
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#dcb878",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "#eadfc4"
+ },
+ "nota": "Murete de lajas partidas grises, crudas y marrones; reja y chapa gris oscuro entre pilares crema. Detrás, un olivo grande de hoja gris."
+}

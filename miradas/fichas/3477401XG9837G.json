@@ -1,0 +1,82 @@
+{
+ "id": "3477401XG9837G",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.4,
+ "cambio": "nueva",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 16.9,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 0.03,
+      "color": "gris",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "galvanizado",
+      "dibujo": "lisa"
+     }
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     1.9,
+     8.5,
+     -13.67,
+     1.94
+    ],
+    [
+     1.95,
+     17.85,
+     7.14,
+     21.55,
+     2.22
+    ]
+   ]
+  },
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 17.7,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 0.03,
+      "color": "gris",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "galvanizado",
+      "dibujo": "lisa"
+     }
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     9.25,
+     9.97,
+     -18.38,
+     2.54
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "plana",
+   "pretil": 0.5
+  }
+ },
+ "nota": "Solar en obras en la foto aérea de 2025: valla de obra de malla sobre pies de hormigón, tierra anaranjada con matas, un contenedor blanco en la punta y montones de material. Puede que hoy ya haya casa: si la hay, será como las de la finca de al lado (3477402)."
+}

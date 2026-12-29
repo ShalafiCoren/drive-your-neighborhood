@@ -1,0 +1,37 @@
+#h calle=Avenida_del_Mirador trozo=los_últimos_90_m_al_este,_hasta_la_rotonda completa=avenida_mirador.json seguro=.8 de=vista_de_la_calle
+#l NN 416.18,-460.38;490.06,-507.7 0 0
+#l PP 481.91,-524.73;452.77,-504.40 0 0
+#l SS 441.85,-497.34;415.02,-480.44 0 0
+#p acera lado=norte ancho=1.6 material=baldosa_tacos baldosa=.2 color=#cfc5b5
+#p bordillo ancho=.15 alto=.13 pieza=.5 color=#a99f90
+#p aparcamiento ancho=3.4 color=#8f8e8c nota=ancho:_cabe_un_coche_en_línea_y_sobra_casi_un_metro
+#p raya_aparcar ancho=.1 trazo=1.1 hueco=.85 color=#d9d7d0
+#c las vallas de anuncios de la esquina de la rotonda: lo primero que se ve al llegar al barrio. Los anuncios, inventados
+valla_anuncio mapa 475.4,-520.8 ancho=10.4 alto=3.9 bajo=2.6 rumbo=35 postes=4 color_poste=#3a2a22 marco=#c9c5bd fondo=#c62a3c dibujo=helados nota=la_grande,_roja,_con_dos_copas_de_helado
+valla_anuncio mapa 468.8,-517.7 ancho=4.2 alto=6.0 bajo=3.25 rumbo=321 postes=2 color_poste=#dcdad4 marco=#dcdad4 fondo=#e9eef2 franja=#1f6fa5 dibujo=dentista nota=de_pie,_muy_alta,_blanca_con_una_franja_azul_abajo;_mira_a_quien_va_hacia_la_rotonda
+valla_anuncio mapa 482.9,-526.1 ancho=5.0 alto=4.2 bajo=2.8 rumbo=30 postes=2 color_poste=#5a5e5c marco=#8d9292 fondo=#44628f dibujo=reloj seguro=.6
+#c señales
+farola mapa 455.9,-503.9 alto=9 nota=columna_gris_en_la_esquina;_lleva_la_señal_de_paso_de_peatones
+farola mapa 478.5,-521.0 alto=9
+senal:peatones mapa 455.8,-504.0 alto=2.8 rumbo=302 nota=en_la_farola
+senal:peatones mapa 481.5,-505.3 alto=2.9 rumbo=122 seguro=.7
+senal:prohibido_derecha mapa 440.2,-492.1 alto=2.8 rumbo=302
+entrada_prohibida mapa 443.1,-502.3 alto=2.7 diametro=.6 color=#b3363c rumbo=33
+senal:stop mapa 453.4,-509.2 alto=2.8 rumbo=213
+senal:curva mapa 421.6,-464.0 alto=2.7 rumbo=122
+senal:prohibido_adelantar mapa 445.7,-479.6 alto=2.7 rumbo=122
+#c hitos azules flexibles en el eje, delante de la boca de Puerta de Hierro
+hito mapa 449.3,-492.1 alto=.75 r=.1 color=#2458a0 banda=#e8e8e4
+hito mapa 451.1,-493.1 alto=.75 r=.1 color=#2458a0 banda=#e8e8e4
+hito mapa 453.0,-494.2 alto=.75 r=.1 color=#2458a0 banda=#e8e8e4
+hito mapa 454.8,-495.4 alto=.75 r=.1 color=#2458a0 banda=#e8e8e4
+barandilla_acera mapa 485.2,-508.9 largo=6.5 alto=.95 rumbo=32 color=#2f6a4c nota=aros_verdes_seguidos,_en_el_borde_de_la_acera_de_la_esquina
+#c suelo
+raya_aparcar NN 0:76 d=5.75 ancho=.1 trazo=1.1 hueco=.85 color=#d9d7d0
+flecha_recta NN 68.1:63.5 d=6.65 ancho=.75 color=#d9d7d0
+baldosa PP poli 0,1.0;35.5,.9;35.5,3.4;0,3.7 color=#b9bab6 pieza=.2 nota=losa_gris_de_tacos_pequeños,_no_la_roja_del_resto_de_la_avenida
+repisa PP poli 14.6,0;34.6,0;34.6,.75;14.6,.75 color=#a39a8e alto=.28 nota=escalón_de_hormigón_corrido_al_pie_de_la_tapia_de_celosía
+tierra SS poli 13.9,0;31.7,0;31.7,.7;13.9,.8 color=#b99f82 nota=franja_sin_pavimentar_con_piedras
+arqueta SS 4.3 1.2 lado=.4 color=#8d6a5f
+arqueta PP 12.6 3.9 lado=.38 color=#8d6a4f
+arqueta PP 14.8 4.0 lado=.38 color=#8d6a4f

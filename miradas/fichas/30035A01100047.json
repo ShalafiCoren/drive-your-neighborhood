@@ -1,0 +1,98 @@
+{
+ "id": "30035A01100047",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.8,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 88.95,
+     "que": "muro",
+     "alto": 1.6,
+     "base": {
+      "alto": 0.03,
+      "color": "gris",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "galvanizado",
+      "dibujo": "rombos"
+     }
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     2.75,
+     5.92,
+     -7.1,
+     2.21
+    ],
+    [
+     6.05,
+     19.3,
+     3.86,
+     24.99,
+     1.17
+    ]
+   ]
+  },
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 35.13,
+     "que": "muro",
+     "alto": 1.6,
+     "base": {
+      "alto": 0.12,
+      "color": "#b9b4aa",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "galvanizado",
+      "dibujo": "rombos"
+     }
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 33.4,
+     "z": 0.0,
+     "ancho": 1.0,
+     "alto": 1.5,
+     "color": "#b5aa98"
+    }
+   ],
+   "vista": [
+    [
+     19.75,
+     26.75,
+     20.2,
+     46.87,
+     2.33
+    ],
+    [
+     27.3,
+     36.1,
+     5.5,
+     42.57,
+     2.41
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "plana"
+  }
+ },
+ "nota": "Solar grande con matas secas y hierba alta, cerrado con malla de rombos de postes grises. Delante, por la avenida, sigue la acera rosa."
+}

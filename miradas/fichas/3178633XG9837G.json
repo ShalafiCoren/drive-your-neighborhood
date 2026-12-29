@@ -1,0 +1,149 @@
+{
+ "id": "3178633XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.82,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.08,
+     "a": 0.61,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "blanco_roto",
+     "acabado": "rugoso",
+     "material": "tirolesa_gruesa"
+    },
+    {
+     "de": 0.61,
+     "a": 2.64,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 1.12,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "celosia_verde",
+      "adorno": true
+     }
+    },
+    {
+     "de": 2.64,
+     "a": 3.17,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "blanco_roto",
+     "acabado": "rugoso",
+     "material": "tirolesa_gruesa"
+    },
+    {
+     "de": 3.17,
+     "a": 3.96,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.5,
+     "forro": "#4f9080",
+     "arco": true,
+     "adorno": true
+    },
+    {
+     "de": 3.96,
+     "a": 4.44,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "blanco_roto",
+     "acabado": "rugoso",
+     "material": "tirolesa_gruesa"
+    },
+    {
+     "de": 4.44,
+     "a": 5.87,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 1.12,
+      "color": "blanco_roto",
+      "acabado": "rugoso",
+      "material": "tirolesa_gruesa"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "celosia_verde",
+      "adorno": true
+     },
+     "panel": {
+      "z0": 0.55,
+      "z1": 1.12,
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 5.87,
+     "a": 6.19,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "blanco_roto",
+     "acabado": "rugoso",
+     "material": "tirolesa_gruesa"
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 0.54,
+     "ancho": 3.1,
+     "z0": 2.0,
+     "z1": 2.9,
+     "fondo": 2.0
+    },
+    {
+     "que": "limonero",
+     "x": 3.54,
+     "ancho": 2.4,
+     "z0": 1.9,
+     "z1": 3.9,
+     "fondo": 2.0,
+     "fruta": 0.8,
+     "denso": 0.6
+    }
+   ],
+   "vista": [
+    [
+     0.35,
+     5.85,
+     6.05,
+     6.17
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "antenas": [
+   {
+    "x": 1.74,
+    "z1": 4.2
+   },
+   {
+    "x": 3.34,
+    "z1": 3.9
+   }
+  ]
+ },
+ "nota": "Pilares altos de enlucido rugoso blanco con celosía de plástico verde en los paños; limonero cargado a la derecha."
+}

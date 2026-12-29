@@ -1,0 +1,157 @@
+{
+ "id": "3178610XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.45,
+     "que": "pilar",
+     "alto": 1.85,
+     "color": "#ecd39b",
+     "acabado": "liso",
+     "remate": "piramide"
+    },
+    {
+     "de": 0.45,
+     "a": 1.35,
+     "que": "muro",
+     "alto": 1.7,
+     "base": {
+      "alto": 0.8,
+      "color": "#ecd39b",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "brezo",
+      "color": "#3f5a48"
+     }
+    },
+    {
+     "de": 1.35,
+     "a": 2.1,
+     "que": "pilar",
+     "alto": 1.85,
+     "color": "#ecd39b",
+     "acabado": "liso",
+     "remate": "piramide"
+    },
+    {
+     "de": 2.1,
+     "a": 4.05,
+     "que": "cochera",
+     "alto": 2.0,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.45,
+     "forro": "#3a4f42",
+     "hojas": 2,
+     "dibujo": "puntas"
+    },
+    {
+     "de": 4.05,
+     "a": 4.65,
+     "que": "pilar",
+     "alto": 1.85,
+     "color": "#ecd39b",
+     "acabado": "liso",
+     "remate": "piramide"
+    },
+    {
+     "de": 4.65,
+     "a": 5.75,
+     "que": "muro",
+     "alto": 1.75,
+     "base": {
+      "alto": 0.75,
+      "color": "#ecd39b",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "#8d9a96"
+     }
+    },
+    {
+     "de": 5.75,
+     "a": 6.25,
+     "que": "pilar",
+     "alto": 1.85,
+     "color": "#ecd39b",
+     "acabado": "liso",
+     "remate": "piramide"
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbusto",
+     "x": 0.3,
+     "ancho": 3.2,
+     "z0": 1.9,
+     "z1": 2.8,
+     "fondo": 2.5,
+     "follaje": "#5a6c3a"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.0,
+     "z": 0.15,
+     "ancho": 0.65,
+     "alto": 0.45,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     0.85,
+     5.58,
+     1.71,
+     2.16
+    ],
+    [
+     0.9,
+     7.25,
+     5.58,
+     1.71,
+     2.16
+    ]
+   ],
+   "linea": [
+    [
+     33.44,
+     -311.52
+    ],
+    [
+     28.22,
+     -308.07
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "toldos": [
+   {
+    "x": 2.4,
+    "z": 2.5,
+    "ancho": 2.4,
+    "color": "blanco",
+    "fondo": 2.0
+   }
+  ],
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Tapia ocre claro con pilares de sombrerete, seto artificial y puerta negra de barrotes; pérgola de tubo blanco detrás."
+}

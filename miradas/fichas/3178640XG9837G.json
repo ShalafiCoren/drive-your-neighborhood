@@ -1,0 +1,122 @@
+{
+ "id": "3178640XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.85,
+ "cambio": "retocada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 1.34,
+     "que": "muro",
+     "alto": 1.95,
+     "base": {
+      "alto": 1.0,
+      "color": "crema",
+      "acabado": "aplacado",
+      "material": "losa_lisa"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "seto_artificial"
+     }
+    },
+    {
+     "de": 1.34,
+     "a": 3.82,
+     "que": "cochera",
+     "alto": 2.25,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.4,
+     "hojas": 3,
+     "arco": true,
+     "adorno": true,
+     "forro": "seto_artificial"
+    },
+    {
+     "de": 3.82,
+     "a": 5.88,
+     "que": "muro",
+     "alto": 1.95,
+     "base": {
+      "alto": 1.03,
+      "color": "crema",
+      "acabado": "aplacado",
+      "material": "losa_lisa"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "seto_artificial"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 0.34,
+     "ancho": 2.4,
+     "z0": 1.9,
+     "z1": 3.4,
+     "fondo": 1.5
+    },
+    {
+     "que": "naranjo",
+     "x": 2.84,
+     "ancho": 2.9,
+     "z0": 2.0,
+     "z1": 3.5,
+     "fondo": 1.5
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.5,
+     "z": 0.0,
+     "ancho": 0.37,
+     "alto": 0.25,
+     "color": "blanco_roto"
+    }
+   ],
+   "vista": [
+    [
+     0.35,
+     4.51,
+     5.95,
+     4.11
+    ],
+    [
+     4.53,
+     5.68,
+     5.95,
+     4.11
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "antenas": [
+   {
+    "x": 1.89,
+    "z1": 3.6
+   },
+   {
+    "x": 4.64,
+    "z1": 4.15
+   }
+  ]
+ },
+ "nota": "Reja y cancela forradas de seto artificial verde vivo; dos naranjos redondos tapan la casa."
+}

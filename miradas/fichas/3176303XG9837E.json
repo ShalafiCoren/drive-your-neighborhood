@@ -1,0 +1,182 @@
+{
+ "id": "3176303XG9837E",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.88,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.38,
+     "a": 1.25,
+     "que": "muro",
+     "alto": 0.4,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 1.25,
+     "a": 1.65,
+     "que": "pilar",
+     "alto": 1.08,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "bola"
+    },
+    {
+     "de": 1.65,
+     "a": 3.65,
+     "que": "cochera",
+     "alto": 1.15,
+     "color": "negro",
+     "hoja": "barrotes",
+     "hojas": 2,
+     "arco": true
+    },
+    {
+     "de": 3.65,
+     "a": 3.8,
+     "que": "pilar",
+     "alto": 1.08,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 3.8,
+     "a": 5.0,
+     "que": "muro",
+     "alto": 0.4,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 5.0,
+     "a": 5.92,
+     "que": "muro",
+     "alto": 1.33,
+     "color": "blanco",
+     "acabado": "liso"
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": -0.9,
+     "ancho": 2.25,
+     "z0": 0.4,
+     "z1": 1.97,
+     "fondo": 0.1,
+     "recortada": true,
+     "follaje": "#66803a"
+    },
+    {
+     "que": "seto",
+     "x": 1.35,
+     "ancho": 2.45,
+     "z0": 1.1,
+     "z1": 1.97,
+     "fondo": 2.0,
+     "recortada": true,
+     "follaje": "#6a6a38"
+    },
+    {
+     "que": "seto",
+     "x": 3.7,
+     "ancho": 1.4,
+     "z0": 0.4,
+     "z1": 1.97,
+     "fondo": 0.1,
+     "recortada": true,
+     "follaje": "#5f7434"
+    },
+    {
+     "que": "olivo",
+     "x": 0.5,
+     "ancho": 4.5,
+     "z0": 1.95,
+     "z1": 3.9,
+     "fondo": 4.0,
+     "follaje": "#8d9482"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": -0.25,
+     "z": 0.0,
+     "ancho": 0.42,
+     "alto": 0.25,
+     "color": "#a5a8a8"
+    },
+    {
+     "que": "contador",
+     "x": 5.2,
+     "z": 0.0,
+     "ancho": 0.73,
+     "alto": 1.05,
+     "color": "#a3abae"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.9,
+     9.01,
+     11.07,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     31.94,
+     -531.44
+    ],
+    [
+     35.47,
+     -526.69
+    ]
+   ]
+  },
+  "B": {
+   "sin_dato": true
+  }
+ },
+ "casa": {
+  "color": "#e6cfa9",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "#b9a692"
+  },
+  "petos": "#b87458",
+  "toldos": [
+   {
+    "x": 5.5,
+    "z": 2.42,
+    "ancho": 2.35,
+    "color": "#b9b5ac",
+    "fondo": 7.0
+   }
+  ],
+  "chimeneas": [
+   {
+    "x": 6.5,
+    "z1": 3.2,
+    "ancho": 0.3,
+    "color": "#8f7b6a",
+    "fondo": 9.5,
+    "forma": "tejadillo"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 8.0,
+    "z1": 3.8,
+    "fondo": 9.5
+   }
+  ]
+ },
+ "nota": "Seto de ciprés cortado a escuadra, de casi dos metros, que cuelga por delante de un murete blanco muy bajo; en medio, una cancela negra de dos hojas que llega a la cintura, con una bola blanca en un pilar. Detrás, un olivo gris."
+}

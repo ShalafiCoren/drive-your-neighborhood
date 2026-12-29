@@ -1,0 +1,190 @@
+{
+ "id": "3178649XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.44,
+     "a": -0.17,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "blanco_roto",
+     "acabado": "aplacado",
+     "material": "losa_lisa"
+    },
+    {
+     "de": -0.17,
+     "a": 1.37,
+     "que": "muro",
+     "alto": 1.02,
+     "base": {
+      "alto": 0.45,
+      "color": "blanco_roto",
+      "acabado": "aplacado",
+      "material": "losa_lisa"
+     },
+     "encima": {
+      "que": "celosia",
+      "alto": 0.57,
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 1.37,
+     "a": 1.9,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "blanco_roto",
+     "acabado": "aplacado",
+     "material": "losa_lisa"
+    },
+    {
+     "de": 1.9,
+     "a": 2.68,
+     "que": "puerta",
+     "alto": 1.9,
+     "color": "negro",
+     "hoja": "barrotes",
+     "arco": true,
+     "dibujo": "rombos"
+    },
+    {
+     "de": 2.68,
+     "a": 3.13,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "blanco_roto",
+     "acabado": "aplacado",
+     "material": "losa_lisa"
+    },
+    {
+     "de": 3.13,
+     "a": 5.25,
+     "que": "muro",
+     "alto": 1.02,
+     "base": {
+      "alto": 0.45,
+      "color": "blanco_roto",
+      "acabado": "aplacado",
+      "material": "losa_lisa"
+     },
+     "encima": {
+      "que": "celosia",
+      "alto": 0.57,
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 5.25,
+     "a": 5.7,
+     "que": "pilar",
+     "alto": 1.1,
+     "color": "blanco_roto",
+     "acabado": "aplacado",
+     "material": "losa_lisa"
+    }
+   ],
+   "verde": [
+    {
+     "que": "buganvilla",
+     "x": -0.44,
+     "ancho": 2.34,
+     "z0": 1.0,
+     "z1": 2.75,
+     "fondo": 0.2,
+     "flor": "fucsia",
+     "flores": 0.03,
+     "follaje": "#77724e",
+     "denso": 1.0,
+     "recortada": true
+    },
+    {
+     "que": "buganvilla",
+     "x": 1.7,
+     "ancho": 1.2,
+     "z0": 2.1,
+     "z1": 3.3,
+     "fondo": 0.2,
+     "flor": "fucsia",
+     "flores": 0.03,
+     "follaje": "#77724e",
+     "denso": 1.0,
+     "recortada": true
+    },
+    {
+     "que": "buganvilla",
+     "x": 2.7,
+     "ancho": 2.95,
+     "z0": 1.0,
+     "z1": 2.75,
+     "fondo": 0.2,
+     "flor": "fucsia",
+     "flores": 0.03,
+     "follaje": "#77724e",
+     "denso": 1.0,
+     "recortada": true
+    },
+    {
+     "que": "limonero",
+     "x": 0.15,
+     "ancho": 0.9,
+     "z0": 2.5,
+     "z1": 3.2,
+     "fondo": 2.0
+    }
+   ],
+   "vista": [
+    [
+     0.36,
+     4.33,
+     5.74,
+     3.96
+    ],
+    [
+     4.35,
+     6.08,
+     5.74,
+     3.96
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "crema"
+  },
+  "petos": "blanco",
+  "antenas": [
+   {
+    "x": 4.45,
+    "z1": 3.4
+   }
+  ]
+ },
+ "lados": {
+  "B": {
+   "verde": [
+    {
+     "que": "buganvilla",
+     "x": 0.0,
+     "ancho": 6.5,
+     "z0": 1.0,
+     "z1": 2.5,
+     "fondo": 0.2,
+     "flor": "fucsia",
+     "flores": 0.04,
+     "follaje": "#6e6546",
+     "denso": 0.95
+    }
+   ]
+  }
+ },
+ "nota": "Buganvilla recortada como un seto, de hoja verde parda y casi sin flor, con un pompón redondo encima de la puerta, que queda libre en un hueco en arco."
+}

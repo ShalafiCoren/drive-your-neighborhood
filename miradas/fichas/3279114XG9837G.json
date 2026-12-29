@@ -1,0 +1,152 @@
+{
+ "id": "3279114XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 1.6,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 1.25,
+      "color": "#e4e3e6",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     }
+    },
+    {
+     "de": 1.6,
+     "a": 2.2,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#e4e3e6",
+     "acabado": "aplacado",
+     "remate": "bola"
+    },
+    {
+     "de": 2.2,
+     "a": 3.05,
+     "que": "puerta",
+     "alto": 2.15,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.7,
+     "dibujo": "puntas"
+    },
+    {
+     "de": 3.05,
+     "a": 3.55,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#e4e3e6",
+     "acabado": "aplacado",
+     "remate": "bola"
+    },
+    {
+     "de": 3.55,
+     "a": 5.7,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 1.25,
+      "color": "#e4e3e6",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "dibujo": "ondas"
+     }
+    },
+    {
+     "de": 5.7,
+     "a": 6.4,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#e4e3e6",
+     "acabado": "aplacado",
+     "remate": "bola"
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": -0.4,
+     "ancho": 3.8,
+     "z0": 2.2,
+     "z1": 4.0,
+     "fondo": 2.2,
+     "follaje": "#5f7436"
+    },
+    {
+     "que": "arbusto",
+     "x": 4.6,
+     "ancho": 1.3,
+     "z0": 1.5,
+     "z1": 2.6,
+     "fondo": 2.0,
+     "follaje": "#74843c",
+     "denso": 0.7
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.1,
+     5.19,
+     7.25,
+     2.135
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 4.6,
+    "z": 1.3,
+    "ancho": 0.54,
+    "alto": 0.65,
+    "fondo": 6.0,
+    "reja": true,
+    "marco": "negro"
+   }
+  ],
+  "aires": [
+   {
+    "x": 6.0,
+    "z": 2.5,
+    "fondo": 6.0
+   }
+  ]
+ },
+ "lados": {
+  "B": {
+   "muro": {
+    "de": 0.0,
+    "a": 1.0,
+    "que": "muro",
+    "alto": 2.35,
+    "color": "blanco",
+    "acabado": "liso"
+   }
+  }
+ },
+ "nota": "Pilares rematados en bola blanca. Se ve el porche: casa blanca con teja roja, macetas en la reja de la ventana."
+}

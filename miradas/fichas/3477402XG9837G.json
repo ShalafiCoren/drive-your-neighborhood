@@ -1,0 +1,438 @@
+{
+ "id": "3477402XG9837G",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.55,
+ "cambio": "nueva",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.95,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 0.95,
+     "a": 4.4,
+     "que": "cochera",
+     "alto": 2.0,
+     "color": "#3b3c39",
+     "hoja": "lamas",
+     "hojas": 1
+    },
+    {
+     "de": 4.4,
+     "a": 5.1,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 5.1,
+     "a": 7.3,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.3,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#a7c3c0"
+     },
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 7.3,
+     "a": 7.9,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 7.9,
+     "a": 10.1,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.3,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#a7c3c0"
+     },
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 10.1,
+     "a": 10.7,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 10.7,
+     "a": 12.9,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.3,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#a7c3c0"
+     },
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 12.9,
+     "a": 13.5,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 13.5,
+     "a": 16.0,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.3,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#a7c3c0"
+     },
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 16.0,
+     "a": 16.4,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 16.4,
+     "a": 17.35,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "#3b3c39",
+     "hoja": "lamas"
+    },
+    {
+     "de": 17.35,
+     "a": 18.55,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 18.55,
+     "a": 22.0,
+     "que": "cochera",
+     "alto": 2.0,
+     "color": "#3b3c39",
+     "hoja": "lamas",
+     "hojas": 1
+    },
+    {
+     "de": 22.0,
+     "a": 22.7,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 22.7,
+     "a": 24.9,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.3,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#a7c3c0"
+     },
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 24.9,
+     "a": 25.5,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 25.5,
+     "a": 27.7,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.3,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#a7c3c0"
+     },
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 27.7,
+     "a": 28.3,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 28.3,
+     "a": 30.5,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.3,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#a7c3c0"
+     },
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 30.5,
+     "a": 31.1,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 31.1,
+     "a": 33.6,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 1.3,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#a7c3c0"
+     },
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 33.6,
+     "a": 34.0,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 34.0,
+     "a": 34.95,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "#3b3c39",
+     "hoja": "lamas"
+    },
+    {
+     "de": 34.95,
+     "a": 35.2,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano",
+     "zocalo": {
+      "alto": 0.25,
+      "color": "#cfc9c0",
+      "acabado": "liso"
+     }
+    }
+   ],
+   "vista": [
+    [
+     -0.49,
+     3.38,
+     6.96,
+     5.38,
+     2.29
+    ],
+    [
+     3.4,
+     16.26,
+     6.96,
+     5.38,
+     2.29
+    ],
+    [
+     16.27,
+     21.66,
+     6.49,
+     20.47,
+     2.29
+    ],
+    [
+     21.67,
+     35.66,
+     6.49,
+     20.47,
+     2.29
+    ]
+   ],
+   "linea": [
+    [
+     352.92,
+     -436.6
+    ],
+    [
+     333.3,
+     -407.39
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "plana",
+   "pretil": 0.55
+  },
+  "carpinteria": "antracita"
+ },
+ "nota": "Obra nueva de 2025: villas blancas de una planta, cubos lisos sin tejado, con una escalera de peto blanco en diagonal que sube a la azotea. La tapia es como la de su foto del Catastro (blanca, zócalo gris claro, ventanas de cristal mate metidas en el muro y portón corredero de lamas gris oscuro); el sitio exacto de cada puerta en la avenida es supuesto."
+}

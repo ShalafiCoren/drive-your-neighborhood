@@ -1,0 +1,275 @@
+{
+ "id": "3577311XG9837H",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.92,
+ "cambio": "retocada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.53,
+     "a": 0.37,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 0.37,
+     "a": 2.92,
+     "que": "cochera",
+     "alto": 1.95,
+     "color": "#dcd6ca",
+     "hoja": "lamas",
+     "hojas": 1,
+     "vertical": true,
+     "portada": {
+      "alto": 2.2,
+      "color": "blanco",
+      "forma": "recta",
+      "tejadillo": "#c9785e"
+     }
+    },
+    {
+     "de": 2.92,
+     "a": 3.52,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 3.52,
+     "a": 6.67,
+     "que": "muro",
+     "alto": 2.35,
+     "base": {
+      "alto": 1.0,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#e8ebe6",
+      "vertical": true
+     },
+     "arco": true
+    },
+    {
+     "de": 6.67,
+     "a": 7.22,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 7.22,
+     "a": 10.37,
+     "que": "muro",
+     "alto": 2.35,
+     "base": {
+      "alto": 1.0,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#e8ebe6",
+      "vertical": true
+     },
+     "arco": true
+    },
+    {
+     "de": 10.37,
+     "a": 10.92,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 10.92,
+     "a": 11.82,
+     "que": "puerta",
+     "alto": 1.95,
+     "color": "#dcd6ca",
+     "hoja": "lamas",
+     "vertical": true,
+     "portada": {
+      "alto": 2.15,
+      "color": "blanco",
+      "forma": "recta",
+      "tejadillo": "#c9785e"
+     }
+    },
+    {
+     "de": 11.82,
+     "a": 12.47,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 12.47,
+     "a": 15.57,
+     "que": "muro",
+     "alto": 2.35,
+     "base": {
+      "alto": 1.0,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#e8ebe6",
+      "vertical": true
+     },
+     "arco": true
+    },
+    {
+     "de": 15.57,
+     "a": 16.12,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    },
+    {
+     "de": 16.12,
+     "a": 19.27,
+     "que": "muro",
+     "alto": 2.35,
+     "base": {
+      "alto": 1.0,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#e8ebe6",
+      "vertical": true
+     },
+     "arco": true
+    },
+    {
+     "de": 19.27,
+     "a": 20.02,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbusto",
+     "x": 0.87,
+     "ancho": 2.2,
+     "z0": 2.7,
+     "z1": 3.4,
+     "fondo": 4.0,
+     "follaje": "#4f6038"
+    },
+    {
+     "que": "washingtonia",
+     "mapa": [
+      476.4,
+      -443.2
+     ],
+     "x": 0,
+     "ancho": 3.2,
+     "z0": 0,
+     "z1": 20.5
+    },
+    {
+     "que": "washingtonia",
+     "mapa": [
+      477.6,
+      -444.4
+     ],
+     "x": 0,
+     "ancho": 3.0,
+     "z0": 0,
+     "z1": 19.0
+    },
+    {
+     "que": "washingtonia",
+     "mapa": [
+      478.4,
+      -443.0
+     ],
+     "x": 0,
+     "ancho": 3.0,
+     "z0": 0,
+     "z1": 20.0
+    },
+    {
+     "que": "washingtonia",
+     "mapa": [
+      476.9,
+      -445.2
+     ],
+     "x": 0,
+     "ancho": 3.0,
+     "z0": 0,
+     "z1": 17.5
+    }
+   ],
+   "cosas": [
+    {
+     "que": "escalon",
+     "x": 10.47,
+     "z": 0.0,
+     "ancho": 1.8,
+     "alto": 0.12,
+     "color": "#a5684f"
+    },
+    {
+     "que": "contador",
+     "x": 13.92,
+     "z": 0.2,
+     "ancho": 0.35,
+     "alto": 0.3,
+     "color": "#8f8a80"
+    }
+   ],
+   "linea": [
+    [
+     434.01,
+     -471.72
+    ],
+    [
+     450.76,
+     -482.31
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#ead9c0",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "#cf8468",
+   "remate": "#ead9c0"
+  },
+  "petos": "#ead9c0",
+  "antenas": [
+   {
+    "x": 4.47,
+    "z1": 4.0,
+    "fondo": 10.0
+   }
+  ]
+ },
+ "nota": "Tapia blanca con lamas blancas de pie rematadas en arco y dos tejadillos de teja naranja viva, uno sobre el portón y otro sobre la puerta. La casa, baja y ancha, con tejado naranja a cuatro aguas y un porche en curva color crema. Al fondo, muy altas, cuatro palmeras de tronco fino juntas."
+}

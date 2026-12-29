@@ -1,0 +1,187 @@
+{
+ "id": "3177902XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.2,
+     "que": "pilar",
+     "alto": 0.78,
+     "color": "blanco",
+     "acabado": "rugoso",
+     "remate": "plano"
+    },
+    {
+     "de": 0.2,
+     "a": 1.45,
+     "que": "muro",
+     "alto": 0.35,
+     "color": "#8d8379",
+     "acabado": "rugoso"
+    },
+    {
+     "de": 1.45,
+     "a": 5.0,
+     "que": "muro",
+     "alto": 1.7,
+     "base": {
+      "alto": 0.5,
+      "color": "#4d463f",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#a9aaa0"
+     }
+    },
+    {
+     "de": 5.0,
+     "a": 7.4,
+     "que": "muro",
+     "alto": 1.7,
+     "base": {
+      "alto": 0.75,
+      "color": "blanco",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#a9aaa0"
+     }
+    },
+    {
+     "de": 7.4,
+     "a": 9.75,
+     "que": "muro",
+     "alto": 1.8,
+     "base": {
+      "alto": 0.55,
+      "color": "#b6ada0",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#c4bcb4"
+     }
+    },
+    {
+     "de": 9.75,
+     "a": 21.7,
+     "que": "casa"
+    },
+    {
+     "de": 21.7,
+     "a": 24.75,
+     "que": "muro",
+     "alto": 2.4,
+     "color": "#cfc1b8",
+     "acabado": "rugoso",
+     "tejadillo": "#a89c86"
+    },
+    {
+     "de": 24.75,
+     "a": 41.3,
+     "que": "muro",
+     "alto": 2.2,
+     "color": "#b9aba0",
+     "acabado": "rugoso",
+     "zocalo": {
+      "alto": 0.5,
+      "color": "#8f857c",
+      "acabado": "rugoso"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "cipres",
+     "x": -0.9,
+     "ancho": 1.25,
+     "z0": 0.0,
+     "z1": 5.6,
+     "fondo": 0.8
+    },
+    {
+     "que": "cipres",
+     "x": 0.1,
+     "ancho": 1.4,
+     "z0": 0.0,
+     "z1": 7.2,
+     "fondo": 0.9
+    },
+    {
+     "que": "arbusto",
+     "x": 5.7,
+     "ancho": 1.7,
+     "z0": 0.5,
+     "z1": 2.0,
+     "fondo": 1.2,
+     "follaje": "#8a9a3c",
+     "denso": 0.6
+    },
+    {
+     "que": "naranjo",
+     "x": 7.1,
+     "ancho": 2.6,
+     "z0": 1.2,
+     "z1": 4.3,
+     "fondo": 9.0,
+     "follaje": "#56602f"
+    }
+   ],
+   "vista": [
+    [
+     -1,
+     42,
+     36.0,
+     29.4,
+     2.08
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#d8c6bd",
+  "acabado": "rugoso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "#b8aa9a",
+   "aguas": "perpendicular"
+  },
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 15.45,
+    "z": 0.65,
+    "ancho": 1.17,
+    "alto": 1.5,
+    "fondo": 0.0,
+    "reja": true,
+    "marco": "negro"
+   }
+  ],
+  "chimeneas": [
+   {
+    "x": 17.2,
+    "z1": 5.7,
+    "ancho": 0.5,
+    "color": "crema",
+    "fondo": 1.8,
+    "forma": "tejadillo"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 17.9,
+    "z1": 8.5,
+    "fondo": 2.5
+   }
+  ]
+ },
+ "nota": "Pared lateral rosa viejo, lisa y larga, con una sola ventana con reja y manchas negras de humedad abajo; a la izquierda, dos cipreses altos y oscuros; a la derecha, tapia con remate de teja y luego otra tapia más baja y desconchada."
+}

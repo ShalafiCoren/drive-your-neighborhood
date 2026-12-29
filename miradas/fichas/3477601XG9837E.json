@@ -1,0 +1,201 @@
+{
+ "id": "3477601XG9837E",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.9,
+ "cambio": "nueva",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 13.0,
+     "que": "muro",
+     "alto": 2.6,
+     "base": {
+      "alto": 1.6,
+      "color": "blanco_roto",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#2f3742"
+     },
+     "zocalo": {
+      "alto": 0.22,
+      "color": "#b3aeac",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 13.0,
+     "a": 13.8,
+     "que": "pilar",
+     "alto": 2.75,
+     "color": "blanco_roto",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 13.8,
+     "a": 14.75,
+     "que": "puerta",
+     "alto": 2.15,
+     "color": "#2f3742",
+     "hoja": "lamas"
+    },
+    {
+     "de": 14.75,
+     "a": 18.7,
+     "que": "muro",
+     "alto": 2.25,
+     "color": "blanco_roto",
+     "acabado": "liso",
+     "zocalo": {
+      "alto": 0.22,
+      "color": "#b3aeac",
+      "acabado": "liso"
+     }
+    },
+    {
+     "de": 18.7,
+     "a": 21.8,
+     "que": "cochera",
+     "alto": 2.2,
+     "color": "#2f3742",
+     "hoja": "lamas",
+     "hojas": 2
+    },
+    {
+     "de": 21.8,
+     "a": 22.3,
+     "que": "muro",
+     "alto": 2.3,
+     "color": "blanco_roto",
+     "acabado": "liso",
+     "zocalo": {
+      "alto": 0.22,
+      "color": "#b3aeac",
+      "acabado": "liso"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "washingtonia",
+     "x": 4.1,
+     "ancho": 5.0,
+     "z0": 2.6,
+     "z1": 6.0,
+     "fondo": 1.5
+    },
+    {
+     "que": "palmito",
+     "x": 4.2,
+     "ancho": 2.2,
+     "z0": 2.6,
+     "z1": 3.4,
+     "fondo": 5.0
+    },
+    {
+     "que": "platanera",
+     "x": 9.4,
+     "ancho": 2.7,
+     "z0": 2.6,
+     "z1": 3.7,
+     "fondo": 1.2
+    },
+    {
+     "que": "arbusto",
+     "x": 12.0,
+     "ancho": 1.9,
+     "z0": 2.6,
+     "z1": 3.5,
+     "fondo": 1.5
+    }
+   ],
+   "vista": [
+    [
+     0.0,
+     4.0,
+     7.02,
+     -2.49,
+     2.29
+    ],
+    [
+     4.0,
+     18.14,
+     6.85,
+     17.6,
+     2.29
+    ],
+    [
+     18.15,
+     22.28,
+     6.85,
+     17.6,
+     2.29
+    ]
+   ],
+   "linea": [
+    [
+     401.92,
+     -471.67
+    ],
+    [
+     383.19,
+     -459.58
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco_roto",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "plana",
+   "pretil": 0.4
+  },
+  "color2": "#ddd8cf",
+  "donde2": "torre",
+  "carpinteria": "antracita",
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 10.35,
+    "z": 3.1,
+    "ancho": 0.4,
+    "alto": 0.75,
+    "fondo": 5.0,
+    "marco": "antracita"
+   },
+   {
+    "que": "ventana",
+    "x": 12.25,
+    "z": 2.5,
+    "ancho": 0.7,
+    "alto": 0.85,
+    "fondo": 6.0,
+    "marco": "antracita"
+   },
+   {
+    "que": "puerta",
+    "x": 15.0,
+    "z": 0.5,
+    "ancho": 0.45,
+    "alto": 3.1,
+    "fondo": 6.5,
+    "marco": "#6b4632"
+   },
+   {
+    "que": "ventana",
+    "x": 16.3,
+    "z": 3.9,
+    "ancho": 0.5,
+    "alto": 1.25,
+    "fondo": 6.0,
+    "marco": "antracita"
+   }
+  ]
+ },
+ "nota": "Casa moderna de varios cubos: unos lisos y otros con ranuras horizontales cada 25 cm, como sillares muy largos; terraza con barandilla de cristal hacia la esquina. Tapia blanca con zócalo gris y, encima, lamas anchas inclinadas de color azul grisáceo oscuro. Entre la acera rosa y la tapia hay una franja de grava gris de un metro."
+}

@@ -1,0 +1,117 @@
+{
+ "id": "3178650XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.75,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.3,
+     "a": -0.04,
+     "que": "pilar",
+     "alto": 1.0,
+     "color": "crema",
+     "acabado": "liso"
+    },
+    {
+     "de": -0.04,
+     "a": 0.68,
+     "que": "puerta",
+     "alto": 0.95,
+     "color": "gris_claro",
+     "hoja": "chapa"
+    },
+    {
+     "de": 0.68,
+     "a": 2.13,
+     "que": "muro",
+     "alto": 1.08,
+     "color": "crema",
+     "acabado": "liso"
+    },
+    {
+     "de": 2.13,
+     "a": 2.8,
+     "que": "puerta",
+     "alto": 1.85,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.5,
+     "forro": "lona_verde"
+    },
+    {
+     "de": 2.8,
+     "a": 3.4,
+     "que": "pilar",
+     "alto": 1.08,
+     "color": "crema",
+     "acabado": "liso"
+    },
+    {
+     "de": 3.4,
+     "a": 5.4,
+     "que": "muro",
+     "alto": 1.85,
+     "base": {
+      "alto": 0.5,
+      "color": "crema",
+      "acabado": "liso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.5,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "negro"
+      }
+     ]
+    },
+    {
+     "de": 5.4,
+     "a": 5.62,
+     "que": "pilar",
+     "alto": 1.08,
+     "color": "crema",
+     "acabado": "liso"
+    }
+   ],
+   "verde": [
+    {
+     "que": "buganvilla",
+     "x": -0.3,
+     "ancho": 5.9,
+     "z0": 1.1,
+     "z1": 3.5,
+     "fondo": 0.2,
+     "flor": "fucsia",
+     "flores": 0.08,
+     "follaje": "#6f6a48",
+     "denso": 0.95
+    }
+   ],
+   "vista": [
+    [
+     0.36,
+     5.71,
+     5.73,
+     10.04
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "crema"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Una buganvilla enorme de hoja parda y poca flor se come la tapia entera y tapa la casa; ramas sueltas hasta 4 m."
+}

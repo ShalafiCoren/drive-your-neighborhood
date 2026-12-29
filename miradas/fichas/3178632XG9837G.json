@@ -1,0 +1,142 @@
+{
+ "id": "3178632XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.9,
+ "cambio": "retocada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.15,
+     "que": "pilar",
+     "alto": 1.05,
+     "color": "blanco",
+     "acabado": "liso"
+    },
+    {
+     "de": 0.15,
+     "a": 1.79,
+     "que": "muro",
+     "alto": 1.88,
+     "base": {
+      "alto": 0.35,
+      "color": "blanco_roto",
+      "acabado": "rugoso",
+      "material": "tirolesa_gruesa"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.55,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "negro",
+       "forro": "#23806c",
+       "adorno": true
+      }
+     ]
+    },
+    {
+     "de": 1.79,
+     "a": 2.26,
+     "que": "pilar",
+     "alto": 1.0,
+     "color": "blanco_roto",
+     "acabado": "rugoso",
+     "material": "tirolesa_gruesa",
+     "remate": "redondo"
+    },
+    {
+     "de": 2.26,
+     "a": 3.1,
+     "que": "puerta",
+     "alto": 1.92,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.55,
+     "color_chapa": "#8d99a8",
+     "forro": "#23806c",
+     "adorno": true
+    },
+    {
+     "de": 3.1,
+     "a": 3.59,
+     "que": "pilar",
+     "alto": 1.0,
+     "color": "blanco_roto",
+     "acabado": "rugoso",
+     "material": "tirolesa_gruesa",
+     "remate": "redondo"
+    },
+    {
+     "de": 3.59,
+     "a": 5.7,
+     "que": "muro",
+     "alto": 1.88,
+     "base": {
+      "alto": 0.35,
+      "color": "blanco_roto",
+      "acabado": "rugoso",
+      "material": "tirolesa_gruesa"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.55,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "negro",
+       "forro": "#23806c",
+       "adorno": true
+      }
+     ]
+    }
+   ],
+   "verde": [
+    {
+     "que": "limonero",
+     "x": 0.64,
+     "ancho": 3.0,
+     "z0": 2.0,
+     "z1": 3.7,
+     "fondo": 2.0,
+     "fruta": 0.12
+    },
+    {
+     "que": "arbusto",
+     "x": 3.64,
+     "ancho": 2.0,
+     "z0": 1.8,
+     "z1": 2.4,
+     "fondo": 1.0,
+     "denso": 0.6,
+     "follaje": "#6f7048"
+    }
+   ],
+   "vista": [
+    [
+     0.35,
+     5.59,
+     6.14,
+     -0.05
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Celosía blanca abajo y reja negra con lona verde azulada por detrás."
+}

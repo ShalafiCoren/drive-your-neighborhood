@@ -1,0 +1,342 @@
+{
+ "id": "3277504XG9837E",
+ "calle": "Calle Islas Mauricio",
+ "seguro": 0.72,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 32.67,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 1.2,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "galvanizado",
+      "dibujo": "rombos"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": 0.0,
+     "ancho": 32.67,
+     "z0": 1.9,
+     "z1": 2.65,
+     "fondo": 0.15,
+     "recortada": true,
+     "follaje": "#6f653e"
+    },
+    {
+     "que": "seto",
+     "x": 0.0,
+     "ancho": 32.67,
+     "z0": 1.18,
+     "z1": 2.0,
+     "fondo": 0.2,
+     "denso": 0.75,
+     "follaje": "#4f4a30"
+    },
+    {
+     "que": "olivo",
+     "mapa": [
+      193.4,
+      -503.2
+     ],
+     "x": 0,
+     "ancho": 5.0,
+     "z0": 0,
+     "z1": 5.6,
+     "follaje": "#6b6850"
+    },
+    {
+     "que": "olivo",
+     "mapa": [
+      190.0,
+      -503.8
+     ],
+     "x": 0,
+     "ancho": 4.4,
+     "z0": 0,
+     "z1": 5.9,
+     "follaje": "#6b6850"
+    },
+    {
+     "que": "olivo",
+     "mapa": [
+      193.4,
+      -486.6
+     ],
+     "x": 0,
+     "ancho": 2.6,
+     "z0": 0,
+     "z1": 4.6,
+     "follaje": "#6b6850"
+    },
+    {
+     "que": "olivo",
+     "mapa": [
+      193.9,
+      -483.9
+     ],
+     "x": 0,
+     "ancho": 3.6,
+     "z0": 0,
+     "z1": 5.6,
+     "follaje": "#6b6850"
+    },
+    {
+     "que": "olivo",
+     "mapa": [
+      194.3,
+      -480.6
+     ],
+     "x": 0,
+     "ancho": 5.0,
+     "z0": 0,
+     "z1": 6.4,
+     "follaje": "#6b6850"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     2.5,
+     3.41,
+     -4.29,
+     2.26
+    ],
+    [
+     4.85,
+     13.25,
+     3.66,
+     14.18,
+     2.26
+    ],
+    [
+     13.3,
+     21.5,
+     3.66,
+     14.18,
+     2.26
+    ]
+   ]
+  },
+  "D": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.79,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 1.2,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "galvanizado",
+      "dibujo": "rombos"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": 0.0,
+     "ancho": 0.79,
+     "z0": 1.2,
+     "z1": 2.65,
+     "fondo": 0.15,
+     "recortada": true,
+     "follaje": "#695f3c"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     1.75,
+     5.25,
+     2.37,
+     2.25
+    ]
+   ],
+   "linea": [
+    [
+     194.35,
+     -506.18
+    ],
+    [
+     195.11,
+     -505.95
+    ]
+   ]
+  },
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.58,
+     "que": "muro",
+     "alto": 2.05,
+     "base": {
+      "alto": 1.2,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "galvanizado",
+      "dibujo": "rombos"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": 0.0,
+     "ancho": 2.58,
+     "z0": 1.2,
+     "z1": 2.65,
+     "fondo": 0.15,
+     "recortada": true,
+     "follaje": "#695f3c"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     3.55,
+     4.44,
+     6.25,
+     2.25
+    ]
+   ],
+   "linea": [
+    [
+     191.77,
+     -506.25
+    ],
+    [
+     194.35,
+     -506.18
+    ]
+   ]
+  },
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.3,
+     "que": "pilar",
+     "alto": 1.95,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 0.3,
+     "a": 2.6,
+     "que": "cochera",
+     "alto": 1.95,
+     "color": "#8e3b38",
+     "hoja": "barrotes",
+     "forro": "#8e3b38",
+     "hojas": 2
+    },
+    {
+     "de": 2.6,
+     "a": 6.0,
+     "que": "muro",
+     "alto": 1.95,
+     "color": "blanco",
+     "acabado": "cal"
+    },
+    {
+     "de": 6.0,
+     "a": 29.97,
+     "que": "muro",
+     "alto": 1.95,
+     "base": {
+      "alto": 1.1,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "galvanizado",
+      "dibujo": "rombos"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "seto",
+     "x": 5.8,
+     "ancho": 24.17,
+     "z0": 1.1,
+     "z1": 2.6,
+     "fondo": 0.15,
+     "recortada": true,
+     "follaje": "#695f3c"
+    }
+   ],
+   "vista": [
+    [
+     13.75,
+     24.35,
+     11.84,
+     45.61,
+     2.12
+    ]
+   ],
+   "linea": [
+    [
+     168.19,
+     -487.75
+    ],
+    [
+     191.77,
+     -506.25
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "chimeneas": [
+   {
+    "x": 30.2,
+    "z1": 4.45,
+    "ancho": 0.49,
+    "color": "blanco",
+    "fondo": 12.25,
+    "forma": "torre"
+   }
+  ],
+  "antenas": [
+   {
+    "x": 30.55,
+    "z1": 4.6,
+    "fondo": 12.25
+   }
+  ],
+  "color": "blanco",
+  "acabado": "cal",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco"
+ },
+ "nota": "Seto de ciprés cortado a escuadra que da la vuelta entera a la esquina, sobre un murete blanco encalado de cantos redondos; por debajo se ve la malla y sus postes. Encima asoman olivos y el piñón blanco, muy áspero, con una chimenea cuadrada de cabeza hueca y la antena al lado. Por Mauricio, al otro extremo, una cancela roja y un trozo de tapia blanca alta que baja en curva (eso, de la foto de 2014 y la aérea). De los últimos 11 m de Tabarca solo se sabe que sigue la misma tapia en la aérea."
+}

@@ -1,0 +1,147 @@
+{
+ "id": "3178647XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.88,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.21,
+     "a": 2.18,
+     "que": "muro",
+     "alto": 1.8,
+     "base": {
+      "alto": 0.83,
+      "color": "piedra_dorada",
+      "acabado": "piedra_irregular",
+      "material": "irregular_dorada"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     },
+     "albardilla": "#c49a80"
+    },
+    {
+     "de": 2.18,
+     "a": 2.68,
+     "que": "pilar",
+     "alto": 1.92,
+     "color": "salmon_claro",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 2.68,
+     "a": 3.5,
+     "que": "puerta",
+     "alto": 1.85,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.25
+    },
+    {
+     "de": 3.5,
+     "a": 3.97,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "salmon_claro",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 3.97,
+     "a": 5.25,
+     "que": "muro",
+     "alto": 1.8,
+     "base": {
+      "alto": 0.83,
+      "color": "piedra_dorada",
+      "acabado": "piedra_irregular",
+      "material": "irregular_dorada"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     },
+     "albardilla": "#c49a80"
+    },
+    {
+     "de": 5.25,
+     "a": 5.97,
+     "que": "puerta",
+     "alto": 0.85,
+     "color": "gris_claro",
+     "hoja": "chapa"
+    }
+   ],
+   "verde": [
+    {
+     "que": "buganvilla",
+     "x": -0.1,
+     "ancho": 3.85,
+     "z0": 1.0,
+     "z1": 2.95,
+     "fondo": 0.3,
+     "flor": "roja",
+     "flores": 0.12,
+     "follaje": "#77754c",
+     "denso": 0.6
+    },
+    {
+     "que": "arbol",
+     "x": 3.75,
+     "ancho": 1.8,
+     "z0": 1.1,
+     "z1": 2.6,
+     "fondo": 0.8,
+     "denso": 0.35
+    },
+    {
+     "que": "limonero",
+     "x": 3.65,
+     "ancho": 1.8,
+     "z0": 1.9,
+     "z1": 3.2,
+     "fondo": 2.2
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.11,
+     "z": 0.0,
+     "ancho": 0.34,
+     "alto": 0.25,
+     "color": "beige"
+    }
+   ],
+   "vista": [
+    [
+     0.36,
+     4.5,
+     5.31,
+     4.19
+    ],
+    [
+     4.52,
+     5.66,
+     5.31,
+     4.19
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_naranja",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Piedra dorada con llagas blancas, dos pilares salmón de cabeza redonda y buganvilla roja por encima de la puerta."
+}

@@ -1,0 +1,144 @@
+{
+ "id": "3178653XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.16,
+     "a": 0.41,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "#a39a8f",
+     "acabado": "lajas",
+     "material": "laja_fina"
+    },
+    {
+     "de": 0.41,
+     "a": 2.12,
+     "que": "muro",
+     "alto": 1.98,
+     "base": {
+      "alto": 1.74,
+      "color": "#a39a8f",
+      "acabado": "lajas",
+      "material": "laja_fina"
+     },
+     "encima": {
+      "que": "celosia",
+      "alto": 0.24,
+      "color": "blanco",
+      "dibujo": "aspas"
+     },
+     "panel": {
+      "z0": 1.03,
+      "z1": 1.74,
+      "color": "#ebc596"
+     }
+    },
+    {
+     "de": 2.12,
+     "a": 2.68,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "#a39a8f",
+     "acabado": "lajas",
+     "material": "laja_fina",
+     "tejadillo": "teja_clara"
+    },
+    {
+     "de": 2.68,
+     "a": 3.4,
+     "que": "puerta",
+     "alto": 1.93,
+     "color": "blanco",
+     "hoja": "chapa",
+     "tejadillo": "teja_clara"
+    },
+    {
+     "de": 3.4,
+     "a": 3.95,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "#a39a8f",
+     "acabado": "lajas",
+     "material": "laja_fina",
+     "tejadillo": "teja_clara"
+    },
+    {
+     "de": 3.95,
+     "a": 5.48,
+     "que": "muro",
+     "alto": 1.98,
+     "base": {
+      "alto": 1.74,
+      "color": "#a39a8f",
+      "acabado": "lajas",
+      "material": "laja_fina"
+     },
+     "encima": {
+      "que": "celosia",
+      "alto": 0.24,
+      "color": "blanco",
+      "dibujo": "aspas"
+     },
+     "panel": {
+      "z0": 1.03,
+      "z1": 1.74,
+      "color": "#ebc596"
+     }
+    },
+    {
+     "de": 5.48,
+     "a": 5.94,
+     "que": "pilar",
+     "alto": 2.1,
+     "color": "#a39a8f",
+     "acabado": "lajas",
+     "material": "laja_fina"
+    }
+   ],
+   "verde": [
+    {
+     "que": "olivo",
+     "x": 0.05,
+     "ancho": 3.6,
+     "z0": 1.9,
+     "z1": 4.8,
+     "fondo": 1.2
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": -0.06,
+     "z": 0.0,
+     "ancho": 0.3,
+     "alto": 0.24,
+     "color": "gris"
+    }
+   ],
+   "vista": [
+    [
+     0.36,
+     6.34,
+     5.8,
+     0.55
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Tapia alta de laja fina gris tostada con dos paños naranja claro, tira de celosía arriba y puerta blanca de forja bajo un tejadillo; un olivo grande asoma a la izquierda."
+}

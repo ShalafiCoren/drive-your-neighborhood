@@ -1,0 +1,107 @@
+{
+ "id": "3279118XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.9,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.5,
+     "que": "muro",
+     "alto": 2.45,
+     "color": "blanco",
+     "acabado": "liso",
+     "zocalo": {
+      "alto": 0.15,
+      "color": "#8d6c55",
+      "acabado": "aplacado"
+     }
+    },
+    {
+     "de": 2.5,
+     "a": 3.05,
+     "que": "pilar",
+     "alto": 2.45,
+     "color": "#b98a63",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 3.05,
+     "a": 3.7,
+     "que": "puerta",
+     "alto": 2.25,
+     "color": "blanco",
+     "hoja": "chapa"
+    },
+    {
+     "de": 3.7,
+     "a": 4.3,
+     "que": "pilar",
+     "alto": 2.45,
+     "color": "#b98a63",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 4.3,
+     "a": 6.1,
+     "que": "muro",
+     "alto": 2.4,
+     "color": "blanco",
+     "acabado": "liso",
+     "zocalo": {
+      "alto": 0.15,
+      "color": "#8d6c55",
+      "acabado": "aplacado"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbusto",
+     "x": 0.1,
+     "ancho": 2.8,
+     "z0": 2.3,
+     "z1": 3.9,
+     "fondo": 1.8,
+     "follaje": "#76803a"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.1,
+     5.1,
+     0.55,
+     2.09
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#ead2be",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "lados": {
+  "B": {
+   "muro": {
+    "de": 0.0,
+    "a": 1.0,
+    "que": "muro",
+    "alto": 2.35,
+    "color": "blanco",
+    "acabado": "liso"
+   }
+  }
+ },
+ "nota": "Tapia blanca lisa con la puerta entre dos franjas de cerámica que imita madera. Asoma un arbusto grande y redondo."
+}

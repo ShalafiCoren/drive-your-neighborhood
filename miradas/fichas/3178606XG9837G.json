@@ -1,0 +1,147 @@
+{
+ "id": "3178606XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.92,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.5,
+     "que": "muro",
+     "alto": 2.6,
+     "color": "#efe6d8",
+     "acabado": "aplacado",
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 0.5,
+     "a": 1.75,
+     "que": "muro",
+     "alto": 2.6,
+     "base": {
+      "alto": 1.5,
+      "color": "#efe6d8",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#4fae7a"
+     },
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 1.75,
+     "a": 2.25,
+     "que": "muro",
+     "alto": 2.6,
+     "color": "#efe6d8",
+     "acabado": "aplacado",
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 2.25,
+     "a": 3.05,
+     "que": "puerta",
+     "alto": 2.45,
+     "color": "#4c8c68",
+     "hoja": "mixta",
+     "chapa": 0.35,
+     "portada": {
+      "alto": 2.6,
+      "color": "#efe6d8",
+      "forma": "recta",
+      "tejadillo": "teja_rojiza"
+     },
+     "adorno": true
+    },
+    {
+     "de": 3.05,
+     "a": 3.5,
+     "que": "muro",
+     "alto": 2.6,
+     "color": "#efe6d8",
+     "acabado": "aplacado",
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 3.5,
+     "a": 5.2,
+     "que": "muro",
+     "alto": 2.6,
+     "base": {
+      "alto": 1.5,
+      "color": "#efe6d8",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "forro": "#4fae7a"
+     },
+     "tejadillo": "teja_rojiza"
+    },
+    {
+     "de": 5.2,
+     "a": 5.75,
+     "que": "muro",
+     "alto": 2.6,
+     "color": "#efe6d8",
+     "acabado": "aplacado",
+     "tejadillo": "teja_rojiza"
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": -0.7,
+     "ancho": 1.9,
+     "z0": 2.6,
+     "z1": 4.0,
+     "fondo": 2.0,
+     "follaje": "#7a8038",
+     "denso": 0.6
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     4.9,
+     5.7,
+     4.59,
+     2.25
+    ],
+    [
+     4.95,
+     6.75,
+     5.7,
+     4.59,
+     2.25
+    ]
+   ],
+   "linea": [
+    [
+     10.82,
+     -296.58
+    ],
+    [
+     5.99,
+     -293.38
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Un muro alto de mármol crema con dos ventanas de reja y malla verde, puerta verde de forja y tejadillo de teja roja y blanca de punta a punta."
+}

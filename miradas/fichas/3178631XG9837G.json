@@ -1,0 +1,170 @@
+{
+ "id": "3178631XG9837G",
+ "calle": "Calle Majahonda",
+ "seguro": 0.9,
+ "cambio": "retocada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": -0.27,
+     "a": 0.22,
+     "que": "pilar",
+     "alto": 1.05,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 0.22,
+     "a": 2.29,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 0.42,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.6,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "galvanizado",
+       "forro": "#6a7a70",
+       "adorno": true
+      }
+     ]
+    },
+    {
+     "de": 2.29,
+     "a": 2.84,
+     "que": "pilar",
+     "alto": 1.12,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 2.84,
+     "a": 3.64,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "galvanizado",
+     "hoja": "mixta",
+     "chapa": 0.65
+    },
+    {
+     "de": 3.64,
+     "a": 4.16,
+     "que": "pilar",
+     "alto": 1.12,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "redondo"
+    },
+    {
+     "de": 4.16,
+     "a": 5.75,
+     "que": "muro",
+     "alto": 2.0,
+     "base": {
+      "alto": 0.42,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.6,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "galvanizado",
+       "adorno": true
+      }
+     ]
+    },
+    {
+     "de": 5.75,
+     "a": 5.92,
+     "que": "pilar",
+     "alto": 1.0,
+     "color": "blanco",
+     "acabado": "liso"
+    }
+   ],
+   "verde": [
+    {
+     "que": "enredadera",
+     "x": 0.14,
+     "ancho": 4.6,
+     "z0": 1.9,
+     "z1": 3.3,
+     "fondo": 0.3,
+     "denso": 0.95,
+     "follaje": "#5f5538"
+    },
+    {
+     "que": "arbusto",
+     "x": 3.74,
+     "ancho": 1.9,
+     "z0": 0.9,
+     "z1": 2.0,
+     "fondo": 0.6,
+     "denso": 0.5,
+     "follaje": "#6c7a45"
+    },
+    {
+     "que": "arbol",
+     "x": 3.84,
+     "ancho": 1.2,
+     "z0": 2.2,
+     "z1": 3.6,
+     "fondo": 1.5
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": -0.3,
+     "z": 0.0,
+     "ancho": 0.4,
+     "alto": 0.2,
+     "color": "blanco"
+    },
+    {
+     "que": "contador",
+     "x": 0.26,
+     "z": 0.0,
+     "ancho": 0.42,
+     "alto": 0.2,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     0.34,
+     5.55,
+     6.1,
+     8.83
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "crema",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Blanca, con celosía y pilares de cabeza redonda; reja gris y una masa de enredadera parda por encima."
+}

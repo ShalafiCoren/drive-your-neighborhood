@@ -1,0 +1,127 @@
+{
+ "id": "3178609XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.85,
+ "cambio": "retocada",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.35,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "#e6d3bd",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 0.35,
+     "a": 1.2,
+     "que": "muro",
+     "alto": 2.0,
+     "color": "#e6d3bd",
+     "acabado": "aplacado"
+    },
+    {
+     "de": 1.2,
+     "a": 3.35,
+     "que": "cochera",
+     "alto": 1.75,
+     "color": "blanco",
+     "hoja": "mixta",
+     "chapa": 0.4,
+     "forro": "#3b4346",
+     "hojas": 2
+    },
+    {
+     "de": 3.35,
+     "a": 3.95,
+     "que": "muro",
+     "alto": 1.95,
+     "color": "#e3dcd2",
+     "acabado": "aplacado"
+    },
+    {
+     "de": 3.95,
+     "a": 5.6,
+     "que": "muro",
+     "alto": 1.95,
+     "base": {
+      "alto": 1.75,
+      "color": "#e6d3bd",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "blanco",
+      "adorno": true
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbusto",
+     "x": 5.5,
+     "ancho": 0.8,
+     "z0": 0.3,
+     "z1": 2.4,
+     "fondo": 0.2,
+     "follaje": "#5f6e35"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.3,
+     "z": 0.05,
+     "ancho": 0.3,
+     "alto": 0.35,
+     "color": "#b9b9b5"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.65,
+     5.94,
+     8.52,
+     2.27
+    ]
+   ],
+   "linea": [
+    [
+     28.19,
+     -308.06
+    ],
+    [
+     23.44,
+     -304.93
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "huecos": [
+   {
+    "que": "ventana",
+    "x": 4.2,
+    "z": 0.9,
+    "ancho": 0.8,
+    "alto": 1.1,
+    "fondo": 5.0,
+    "reja": true,
+    "marco": "negro"
+   }
+  ]
+ },
+ "nota": "Tapia de losa crema con remiendos (faltan piezas junto a la puerta), puerta blanca de dos hojas y una figura clara de águila sobre el pilar."
+}

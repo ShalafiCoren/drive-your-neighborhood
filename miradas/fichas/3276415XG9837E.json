@@ -1,0 +1,258 @@
+{
+ "id": "3276415XG9837E",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.6,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.4,
+     "que": "pilar",
+     "alto": 1.72,
+     "color": "crema",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 0.4,
+     "a": 2.83,
+     "que": "muro",
+     "alto": 1.68,
+     "base": {
+      "alto": 0.77,
+      "color": "crema",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     },
+     "arco": true
+    },
+    {
+     "de": 2.83,
+     "a": 3.23,
+     "que": "pilar",
+     "alto": 1.72,
+     "color": "crema",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 3.23,
+     "a": 5.66,
+     "que": "muro",
+     "alto": 1.68,
+     "base": {
+      "alto": 0.77,
+      "color": "crema",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     },
+     "arco": true
+    },
+    {
+     "de": 5.66,
+     "a": 6.06,
+     "que": "pilar",
+     "alto": 1.72,
+     "color": "crema",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 6.06,
+     "a": 8.49,
+     "que": "muro",
+     "alto": 1.68,
+     "base": {
+      "alto": 0.77,
+      "color": "crema",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     },
+     "arco": true
+    },
+    {
+     "de": 8.49,
+     "a": 8.89,
+     "que": "pilar",
+     "alto": 1.72,
+     "color": "crema",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 8.89,
+     "a": 11.32,
+     "que": "muro",
+     "alto": 1.68,
+     "base": {
+      "alto": 0.77,
+      "color": "crema",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     },
+     "arco": true
+    },
+    {
+     "de": 11.32,
+     "a": 11.72,
+     "que": "pilar",
+     "alto": 1.72,
+     "color": "crema",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 11.72,
+     "a": 14.15,
+     "que": "muro",
+     "alto": 1.68,
+     "base": {
+      "alto": 0.77,
+      "color": "crema",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     },
+     "arco": true
+    },
+    {
+     "de": 14.15,
+     "a": 14.55,
+     "que": "pilar",
+     "alto": 1.72,
+     "color": "crema",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 14.55,
+     "a": 16.98,
+     "que": "muro",
+     "alto": 1.68,
+     "base": {
+      "alto": 0.77,
+      "color": "crema",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     },
+     "arco": true
+    },
+    {
+     "de": 16.98,
+     "a": 17.38,
+     "que": "pilar",
+     "alto": 1.72,
+     "color": "crema",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 17.38,
+     "a": 19.81,
+     "que": "muro",
+     "alto": 1.68,
+     "base": {
+      "alto": 0.77,
+      "color": "crema",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     },
+     "arco": true
+    },
+    {
+     "de": 19.81,
+     "a": 20.4,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "crema",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 20.4,
+     "a": 22.35,
+     "que": "cochera",
+     "alto": 1.6,
+     "color": "granate",
+     "hoja": "barrotes",
+     "hojas": 2,
+     "arco": true,
+     "portada": {
+      "alto": 2.1,
+      "color": "crema",
+      "forma": "arco"
+     }
+    },
+    {
+     "de": 22.35,
+     "a": 23.0,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "crema",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 23.0,
+     "a": 23.75,
+     "que": "muro",
+     "alto": 1.6,
+     "color": "crema",
+     "acabado": "liso"
+    }
+   ],
+   "vista": [
+    [
+     -1,
+     24,
+     10.5,
+     16.8,
+     1.47
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#ead3ae",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "crema"
+  },
+  "petos": "crema",
+  "chimeneas": [
+   {
+    "x": 13.2,
+    "z1": 3.1,
+    "ancho": 0.55,
+    "color": "#ead3ae",
+    "fondo": 6.5,
+    "forma": "torre"
+   }
+  ]
+ },
+ "nota": "Tapia crema con pilares y paños blancos de canto curvo entre ellos, todos iguales, y al final una puerta granate bajo un arco de obra."
+}

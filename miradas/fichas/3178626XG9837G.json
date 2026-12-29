@@ -1,0 +1,144 @@
+{
+ "id": "3178626XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.3,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "#cebba8",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 0.3,
+     "a": 0.85,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 1.2,
+      "color": "#d9d6cf",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     }
+    },
+    {
+     "de": 0.85,
+     "a": 1.35,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "#cebba8",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 1.35,
+     "a": 3.05,
+     "que": "cochera",
+     "alto": 2.15,
+     "color": "negro",
+     "hoja": "mixta",
+     "chapa": 0.25,
+     "hojas": 2,
+     "arco": true
+    },
+    {
+     "de": 3.05,
+     "a": 3.6,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "#cebba8",
+     "acabado": "aplacado",
+     "remate": "plano"
+    },
+    {
+     "de": 3.6,
+     "a": 5.2,
+     "que": "muro",
+     "alto": 2.3,
+     "base": {
+      "alto": 0.6,
+      "color": "#cebba8",
+      "acabado": "aplacado"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.55,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "negro"
+      }
+     ]
+    },
+    {
+     "de": 5.2,
+     "a": 5.95,
+     "que": "pilar",
+     "alto": 2.35,
+     "color": "#cebba8",
+     "acabado": "aplacado",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbol",
+     "x": 1.2,
+     "ancho": 5.2,
+     "z0": 2.1,
+     "z1": 3.7,
+     "fondo": 1.6,
+     "follaje": "#4e5a34"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.3,
+     "z": 0.1,
+     "ancho": 0.6,
+     "alto": 0.95,
+     "color": "#cfccc6"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     5.45,
+     4.39,
+     -3.28,
+     2.14
+    ],
+    [
+     5.5,
+     6.9,
+     4.78,
+     12.02,
+     2.3
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Pilares de losa jaspeada con figuras blancas encima (águilas y pájaros), verja negra y, detrás, un níspero grande de hoja oscura."
+}

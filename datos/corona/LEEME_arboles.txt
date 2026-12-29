@@ -1,0 +1,41 @@
+ÁRBOLES Y PLANTACIONES DE LAS CORONAS (23-dic-2026, 17:35)
+
+Qué hay
+  arboles\<i>_<j>.json        948 teselas, 74.226 árboles sueltos: [x, y, alto, copa, especie].
+  plantaciones\<i>_<j>.json   948 teselas, 478 campos en 1.287 trozos, 567 ha.
+  Cada plantación lleva un dato de más, "origen" [x, y]: un punto donde cae un árbol (o, si las copas se tocan, una fila).
+  Si las filas arrancan ahí, coinciden con las de la foto del suelo.
+
+Cómo sale
+  Plantaciones: la transformada de Fourier de cada parcela, en la foto de 2025, da el rumbo y las dos separaciones.
+  Árboles sueltos: manchas verdes con grano en la misma foto. Alto: láser de 2016, si no el de 2009, si no lo corriente para su copa.
+  Todo está en el marco del Catastro, con el mismo campo que la foto del suelo (guiones\encaje.py).
+  A las 17:31 se quitaron 3.337 árboles de dentro de cultivos, invernaderos, balsas y pistas, a más de 4 m del borde.
+  Para devolverlos: bajado\limpio\arboles_corona\quitados_suelos.json, por tesela.
+
+Qué se ha mirado
+  88 campos con sus filas encima de la foto. 79 bien. 4 eran hortaliza y se quitaron. 5 están mal y siguen puestos, todos en la corona 1 y
+  pequeños (0,8 ha en total): tres jardines o setos y una hilera sola con filas inventadas, y uno con la separación equivocada.
+  En las coronas 2 y 3 se miraron los más grandes. Los otros 394 campos no los ha mirado nadie.
+  Árboles sueltos: cinco sitios por encima, sin contar aciertos. No hay porcentaje.
+  El quite: seis campos, todo hortaliza. En el de (-1780, -1370) se fue también parte de una hilera de arbolitos de la linde.
+
+Qué está mal o no se sabe
+  - Faltan plantaciones, sobre todo en la corona 3. Sus árboles están, pero sueltos y sin orden: 160 parcelas con unos 22.000.
+    Se saltaron 228 parcelas que se salen de los 9 x 9 km, y se descartaron huertos muy cerrados.
+  - Palmeras: solo hay washingtonias, por su altura. Las datileras y canarias salen como otra especie o no salen.
+  - La especie es una regla de color, tamaño y sitio. No la ha comprobado nadie.
+  - Faltan arbolitos de calle y de aparcamiento. Sobran algunos en céspedes de jardín.
+  - Quedan falsos en bancales que `suelos` no llama cultivo, como los de alrededor de (-3125, 2830).
+
+Repetirlo desde cero (guiones-corona\, con el Python de requirements.txt y -I)
+  1. arboles_base.py
+  2. arboles_mide.py 1 0 1     y lo mismo con 2 y 3
+  3. bash arboles_todo.sh 0    y, a la vez o después, bash arboles_todo.sh 1. Son las filas de las tres coronas.
+  4. arboles_red_datos.py ; después, con un Python que tenga torch y -I: arboles_red.py entrena 2400 ; arboles_red.py mira
+     Usa la tarjeta (menos de 2 GB) y unos 4 GB de memoria.
+  5. arboles_escribe.py 1      y lo mismo con 2 y 3
+  6. arboles_quita.py escribe
+  OJO: no sale lo mismo que hay ahora. Lo escrito es de una versión anterior de arboles_escribe.py, sin la red, que ya no está.
+  La de ahora solo se ha probado en seco con la corona 1.
+  OJO: el paso 3 se cortó a medias. Los campos_*.json mezclan dos versiones: no lances el 5 sin repetir entero el 3.

@@ -1,0 +1,203 @@
+{
+ "id": "30035A01100046",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.75,
+ "cambio": "igual",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.95,
+     "que": "puerta",
+     "alto": 1.65,
+     "color": "#d8cfc4",
+     "hoja": "barrotes"
+    },
+    {
+     "de": 0.95,
+     "a": 11.0,
+     "que": "muro",
+     "alto": 1.7,
+     "base": {
+      "alto": 0.03,
+      "color": "gris",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#2f8f74"
+     }
+    }
+   ],
+   "linea": [
+    [
+     54.2,
+     -153.1
+    ],
+    [
+     64.2,
+     -157.7
+    ]
+   ]
+  },
+  "C": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 29.07,
+     "que": "muro",
+     "alto": 1.3,
+     "base": {
+      "alto": 0.03,
+      "color": "gris",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "malla",
+      "color": "#7a5a44",
+      "dibujo": "rombos"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "olivo",
+     "mapa": [
+      53.5,
+      -144.5
+     ],
+     "x": 0,
+     "ancho": 9.0,
+     "z0": 0,
+     "z1": 5.5,
+     "follaje": "#7a8168"
+    },
+    {
+     "que": "olivo",
+     "mapa": [
+      44.5,
+      -147.0
+     ],
+     "x": 0,
+     "ancho": 6.0,
+     "z0": 0,
+     "z1": 4.5,
+     "follaje": "#7a8168"
+    },
+    {
+     "que": "olivo",
+     "mapa": [
+      68.0,
+      -148.5
+     ],
+     "x": 0,
+     "ancho": 8.0,
+     "z0": 0,
+     "z1": 5.5,
+     "follaje": "#7a8168"
+    },
+    {
+     "que": "olivo",
+     "mapa": [
+      60.5,
+      -150.5
+     ],
+     "x": 0,
+     "ancho": 4.0,
+     "z0": 0,
+     "z1": 4.2,
+     "follaje": "#7a8168"
+    },
+    {
+     "que": "olivo",
+     "mapa": [
+      64.0,
+      -154.0
+     ],
+     "x": 0,
+     "ancho": 3.4,
+     "z0": 0,
+     "z1": 3.6,
+     "follaje": "#7a8168"
+    },
+    {
+     "que": "olivo",
+     "mapa": [
+      34.0,
+      -141.0
+     ],
+     "x": 0,
+     "ancho": 9.0,
+     "z0": 0,
+     "z1": 6.0,
+     "follaje": "#7a8168"
+    },
+    {
+     "que": "cipres",
+     "mapa": [
+      50.4,
+      -141.8
+     ],
+     "x": 0,
+     "ancho": 2.2,
+     "z0": 0,
+     "z1": 10.0
+    },
+    {
+     "que": "cipres",
+     "mapa": [
+      48.3,
+      -142.8
+     ],
+     "x": 0,
+     "ancho": 1.8,
+     "z0": 0,
+     "z1": 8.0
+    },
+    {
+     "que": "cactus",
+     "mapa": [
+      50.5,
+      -150.5
+     ],
+     "x": 0,
+     "ancho": 4.0,
+     "z0": 0,
+     "z1": 1.8,
+     "follaje": "#8a9a62"
+    },
+    {
+     "que": "cactus",
+     "mapa": [
+      47.0,
+      -148.6
+     ],
+     "x": 0,
+     "ancho": 3.5,
+     "z0": 0,
+     "z1": 1.6,
+     "follaje": "#8a9a62"
+    }
+   ],
+   "linea": [
+    [
+     28.0,
+     -140.5
+    ],
+    [
+     54.2,
+     -153.1
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "plana"
+  }
+ },
+ "nota": "Olivar pegado a la carretera, sin acera: valla de postes oxidados tapada con malla de sombreo verde, una cancela blanca con óxido y, dentro, olivos redondos, chumberas y dos cipreses. Tierra naranja y hierbajos al pie."
+}

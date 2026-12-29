@@ -1,0 +1,167 @@
+{
+ "id": "3177909XG9837E",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.03,
+     "a": 0.23,
+     "que": "pilar",
+     "alto": 1.7,
+     "color": "blanco",
+     "acabado": "azulejo"
+    },
+    {
+     "de": 0.23,
+     "a": 2.03,
+     "que": "muro",
+     "alto": 1.8,
+     "base": {
+      "alto": 0.78,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     }
+    },
+    {
+     "de": 2.03,
+     "a": 2.28,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "azulejo"
+    },
+    {
+     "de": 2.28,
+     "a": 3.11,
+     "que": "puerta",
+     "alto": 2.0,
+     "color": "#3f4248",
+     "hoja": "mixta",
+     "chapa": 0.5
+    },
+    {
+     "de": 3.11,
+     "a": 3.48,
+     "que": "pilar",
+     "alto": 2.0,
+     "color": "blanco",
+     "acabado": "azulejo"
+    },
+    {
+     "de": 3.48,
+     "a": 5.98,
+     "que": "muro",
+     "alto": 1.8,
+     "base": {
+      "alto": 0.75,
+      "color": "blanco",
+      "acabado": "azulejo"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "hiedra",
+     "x": 0.18,
+     "ancho": 2.05,
+     "z0": 0.75,
+     "z1": 2.8,
+     "fondo": 0.05,
+     "follaje": "#55593a"
+    },
+    {
+     "que": "enredadera",
+     "x": 2.13,
+     "ancho": 3.9,
+     "z0": 1.6,
+     "z1": 2.9,
+     "fondo": 0.05,
+     "follaje": "#74803f"
+    },
+    {
+     "que": "hiedra",
+     "x": 3.33,
+     "ancho": 2.65,
+     "z0": 0.68,
+     "z1": 2.2,
+     "fondo": 0.05,
+     "follaje": "#4d5236"
+    },
+    {
+     "que": "ficus",
+     "mapa": [
+      57.8,
+      -494.7
+     ],
+     "x": 0,
+     "ancho": 1.4,
+     "z0": 0,
+     "z1": 4.5,
+     "tronco_libre": 3.1,
+     "recortada": true,
+     "follaje": "#737c3a"
+    },
+    {
+     "que": "washingtonia",
+     "mapa": [
+      52.6,
+      -491.35
+     ],
+     "x": 0,
+     "ancho": 4.6,
+     "z0": 0,
+     "z1": 13.3,
+     "tronco_libre": 8.6
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.53,
+     "z": 0.0,
+     "ancho": 0.37,
+     "alto": 0.2,
+     "color": "#9aa0a4"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.8,
+     9.08,
+     -2.88,
+     2.08
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "#b9a692"
+  },
+  "petos": "blanco",
+  "antenas": [
+   {
+    "x": 0.88,
+    "z1": 3.6,
+    "fondo": 11.0
+   }
+  ]
+ },
+ "nota": "La casa de la hiedra: una mata espesa de hiedra y trepadora cubre la tapia entera, pasa por encima de la puerta y cuelga hasta media altura. Por arriba asoman un arbolito recortado en bola y, detrás, una palmera altísima y fina."
+}

@@ -1,0 +1,331 @@
+{
+ "id": "3277512XG9837G",
+ "calle": "Calle Islas Cíes",
+ "seguro": 0.85,
+ "cambio": "retocada",
+ "frentes": {
+  "B": {
+   "tramos": [
+    {
+     "de": -1.0,
+     "a": 1.3,
+     "que": "cochera",
+     "alto": 1.75,
+     "color": "blanco",
+     "hoja": "chapa",
+     "hojas": 2
+    },
+    {
+     "de": 1.3,
+     "a": 4.7,
+     "que": "muro",
+     "alto": 1.75,
+     "base": {
+      "alto": 1.02,
+      "color": "#8f776c",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "chapa",
+      "color": "blanco"
+     }
+    },
+    {
+     "de": 4.7,
+     "a": 5.75,
+     "que": "pilar",
+     "alto": 1.75,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "bola"
+    },
+    {
+     "de": 5.75,
+     "a": 6.6,
+     "que": "puerta",
+     "alto": 1.75,
+     "color": "#6f5343",
+     "hoja": "barrotes",
+     "forro": "#6f5343",
+     "forro_delante": true
+    },
+    {
+     "de": 6.6,
+     "a": 8.85,
+     "que": "muro",
+     "alto": 1.55,
+     "base": {
+      "alto": 1.15,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco",
+      "dibujo": "aspas"
+     }
+    },
+    {
+     "de": 8.85,
+     "a": 11.1,
+     "que": "cochera",
+     "alto": 1.7,
+     "color": "#6f5343",
+     "hoja": "barrotes",
+     "forro": "#6f5343",
+     "forro_delante": true,
+     "hojas": 2
+    },
+    {
+     "de": 11.1,
+     "a": 11.7,
+     "que": "muro",
+     "alto": 1.55,
+     "base": {
+      "alto": 1.15,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco",
+      "dibujo": "aspas"
+     }
+    },
+    {
+     "de": 11.7,
+     "a": 14.1,
+     "que": "cochera",
+     "alto": 1.85,
+     "color": "blanco",
+     "hoja": "chapa",
+     "hojas": 2,
+     "arco": true
+    },
+    {
+     "de": 14.1,
+     "a": 16.1,
+     "que": "muro",
+     "alto": 1.55,
+     "base": {
+      "alto": 1.12,
+      "color": "#a09d99",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco",
+      "dibujo": "aspas"
+     }
+    },
+    {
+     "de": 16.1,
+     "a": 17.25,
+     "que": "puerta",
+     "alto": 1.9,
+     "color": "blanco",
+     "hoja": "chapa",
+     "arco": true
+    },
+    {
+     "de": 17.25,
+     "a": 18.35,
+     "que": "muro",
+     "alto": 1.55,
+     "base": {
+      "alto": 1.12,
+      "color": "#a09d99",
+      "acabado": "rugoso"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco",
+      "dibujo": "aspas"
+     }
+    },
+    {
+     "de": 18.35,
+     "a": 19.35,
+     "que": "puerta",
+     "alto": 1.65,
+     "color": "#6f9a92",
+     "hoja": "mixta",
+     "chapa": 0.5,
+     "forro": "#6f9a92",
+     "arco": true
+    },
+    {
+     "de": 19.35,
+     "a": 21.75,
+     "que": "muro",
+     "alto": 1.6,
+     "base": {
+      "alto": 1.15,
+      "color": "#c6b19a",
+      "acabado": "aplacado"
+     },
+     "encima": {
+      "que": "celosia",
+      "color": "blanco",
+      "dibujo": "aspas"
+     }
+    },
+    {
+     "de": 21.75,
+     "a": 24.6,
+     "que": "cochera",
+     "alto": 1.8,
+     "color": "#6f9a92",
+     "hoja": "mixta",
+     "chapa": 0.5,
+     "forro": "#6f9a92",
+     "arco": true,
+     "hojas": 2
+    },
+    {
+     "de": 24.6,
+     "a": 25.0,
+     "que": "pilar",
+     "alto": 1.75,
+     "color": "#c6b19a",
+     "acabado": "aplacado",
+     "remate": "bola"
+    }
+   ],
+   "verde": [
+    {
+     "que": "buganvilla",
+     "x": 17.2,
+     "ancho": 1.6,
+     "z0": 1.35,
+     "z1": 2.15,
+     "fondo": 0.2,
+     "flor": "fucsia",
+     "flores": 0.6
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 17.35,
+     "z": 0.1,
+     "ancho": 0.75,
+     "alto": 1.15,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     4.65,
+     7.32,
+     -1.68,
+     2.085
+    ],
+    [
+     4.7,
+     19.15,
+     7.19,
+     18.42,
+     2.15
+    ],
+    [
+     19.2,
+     25.05,
+     7.19,
+     18.42,
+     2.15
+    ]
+   ],
+   "linea": [
+    [
+     183.39,
+     -331.17
+    ],
+    [
+     170.33,
+     -351.39
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "viviendas": [
+   {
+    "de": -0.3,
+    "a": 4.95,
+    "tipo": "duplex_balaustrada",
+    "eje": 3.1,
+    "pared": "#8f776c",
+    "canto": "#b9a58e",
+    "teja": "#5e5954",
+    "toldo": "#a98d80",
+    "antena": true,
+    "aire": true,
+    "toldo_rayas": "blanco"
+   },
+   {
+    "de": 4.95,
+    "a": 10.2,
+    "tipo": "duplex_balaustrada",
+    "eje": 8.9,
+    "pared": "#a39f9c",
+    "canto": "#b9a58e",
+    "teja": "#5e5954",
+    "contraventana": "#6f5343",
+    "antena": true
+   },
+   {
+    "de": 12.5,
+    "a": 18.05,
+    "tipo": "duplex_balaustrada",
+    "eje": 15.6,
+    "mete": 1.2,
+    "pared": "#a5a19d",
+    "canto": "#d6c08f",
+    "teja": "#55504c",
+    "contraventana": "blanco",
+    "antena": true
+   },
+   {
+    "de": 18.05,
+    "a": 23.6,
+    "tipo": "duplex_balaustrada",
+    "eje": 20.6,
+    "mete": 1.2,
+    "pared": "#c6b19a",
+    "canto": "blanco",
+    "teja": "#55504c",
+    "contraventana": "blanco",
+    "toldo": "#d9c7a8",
+    "parabolica": true,
+    "toldo_rayas": "blanco"
+   }
+  ],
+  "color": "#a39f9c",
+  "acabado": "rugoso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "#5e5954",
+   "remate": "#b9a58e"
+  },
+  "petos": "blanco",
+  "toldos": [
+   {
+    "x": 9.0,
+    "z": 2.5,
+    "ancho": 3.8,
+    "color": "blanco",
+    "fondo": 1.5
+   },
+   {
+    "x": 15.4,
+    "z": 2.35,
+    "ancho": 2.2,
+    "color": "#f0c419",
+    "fondo": 1.2
+   }
+  ]
+ },
+ "nota": "Cuatro dúplex de la misma obra, cada uno pintado a su manera: piedra marrón rojiza, blanco, gris y piedra clara. Los cuatro con balcón corrido de balaustres blancos en la planta de arriba, tejado de teja gris oscura y una buhardilla en punta. En la calle, una vela de sombra blanca y otra amarilla. La celosía de la tapia es de abanicos."
+}

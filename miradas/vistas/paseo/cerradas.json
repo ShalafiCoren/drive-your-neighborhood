@@ -1,0 +1,387 @@
+{
+"majahonda_001_i1": {
+"x": -47.17,
+"y": -317.59,
+"rumbo": 2.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_001_i2": {
+"x": -47.17,
+"y": -317.59,
+"rumbo": 61.7,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_001_o": {
+"x": -47.17,
+"y": -317.59,
+"rumbo": 211.9,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_002_i1": {
+"x": -34.22,
+"y": -326.48,
+"rumbo": 2.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_002_i2": {
+"x": -34.22,
+"y": -326.48,
+"rumbo": 61.7,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_003_i1": {
+"x": -21.29,
+"y": -335.06,
+"rumbo": 2.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_003_i2": {
+"x": -21.29,
+"y": -335.06,
+"rumbo": 61.7,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_003_o": {
+"x": -21.29,
+"y": -335.06,
+"rumbo": 211.9,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_004_i1": {
+"x": -8.3,
+"y": -343.52,
+"rumbo": 2.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_004_i2": {
+"x": -8.3,
+"y": -343.52,
+"rumbo": 62.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_005_i1": {
+"x": 4.53,
+"y": -351.57,
+"rumbo": 2.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_005_i2": {
+"x": 4.53,
+"y": -351.57,
+"rumbo": 61.7,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_005_o": {
+"x": 4.53,
+"y": -351.57,
+"rumbo": 211.9,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_006_i1": {
+"x": 17.2,
+"y": -359.92,
+"rumbo": 2.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_006_i2": {
+"x": 17.2,
+"y": -359.92,
+"rumbo": 61.7,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_007_i1": {
+"x": 29.47,
+"y": -368.53,
+"rumbo": 2.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_007_i2": {
+"x": 29.47,
+"y": -368.53,
+"rumbo": 61.7,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_007_o": {
+"x": 29.47,
+"y": -368.53,
+"rumbo": 211.9,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_008_i1": {
+"x": 41.75,
+"y": -377.05,
+"rumbo": 2.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_008_i2": {
+"x": 41.75,
+"y": -377.05,
+"rumbo": 62.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_009_i1": {
+"x": 54.32,
+"y": -385.44,
+"rumbo": 2.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_009_i2": {
+"x": 54.32,
+"y": -385.44,
+"rumbo": 61.7,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_009_o": {
+"x": 54.32,
+"y": -385.44,
+"rumbo": 211.9,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_010_i1": {
+"x": 66.99,
+"y": -393.53,
+"rumbo": 2.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_010_i2": {
+"x": 66.99,
+"y": -393.53,
+"rumbo": 62.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_011_i1": {
+"x": 83.42,
+"y": -404.82,
+"rumbo": 2.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_011_i2": {
+"x": 83.42,
+"y": -404.82,
+"rumbo": 61.7,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_011_o": {
+"x": 83.42,
+"y": -404.82,
+"rumbo": 211.9,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_012_i1": {
+"x": 95.77,
+"y": -413.05,
+"rumbo": 2.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_012_i2": {
+"x": 95.77,
+"y": -413.05,
+"rumbo": 62.1,
+"cabeceo": -4.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_001_e": {
+"x": -47.17,
+"y": -317.59,
+"rumbo": 122.1,
+"cabeceo": 12.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_005_e": {
+"x": 4.53,
+"y": -351.57,
+"rumbo": 122.1,
+"cabeceo": 12.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_009_e": {
+"x": 54.32,
+"y": -385.44,
+"rumbo": 122.1,
+"cabeceo": 12.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_013_e": {
+"x": 106.24,
+"y": -420.0,
+"rumbo": 122.1,
+"cabeceo": 12.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_007_e": {
+"x": 29.47,
+"y": -368.53,
+"rumbo": 122.1,
+"cabeceo": 12.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_011_e": {
+"x": 83.42,
+"y": -404.82,
+"rumbo": 122.1,
+"cabeceo": 12.0,
+"calle": "Calle Majahonda"
+},
+"majahonda_003_e": {
+"x": -21.29,
+"y": -335.06,
+"rumbo": 122.1,
+"cabeceo": 12.0,
+"calle": "Calle Majahonda"
+},
+"tabarca_001_i1": {
+"x": 196.13,
+"y": -540.38,
+"rumbo": 244.2,
+"cabeceo": 4.0,
+"calle": "Calle Islas Tabarca"
+},
+"tabarca_001_i2": {
+"x": 196.13,
+"y": -540.38,
+"rumbo": 301.3,
+"cabeceo": 4.0,
+"calle": "Calle Islas Tabarca"
+},
+"tabarca_001_o": {
+"x": 196.13,
+"y": -540.38,
+"rumbo": 92.5,
+"cabeceo": 4.0,
+"calle": "Calle Islas Tabarca"
+},
+"cies_001_i1": {
+"x": 45.78,
+"y": -527.93,
+"rumbo": 275.3,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_001_i2": {
+"x": 45.78,
+"y": -527.93,
+"rumbo": 332.4,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_001_o": {
+"x": 45.78,
+"y": -527.93,
+"rumbo": 123.6,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_002_d1": {
+"x": 54.75,
+"y": -515.67,
+"rumbo": 95.0,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_002_d2": {
+"x": 54.75,
+"y": -515.67,
+"rumbo": 155.0,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_002_i1": {
+"x": 54.75,
+"y": -515.67,
+"rumbo": 275.0,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_002_i2": {
+"x": 54.75,
+"y": -515.67,
+"rumbo": 335.0,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_003_d1": {
+"x": 63.74,
+"y": -503.27,
+"rumbo": 94.6,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_003_d2": {
+"x": 63.74,
+"y": -503.27,
+"rumbo": 154.6,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_003_i1": {
+"x": 63.74,
+"y": -503.27,
+"rumbo": 274.6,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_003_i2": {
+"x": 63.74,
+"y": -503.27,
+"rumbo": 334.6,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_004_d1": {
+"x": 72.37,
+"y": -490.92,
+"rumbo": 94.6,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_004_d2": {
+"x": 72.37,
+"y": -490.92,
+"rumbo": 154.6,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_004_i1": {
+"x": 72.37,
+"y": -490.92,
+"rumbo": 274.6,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+},
+"cies_004_i2": {
+"x": 72.37,
+"y": -490.92,
+"rumbo": 334.6,
+"cabeceo": 4.0,
+"calle": "Calle Islas Cíes"
+}
+}

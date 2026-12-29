@@ -1,0 +1,786 @@
+[
+{
+"x": -500.0,
+"y": -583.0,
+"rumbo": 289.8,
+"ancho": 4.28,
+"calle": null,
+"tesela": "-3_-3"
+},
+{
+"x": -500.0,
+"y": -708.0,
+"rumbo": 298.4,
+"ancho": 2.69,
+"calle": null,
+"tesela": "-3_-3"
+},
+{
+"x": -500.0,
+"y": -797.5,
+"rumbo": 315.4,
+"ancho": 2.7,
+"calle": null,
+"tesela": "-3_-4"
+},
+{
+"x": -500.0,
+"y": -910.9,
+"rumbo": 311.1,
+"ancho": 3.0,
+"calle": null,
+"tesela": "-3_-4"
+},
+{
+"x": -319.2,
+"y": -1000.0,
+"rumbo": 209.7,
+"ancho": 6.08,
+"calle": "Avenida de la Romeria de San Blas",
+"tesela": "-2_-5"
+},
+{
+"x": -206.8,
+"y": -1000.0,
+"rumbo": 156.0,
+"ancho": 6.08,
+"calle": "Calle San Prudencio",
+"tesela": "-1_-5"
+},
+{
+"x": -139.8,
+"y": -1000.0,
+"rumbo": 224.6,
+"ancho": 6.18,
+"calle": "Calle San Telmo",
+"tesela": "-1_-5"
+},
+{
+"x": -91.1,
+"y": -1000.0,
+"rumbo": 195.7,
+"ancho": 6.08,
+"calle": "Calle San Ricardo",
+"tesela": "-1_-5"
+},
+{
+"x": -35.7,
+"y": -1000.0,
+"rumbo": 192.6,
+"ancho": 6.08,
+"calle": "Calle San Benito",
+"tesela": "-1_-5"
+},
+{
+"x": -10.5,
+"y": -1000.0,
+"rumbo": 107.3,
+"ancho": 7.48,
+"calle": "Calle Santa Alicia",
+"tesela": "-1_-5"
+},
+{
+"x": 0.0,
+"y": -1003.3,
+"rumbo": 285.6,
+"ancho": 7.48,
+"calle": "Calle Santa Alicia",
+"tesela": "-1_-5"
+},
+{
+"x": 0.0,
+"y": -1084.8,
+"rumbo": 201.5,
+"ancho": 6.23,
+"calle": "Calle Aniceto",
+"tesela": "-1_-5"
+},
+{
+"x": 0.0,
+"y": -1119.0,
+"rumbo": 290.7,
+"ancho": 7.65,
+"calle": "Calle San Rubén",
+"tesela": "-1_-5"
+},
+{
+"x": 0.0,
+"y": -1228.3,
+"rumbo": 285.7,
+"ancho": 6.07,
+"calle": "Calle Santa Águeda",
+"tesela": "-1_-5"
+},
+{
+"x": 11.7,
+"y": -1250.0,
+"rumbo": 195.9,
+"ancho": 7.46,
+"calle": "Calle Argentina",
+"tesela": "0_-6"
+},
+{
+"x": 79.1,
+"y": -1250.0,
+"rumbo": 105.6,
+"ancho": 10.46,
+"calle": "Calle Santa Águeda",
+"tesela": "0_-6"
+},
+{
+"x": 137.2,
+"y": -1250.0,
+"rumbo": 197.6,
+"ancho": 6.67,
+"calle": "Calle San Raimundo",
+"tesela": "0_-6"
+},
+{
+"x": 204.9,
+"y": -1250.0,
+"rumbo": 194.7,
+"ancho": 9.65,
+"calle": "Avenida Academia General del Aire",
+"tesela": "0_-6"
+},
+{
+"x": 260.3,
+"y": -1250.0,
+"rumbo": 194.8,
+"ancho": 4.46,
+"calle": "Calle Emilio Padros",
+"tesela": "1_-6"
+},
+{
+"x": 307.0,
+"y": -1250.0,
+"rumbo": 194.6,
+"ancho": 4.09,
+"calle": "Calle Luis Cernuda",
+"tesela": "1_-6"
+},
+{
+"x": 354.4,
+"y": -1250.0,
+"rumbo": 194.3,
+"ancho": 4.12,
+"calle": "Calle Gerardo Diego",
+"tesela": "1_-6"
+},
+{
+"x": 402.8,
+"y": -1250.0,
+"rumbo": 192.7,
+"ancho": 7.32,
+"calle": "Calle Jorge Guillén",
+"tesela": "1_-6"
+},
+{
+"x": 452.9,
+"y": -1250.0,
+"rumbo": 190.3,
+"ancho": 10.25,
+"calle": "Calle Teniente General Sánchez Ortega",
+"tesela": "1_-6"
+},
+{
+"x": 500.8,
+"y": -1250.0,
+"rumbo": 211.5,
+"ancho": 7.85,
+"calle": "Avenida Patrulla Acrobática Águila",
+"tesela": "1_-6"
+},
+{
+"x": 578.0,
+"y": -1250.0,
+"rumbo": 207.0,
+"ancho": 5.89,
+"calle": "Avenida Virgen de Loreto",
+"tesela": "2_-6"
+},
+{
+"x": 598.3,
+"y": -1250.0,
+"rumbo": 118.8,
+"ancho": 6.04,
+"calle": "Calle Los Porches",
+"tesela": "2_-6"
+},
+{
+"x": 645.5,
+"y": -1250.0,
+"rumbo": 210.2,
+"ancho": 6.89,
+"calle": "Calle Virgen de la Caridad",
+"tesela": "2_-6"
+},
+{
+"x": 672.7,
+"y": -1250.0,
+"rumbo": 125.2,
+"ancho": 6.28,
+"calle": "Calle Trasvase",
+"tesela": "2_-6"
+},
+{
+"x": 698.2,
+"y": -1250.0,
+"rumbo": 208.0,
+"ancho": 5.53,
+"calle": "Calle Juan Ramón Jiménez",
+"tesela": "2_-6"
+},
+{
+"x": 733.0,
+"y": -1250.0,
+"rumbo": 196.8,
+"ancho": 5.34,
+"calle": "Calle San Martín de Porres",
+"tesela": "2_-6"
+},
+{
+"x": 759.7,
+"y": -1250.0,
+"rumbo": 121.5,
+"ancho": 3.73,
+"calle": "Calle San Ginés",
+"tesela": "3_-6"
+},
+{
+"x": 769.5,
+"y": -1250.0,
+"rumbo": 192.7,
+"ancho": 5.89,
+"calle": "Calle Cánovas del Castillo",
+"tesela": "3_-6"
+},
+{
+"x": 823.5,
+"y": -1250.0,
+"rumbo": 189.9,
+"ancho": 5.44,
+"calle": "Paseo de Cristóbal Colón",
+"tesela": "3_-6"
+},
+{
+"x": 1500.0,
+"y": -517.2,
+"rumbo": 76.4,
+"ancho": 6.04,
+"calle": "Avenida de la Romería de la Virgen del Carmen",
+"tesela": "6_-3"
+},
+{
+"x": 1500.0,
+"y": -394.3,
+"rumbo": 165.7,
+"ancho": 6.31,
+"calle": "Calle León",
+"tesela": "6_-2"
+},
+{
+"x": 1500.0,
+"y": -369.7,
+"rumbo": 84.6,
+"ancho": 4.62,
+"calle": "Calle José Imbernón Ruiz",
+"tesela": "6_-2"
+},
+{
+"x": 1500.0,
+"y": -349.5,
+"rumbo": 49.4,
+"ancho": 3.9,
+"calle": "Avenida Salzillo",
+"tesela": "6_-2"
+},
+{
+"x": 1500.0,
+"y": -296.1,
+"rumbo": 127.9,
+"ancho": 4.78,
+"calle": "Calle El Pardo",
+"tesela": "6_-2"
+},
+{
+"x": 1500.0,
+"y": -240.0,
+"rumbo": 127.9,
+"ancho": 4.7,
+"calle": "Calle Silva Muñoz",
+"tesela": "6_-1"
+},
+{
+"x": 1500.0,
+"y": -193.2,
+"rumbo": 40.6,
+"ancho": 6.13,
+"calle": "Calle Marqués de Santillana",
+"tesela": "6_-1"
+},
+{
+"x": 1500.0,
+"y": -184.8,
+"rumbo": 128.0,
+"ancho": 4.99,
+"calle": "General Alcubillas",
+"tesela": "6_-1"
+},
+{
+"x": 1500.0,
+"y": -124.2,
+"rumbo": 127.5,
+"ancho": 7.7,
+"calle": "Avenida de las Palmeras",
+"tesela": "6_-1"
+},
+{
+"x": 1500.0,
+"y": -65.5,
+"rumbo": 127.5,
+"ancho": 4.78,
+"calle": "Nicolás de las Peñas",
+"tesela": "6_-1"
+},
+{
+"x": 1500.0,
+"y": -10.3,
+"rumbo": 36.6,
+"ancho": 7.65,
+"calle": "Avenida Poeta Eduardo Olmos",
+"tesela": "6_-1"
+},
+{
+"x": 1487.1,
+"y": 0.0,
+"rumbo": 308.3,
+"ancho": 5.92,
+"calle": "Calle Santa María del Mar",
+"tesela": "5_0"
+},
+{
+"x": 1415.4,
+"y": 0.0,
+"rumbo": 308.3,
+"ancho": 5.36,
+"calle": "Nicolás de las Peñas",
+"tesela": "5_0"
+},
+{
+"x": 1332.4,
+"y": 0.0,
+"rumbo": 40.5,
+"ancho": 4.28,
+"calle": "Calle Bilbao",
+"tesela": "5_0"
+},
+{
+"x": 1252.5,
+"y": 0.0,
+"rumbo": 37.0,
+"ancho": 6.08,
+"calle": "Calle Las Palmas",
+"tesela": "5_0"
+},
+{
+"x": 1193.2,
+"y": 0.0,
+"rumbo": 38.5,
+"ancho": 6.09,
+"calle": "Calle Contramaestre",
+"tesela": "4_0"
+},
+{
+"x": 1128.7,
+"y": 0.0,
+"rumbo": 41.2,
+"ancho": 7.28,
+"calle": "Calle José María Sanz Fargas",
+"tesela": "4_0"
+},
+{
+"x": 1120.3,
+"y": 0.0,
+"rumbo": 313.6,
+"ancho": 10.05,
+"calle": "Calle El Pardo",
+"tesela": "4_0"
+},
+{
+"x": 1062.2,
+"y": 0.0,
+"rumbo": 35.1,
+"ancho": 10.8,
+"calle": "Calle Obdulio Miralles Serrano",
+"tesela": "4_0"
+},
+{
+"x": 1000.0,
+"y": 9.5,
+"rumbo": 38.3,
+"ancho": 6.09,
+"calle": "Calle Barlovento",
+"tesela": "4_0"
+},
+{
+"x": 1000.0,
+"y": 144.7,
+"rumbo": 34.7,
+"ancho": 6.08,
+"calle": "Calle Almadraba",
+"tesela": "4_0"
+},
+{
+"x": 1000.0,
+"y": 192.6,
+"rumbo": 40.6,
+"ancho": 8.11,
+"calle": "Calle Pedro Pagán Ayuso",
+"tesela": "4_0"
+},
+{
+"x": 1000.0,
+"y": 451.9,
+"rumbo": 137.8,
+"ancho": 4.61,
+"calle": null,
+"tesela": "4_1"
+},
+{
+"x": 959.3,
+"y": 500.0,
+"rumbo": 311.8,
+"ancho": 5.65,
+"calle": null,
+"tesela": "3_2"
+},
+{
+"x": 884.0,
+"y": 500.0,
+"rumbo": 31.6,
+"ancho": 10.06,
+"calle": null,
+"tesela": "3_2"
+},
+{
+"x": 836.1,
+"y": 500.0,
+"rumbo": 307.7,
+"ancho": 10.35,
+"calle": null,
+"tesela": "3_2"
+},
+{
+"x": 771.8,
+"y": 500.0,
+"rumbo": 32.5,
+"ancho": 7.68,
+"calle": null,
+"tesela": "3_2"
+},
+{
+"x": 700.7,
+"y": 500.0,
+"rumbo": 311.0,
+"ancho": 9.98,
+"calle": null,
+"tesela": "2_2"
+},
+{
+"x": 611.8,
+"y": 500.0,
+"rumbo": 33.1,
+"ancho": 10.25,
+"calle": null,
+"tesela": "2_2"
+},
+{
+"x": 585.9,
+"y": 500.0,
+"rumbo": 315.0,
+"ancho": 5.16,
+"calle": null,
+"tesela": "2_2"
+},
+{
+"x": 474.1,
+"y": 500.0,
+"rumbo": 48.2,
+"ancho": 5.91,
+"calle": "Calle Río Duero",
+"tesela": "1_2"
+},
+{
+"x": 424.8,
+"y": 500.0,
+"rumbo": 309.5,
+"ancho": 6.04,
+"calle": null,
+"tesela": "1_2"
+},
+{
+"x": 361.5,
+"y": 500.0,
+"rumbo": 326.2,
+"ancho": 4.51,
+"calle": null,
+"tesela": "1_2"
+},
+{
+"x": 192.9,
+"y": 500.0,
+"rumbo": 32.4,
+"ancho": 3.4,
+"calle": null,
+"tesela": "0_2"
+},
+{
+"x": 163.7,
+"y": 500.0,
+"rumbo": 307.3,
+"ancho": 5.28,
+"calle": null,
+"tesela": "0_2"
+},
+{
+"x": 10.3,
+"y": 500.0,
+"rumbo": 46.2,
+"ancho": 5.9,
+"calle": null,
+"tesela": "0_2"
+},
+{
+"x": 2.7,
+"y": 500.0,
+"rumbo": 1.1,
+"ancho": 7.41,
+"calle": null,
+"tesela": "0_2"
+},
+{
+"x": -73.8,
+"y": 500.0,
+"rumbo": 52.9,
+"ancho": 3.72,
+"calle": null,
+"tesela": "-1_2"
+},
+{
+"x": -82.9,
+"y": 500.0,
+"rumbo": 312.0,
+"ancho": 13.65,
+"calle": null,
+"tesela": "-1_2"
+},
+{
+"x": -104.6,
+"y": 500.0,
+"rumbo": 317.5,
+"ancho": 8.13,
+"calle": null,
+"tesela": "-1_2"
+},
+{
+"x": -123.9,
+"y": 500.0,
+"rumbo": 4.5,
+"ancho": 7.88,
+"calle": null,
+"tesela": "-1_2"
+},
+{
+"x": -139.2,
+"y": 500.0,
+"rumbo": 354.0,
+"ancho": 7.45,
+"calle": null,
+"tesela": "-1_2"
+},
+{
+"x": -201.3,
+"y": 500.0,
+"rumbo": 48.7,
+"ancho": 7.64,
+"calle": null,
+"tesela": "-1_2"
+},
+{
+"x": -224.1,
+"y": 500.0,
+"rumbo": 49.8,
+"ancho": 10.82,
+"calle": null,
+"tesela": "-1_2"
+},
+{
+"x": -239.9,
+"y": 500.0,
+"rumbo": 49.8,
+"ancho": 7.88,
+"calle": null,
+"tesela": "-1_2"
+},
+{
+"x": -369.4,
+"y": 500.0,
+"rumbo": 339.1,
+"ancho": 6.31,
+"calle": null,
+"tesela": "-2_2"
+},
+{
+"x": -500.0,
+"y": 449.5,
+"rumbo": 309.0,
+"ancho": 6.21,
+"calle": "Avenida del Mirador",
+"tesela": "-3_1"
+},
+{
+"x": -500.0,
+"y": 431.6,
+"rumbo": 311.0,
+"ancho": 3.72,
+"calle": null,
+"tesela": "-3_1"
+},
+{
+"x": -500.0,
+"y": 388.9,
+"rumbo": 217.0,
+"ancho": 4.07,
+"calle": null,
+"tesela": "-3_1"
+},
+{
+"x": -500.0,
+"y": 379.8,
+"rumbo": 326.0,
+"ancho": 4.07,
+"calle": null,
+"tesela": "-3_1"
+},
+{
+"x": -500.0,
+"y": 370.8,
+"rumbo": 328.8,
+"ancho": 10.6,
+"calle": null,
+"tesela": "-3_1"
+},
+{
+"x": -500.0,
+"y": 337.6,
+"rumbo": 320.0,
+"ancho": 3.88,
+"calle": null,
+"tesela": "-3_1"
+},
+{
+"x": -500.0,
+"y": 318.6,
+"rumbo": 320.3,
+"ancho": 10.6,
+"calle": null,
+"tesela": "-3_1"
+},
+{
+"x": -500.0,
+"y": 301.1,
+"rumbo": 229.8,
+"ancho": 12.27,
+"calle": null,
+"tesela": "-3_1"
+},
+{
+"x": -500.0,
+"y": 283.0,
+"rumbo": 229.8,
+"ancho": 3.08,
+"calle": "Avenida del Pinatar",
+"tesela": "-3_1"
+},
+{
+"x": -500.0,
+"y": 262.2,
+"rumbo": 230.0,
+"ancho": 6.66,
+"calle": null,
+"tesela": "-3_1"
+},
+{
+"x": -500.0,
+"y": 246.1,
+"rumbo": 321.0,
+"ancho": 3.69,
+"calle": null,
+"tesela": "-3_0"
+},
+{
+"x": -500.0,
+"y": 222.6,
+"rumbo": 320.7,
+"ancho": 6.07,
+"calle": null,
+"tesela": "-3_0"
+},
+{
+"x": -500.0,
+"y": 198.0,
+"rumbo": 320.9,
+"ancho": 6.89,
+"calle": null,
+"tesela": "-3_0"
+},
+{
+"x": -500.0,
+"y": 32.5,
+"rumbo": 231.2,
+"ancho": 3.71,
+"calle": null,
+"tesela": "-3_0"
+},
+{
+"x": -500.0,
+"y": -73.7,
+"rumbo": 205.3,
+"ancho": 3.0,
+"calle": null,
+"tesela": "-3_-1"
+},
+{
+"x": -500.0,
+"y": -86.9,
+"rumbo": 314.0,
+"ancho": 3.0,
+"calle": null,
+"tesela": "-3_-1"
+},
+{
+"x": -500.0,
+"y": -232.7,
+"rumbo": 253.6,
+"ancho": 3.0,
+"calle": null,
+"tesela": "-3_-1"
+},
+{
+"x": -500.0,
+"y": -310.0,
+"rumbo": 218.8,
+"ancho": 3.0,
+"calle": null,
+"tesela": "-3_-2"
+},
+{
+"x": -500.0,
+"y": -476.0,
+"rumbo": 213.5,
+"ancho": 4.0,
+"calle": null,
+"tesela": "-3_-2"
+}
+]

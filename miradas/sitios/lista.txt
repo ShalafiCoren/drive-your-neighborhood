@@ -1,0 +1,44 @@
+# id | nombre | zona | orden | x,y | fincas (Catastro) | que es
+avion_rotonda | El avión de la rotonda | cerca | 1 | -406,362 | - | avión militar de verdad sobre un poste, en medio de una rotonda
+centro_comercial | El centro comercial | cerca | 1 | -528,104 | 2583001XG9828D | nave grande con cines e hipermercado; su tótem se ve desde la nacional
+hamburgueserias | Las hamburgueserías | cerca | 1 | -499,356 | - | tres restaurantes de carretera juntos, con sus mástiles
+hamburgueseria_sola | La otra hamburguesería y la gasolinera | cerca | 2 | -190,478 | - | restaurante y gasolinera pegados al cargador de coches
+iglesia_loreto | La iglesia del barrio | cerca | 1 | 837,-650 | 3974902XG9837F | iglesia de 1980, planta cuadrada
+colegio_loreto | El colegio del barrio | cerca | 1 | 801,-643 | 3974901XG9837F | colegio público de dos plantas, con su pista
+club_militar | El club y el polideportivo | cerca | 3 | 860,-992 | 3971902XG9837B 3971903XG9837B | edificios bajos junto al mar
+campus | El campus | cerca | 2 | 45,-954 | 3172303XG9837C | edificio universitario de cuatro plantas, 2008
+rotonda_palmera | La rotonda de la palmera | cerca | 1 | 500,-527 | - | final de la avenida
+paseo_mar | El paseo y los barcos | cerca | 1 | 960,-920 | - | paseo, embarcaderos, escuela de vela
+torre_paseo | La torre de los balcones redondos | cerca | 1 | 811,-1165 | 3970101XG9837B | 19 plantas (hecha)
+torres_ribera | Las cinco torres del paseo | lejos | 1 | 550,-1750 | 3868101XG9836H 3666903XG9836F 3666701XG9836F 3663102XG9836D 3560401XG9836B 3459501XG9835G | lo que se ve de lejos al mirar al sur: seis torres de 13 a 17 plantas
+torres_lopagan | Las torres de Lo Pagán | lejos | 2 | 2180,200 | 5283304XG9858C 5284301XG9858C 4980603XG9848B | tres torres de 8 a 10 plantas
+iglesia_lopagan | La iglesia de Lo Pagán | lejos | 1 | 1613,-405 | 4777102XG9847F | iglesia de 2001 con torre de seis alturas
+campo_lopagan | El campo de fútbol de Lo Pagán | lejos | 2 | 1360,-84 | 4481901XG9848A | campo con gradas y torres de luz
+puerto_lopagan | El puerto y el parque del mar | lejos | 1 | 2000,-250 | - | explanada, embarcaderos, barcos, parque con palmeras
+molino_quintin | El molino de Quintín | lejos | 1 | 2749,220 | 30036A00609005 | molino de viento blanco, junto a las salinas
+banos_barro | Los baños de barro | lejos | 1 | 2928,-30 | - | pasarelas de madera donde la gente se llena de barro
+salinas | Las montañas de sal | lejos | 1 | 2746,192 | - | balsas rosadas y montones blancos (falta fijar el sitio)
+colegio_carmen | El colegio de Lo Pagán | lejos | 3 | 1634,226 | 4784802XG9848D | colegio de 1960
+molino_calcetera | El molino de la Calcetera | lejos | 2 | 4119,-2117 | - | molino al final del paseo de la Mota, en el agua (a 4,6 km)
+iglesia_san_pedro | La iglesia de San Pedro | lejos | 1 | 1340,1814 | 4400601XG9940A | iglesia vieja en la plaza, con su torre
+ayuntamiento_san_pedro | El ayuntamiento de San Pedro | lejos | 1 | 1322,1942 | 4401601XG9940A | edificio de 1990, cinco plantas
+palacio | El palacio del barón | lejos | 2 | 1213,2117 | 4303901XG9940C | palacete de 1830, museo
+trinidad | La iglesia de la torre alta | lejos | 1 | 1318,2265 | 4404301XG9940C | iglesia de 2005 con torre de 31 metros
+casa_reloj | La Casa del Reloj | lejos | 1 | 1720,2669 | CH2100100XG99A | casona de 1895, restaurante
+hotel_puerto | El hotel grande | lejos | 2 | 2476,2096 | 5502501XG9950D | hotel de seis plantas junto a las salinas
+rotonda_barco | La rotonda del barco de papel | lejos | 1 | 2355,2590 | - | escultura grande de un barco de papel
+rotonda_bote | La rotonda del bote | lejos | 2 | 1759,2981 | - | un bote en una rotonda
+super_salud | El supermercado y el centro de salud | lejos | 2 | 1850,1570 | 4997806XG9849F 5098204XG9859G | supermercado grande de 2021 y, al lado, el centro de salud
+instituto | El instituto y el colegio de Los Antolinos | lejos | 2 | 578,1406 | 3695801XG9839F | instituto de 1970
+polideportivo_sp | El polideportivo de San Pedro | lejos | 3 | 294,1944 | - | campos, pabellón, piscina
+ermita_san_blas | La ermita de San Blas | lejos | 1 | -291,-1551 | 2765401XG9826F | ermita en un pinar, donde se hace la romería
+iglesia_santiago | La iglesia de La Ribera | lejos | 1 | 272,-2425 | 3457302XG9835G | iglesia de 1975
+chalet_barnuevo | El chalé de los azulejos | lejos | 1 | 288,-2441 | 3457301XG9835G | chalé de 1900 frente al mar
+paseo_aviones | El paseo de los aviones | lejos | 1 | 380,-2400 | - | maquetas de avión sobre pedestales a lo largo del paseo
+academia | La puerta de la academia del aire | lejos | 1 | 45,-2970 | - | entrada con su arco y aviones expuestos; detrás, la torre de control
+iglesia_san_javier | La iglesia de San Javier | lejos | 1 | -2403,-1488 | 0767101XG9806F | iglesia en la plaza, con torre de 23 metros
+polideportivo_sj | El polideportivo de San Javier | lejos | 2 | -1897,-1074 | 1170402XG9817A | pabellones, piscina, estadio
+molino_san_javier | El molino de San Javier | lejos | 2 | -2726,-2380 | - | molino junto a un supermercado
+estatua_nacional | La estatua de la entrada | lejos | 3 | -3708,180 | - | estatua en una rotonda
+pinatar_arena | El campo de fútbol grande | lejos | 3 | 2727,2729 | 30036A00500205 | ciudad deportiva de 2013
+puerto_salinas | El puerto y el faro | lejos | 2 | 4050,1100 | - | puerto deportivo al otro lado de las salinas (a 4,4 km) y su faro

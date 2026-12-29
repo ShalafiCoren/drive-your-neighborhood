@@ -1,0 +1,115 @@
+{
+ "id": "3279106XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.9,
+ "cambio": "reformada",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.6,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 0.6,
+     "a": 2.85,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 1.2,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#b7c3c6"
+     }
+    },
+    {
+     "de": 2.85,
+     "a": 3.35,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 3.35,
+     "a": 4.15,
+     "que": "puerta",
+     "alto": 2.15,
+     "color": "blanco",
+     "hoja": "lamas"
+    },
+    {
+     "de": 4.15,
+     "a": 4.8,
+     "que": "pilar",
+     "alto": 2.25,
+     "color": "blanco",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 4.8,
+     "a": 6.2,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 1.2,
+      "color": "blanco",
+      "acabado": "liso"
+     },
+     "encima": {
+      "que": "cristal",
+      "color": "#b7c3c6"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 2.8,
+     "ancho": 3.4,
+     "z0": 2.2,
+     "z1": 3.4,
+     "fondo": 2.0,
+     "follaje": "#6a7a38"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     1.15,
+     5.47,
+     2.32,
+     2.145
+    ],
+    [
+     1.2,
+     7.05,
+     5.47,
+     2.32,
+     2.145
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "nota": "Tapia blanca nueva con dos paños grandes de cristal mate y puerta blanca de lamas."
+}

@@ -1,0 +1,157 @@
+{
+ "id": "3178615XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.45,
+     "que": "pilar",
+     "alto": 2.55,
+     "color": "#d3aa98",
+     "acabado": "ladrillo",
+     "remate": "plano"
+    },
+    {
+     "de": 0.45,
+     "a": 2.2,
+     "que": "muro",
+     "alto": 2.4,
+     "base": {
+      "alto": 1.1,
+      "color": "#d3aa98",
+      "acabado": "ladrillo"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "adorno": true
+     }
+    },
+    {
+     "de": 2.2,
+     "a": 2.8,
+     "que": "pilar",
+     "alto": 2.55,
+     "color": "#d3aa98",
+     "acabado": "ladrillo",
+     "remate": "plano"
+    },
+    {
+     "de": 2.8,
+     "a": 3.65,
+     "que": "puerta",
+     "alto": 2.35,
+     "color": "negro",
+     "hoja": "barrotes",
+     "adorno": true
+    },
+    {
+     "de": 3.65,
+     "a": 4.15,
+     "que": "pilar",
+     "alto": 2.55,
+     "color": "#d3aa98",
+     "acabado": "ladrillo",
+     "remate": "plano"
+    },
+    {
+     "de": 4.15,
+     "a": 5.75,
+     "que": "muro",
+     "alto": 2.4,
+     "base": {
+      "alto": 1.1,
+      "color": "#d3aa98",
+      "acabado": "ladrillo"
+     },
+     "encima": {
+      "que": "reja",
+      "color": "negro",
+      "adorno": true
+     }
+    },
+    {
+     "de": 5.75,
+     "a": 6.0,
+     "que": "pilar",
+     "alto": 2.5,
+     "color": "#d3aa98",
+     "acabado": "ladrillo",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "arbusto",
+     "x": 0.4,
+     "ancho": 0.7,
+     "z0": 2.0,
+     "z1": 2.5,
+     "fondo": 1.0,
+     "follaje": "#9ab03c"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 0.3,
+     "z": 0.05,
+     "ancho": 0.4,
+     "alto": 0.3,
+     "color": "#2a2a2a"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     7.0,
+     5.48,
+     5.7,
+     2.15
+    ]
+   ],
+   "linea": [
+    [
+     61.21,
+     -329.81
+    ],
+    [
+     56.19,
+     -326.49
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "#ece7e0",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_rojiza",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "zocalo": {
+   "alto": 1.0,
+   "color": "#c98a70",
+   "acabado": "ladrillo"
+  },
+  "huecos": [
+   {
+    "que": "puerta",
+    "x": 0.9,
+    "z": 0.1,
+    "ancho": 0.85,
+    "alto": 2.1,
+    "fondo": 5.0,
+    "reja": true,
+    "marco": "negro"
+   }
+  ]
+ },
+ "nota": "Ladrillo visto rosado con verja de forja negra; en el patio, losa roja y dos tinajas de barro grandes."
+}

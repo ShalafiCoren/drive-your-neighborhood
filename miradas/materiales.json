@@ -1,0 +1,450 @@
+{
+ "_": "Los acabados que se repiten en el barrio, medidos en las tapias. pieza = [ancho, alto] en metros; junta = [grueso, color]; mezcla = tonos de las piezas con su parte. Los nombres van en las fichas como `material`.",
+ "tirolesa_gruesa": {
+  "acabado": "rugoso",
+  "color": "#e9e4d9",
+  "grano": 0.025,
+  "que_es": "enlucido blanco de gotas gordas, muy áspero; aristas y cabezas de pilar redondeadas a mano"
+ },
+ "azulejo_rombos": {
+  "acabado": "azulejo",
+  "pieza": [
+   0.33,
+   0.33
+  ],
+  "giro": 45,
+  "junta": [
+   0.004,
+   "#b39a8e"
+  ],
+  "mezcla": [
+   [
+    "#dba88f",
+    0.7
+   ],
+   [
+    "#c98f78",
+    0.3
+   ]
+  ],
+  "que_es": "gres salmón puesto en rombo, con manchas más rojizas hacia las esquinas de cada pieza"
+ },
+ "losa_jaspeada": {
+  "acabado": "azulejo",
+  "pieza": [
+   0.33,
+   0.33
+  ],
+  "giro": 0,
+  "junta": [
+   0.006,
+   "#eeeeec"
+  ],
+  "mezcla": [
+   [
+    "#c9cac8",
+    0.55
+   ],
+   [
+    "#a9aaa9",
+    0.3
+   ],
+   [
+    "#e6e6e3",
+    0.15
+   ]
+  ],
+  "que_es": "azulejo gris claro con vetas blancas, y canto blanco en las esquinas"
+ },
+ "losa_lisa": {
+  "acabado": "losa",
+  "pieza": [
+   0.6,
+   0.34
+  ],
+  "junta": [
+   0.003,
+   "oscurece 0.88"
+  ],
+  "que_es": "losa lisa y mate a hileras; de lejos parece un paño liso con rayas finas"
+ },
+ "losa_veta": {
+  "acabado": "losa",
+  "pieza": [
+   0.6,
+   0.4
+  ],
+  "junta": [
+   0.003,
+   "#bfae9b"
+  ],
+  "mezcla": [
+   [
+    "#ddceb9",
+    0.6
+   ],
+   [
+    "#cdb9a0",
+    0.4
+   ]
+  ],
+  "que_es": "losa beis con vetas verticales finas, como de madera clara"
+ },
+ "caliza": {
+  "acabado": "losa",
+  "pieza": [
+   0.45,
+   0.17
+  ],
+  "matajunta": true,
+  "junta": [
+   0.004,
+   "#a9aaa8"
+  ],
+  "mezcla": [
+   [
+    "#c6c7c5",
+    0.5
+   ],
+   [
+    "#b5b6b3",
+    0.3
+   ],
+   [
+    "#d3d3cf",
+    0.2
+   ]
+  ],
+  "que_es": "losetas de piedra gris clara, mates, cada una de un gris"
+ },
+ "cuarcita": {
+  "acabado": "piedra",
+  "piezas": [
+   [
+    0.12,
+    0.08
+   ],
+   [
+    0.35,
+    0.22
+   ]
+  ],
+  "junta": null,
+  "mezcla": [
+   [
+    "#c9bba8",
+    0.35
+   ],
+   [
+    "#b3afac",
+    0.25
+   ],
+   [
+    "#8f98a3",
+    0.22
+   ],
+   [
+    "#a98f74",
+    0.12
+   ],
+   [
+    "#5f6670",
+    0.06
+   ]
+  ],
+  "que_es": "sillarejo partido de muchos tamaños, encajado sin junta: beis, gris y gris azulado mezclados"
+ },
+ "pizarra_ocre": {
+  "acabado": "piedra",
+  "piezas": [
+   [
+    0.13,
+    0.12
+   ],
+   [
+    0.3,
+    0.18
+   ]
+  ],
+  "junta": [
+   0.01,
+   "#d8cfbf"
+  ],
+  "mezcla": [
+   [
+    "#8f949a",
+    0.5
+   ],
+   [
+    "#a9a49a",
+    0.2
+   ],
+   [
+    "#b08a5a",
+    0.2
+   ],
+   [
+    "#6f757c",
+    0.1
+   ]
+  ],
+  "que_es": "pizarra gris en rectángulos con piezas oxidadas de color ocre y junta clara fina"
+ },
+ "pizarra_gris": {
+  "acabado": "piedra",
+  "piezas": [
+   [
+    0.12,
+    0.12
+   ],
+   [
+    0.3,
+    0.15
+   ]
+  ],
+  "junta": [
+   0.006,
+   "#b9c0c6"
+  ],
+  "mezcla": [
+   [
+    "#838a93",
+    0.38
+   ],
+   [
+    "#727a81",
+    0.32
+   ],
+   [
+    "#949ba5",
+    0.22
+   ],
+   [
+    "#7a6f66",
+    0.08
+   ]
+  ],
+  "que_es": "pizarra gris azulada oscura, rectángulos a hiladas, junta fina"
+ },
+ "irregular_dorada": {
+  "acabado": "mamposteria",
+  "piezas": [
+   [
+    0.2,
+    0.15
+   ],
+   [
+    0.42,
+    0.35
+   ]
+  ],
+  "junta": [
+   0.04,
+   "#ece1b8"
+  ],
+  "mezcla": [
+   [
+    "#bb9055",
+    0.45
+   ],
+   [
+    "#9d7d52",
+    0.3
+   ],
+   [
+    "#d2a968",
+    0.25
+   ]
+  ],
+  "que_es": "piedras grandes de cantos vivos, doradas y pardas, con junta crema muy ancha"
+ },
+ "irregular_parda": {
+  "acabado": "mamposteria",
+  "piezas": [
+   [
+    0.1,
+    0.08
+   ],
+   [
+    0.25,
+    0.2
+   ]
+  ],
+  "junta": [
+   0.025,
+   "#e0d3bc"
+  ],
+  "mezcla": [
+   [
+    "#b8aca0",
+    0.35
+   ],
+   [
+    "#c9b08f",
+    0.3
+   ],
+   [
+    "#90887f",
+    0.2
+   ],
+   [
+    "#7b8087",
+    0.15
+   ]
+  ],
+  "que_es": "piedra irregular mediana, beis, parda y gris, con junta crema"
+ },
+ "irregular_blanca": {
+  "acabado": "mamposteria",
+  "piezas": [
+   [
+    0.12,
+    0.1
+   ],
+   [
+    0.28,
+    0.2
+   ]
+  ],
+  "junta": [
+   0.03,
+   "#e6e4dc"
+  ],
+  "mezcla": [
+   [
+    "#a4a29e",
+    0.45
+   ],
+   [
+    "#bdb8ae",
+    0.3
+   ],
+   [
+    "#8d8a86",
+    0.15
+   ],
+   [
+    "#a98562",
+    0.1
+   ]
+  ],
+  "que_es": "piedra irregular gris con junta blanca ancha: de lejos se ve blanca con manchas grises"
+ },
+ "laja_fina": {
+  "acabado": "laja",
+  "pieza": [
+   0.4,
+   0.045
+  ],
+  "junta": null,
+  "mezcla": [
+   [
+    "#9b9389",
+    0.42
+   ],
+   [
+    "#aaa399",
+    0.28
+   ],
+   [
+    "#898177",
+    0.2
+   ],
+   [
+    "#c1b9b0",
+    0.1
+   ]
+  ],
+  "que_es": "tiras largas de 4 o 5 cm de alto, gris tostado, con una sombra fina entre tira y tira"
+ },
+ "laja_fina_clara": {
+  "acabado": "laja",
+  "pieza": [
+   0.35,
+   0.04
+  ],
+  "junta": null,
+  "mezcla": [
+   [
+    "#b4aa92",
+    0.4
+   ],
+   [
+    "#ddd5bb",
+    0.25
+   ],
+   [
+    "#817a68",
+    0.25
+   ],
+   [
+    "#5c5a4e",
+    0.1
+   ]
+  ],
+  "que_es": "tiras finas parda y crema con cortes oscuros"
+ },
+ "plaqueta": {
+  "acabado": "laja",
+  "pieza": [
+   0.16,
+   0.04
+  ],
+  "junta": null,
+  "mezcla": [
+   [
+    "#c6ada0",
+    0.4
+   ],
+   [
+    "#a58c7f",
+    0.22
+   ],
+   [
+    "#e4d1c8",
+    0.24
+   ],
+   [
+    "#96604c",
+    0.14
+   ]
+  ],
+  "que_es": "tiras cortas de 4 cm en rosa, pardo, blanco y teja, mezcladas"
+ },
+ "celosia_estrella": {
+  "acabado": "celosia",
+  "pieza": [
+   0.25,
+   0.25
+  ],
+  "grueso": 0.09,
+  "que_es": "bloque calado blanco: marco cuadrado y cuatro arcos que dejan una estrella de cuatro puntas en el hueco. Casi siempre dos hiladas (0,5 m) y encima un listón redondeado de 7 cm que vuela 2 cm. Es LA celosía del barrio"
+ },
+ "celosia_aspas": {
+  "acabado": "celosia",
+  "pieza": [
+   0.25,
+   0.24
+  ],
+  "grueso": 0.07,
+  "que_es": "bloque calado más menudo: tres hiladas de aspas pequeñas entre montantes cada 25 cm"
+ },
+ "balaustre": {
+  "acabado": "balaustrada",
+  "cada": 0.17,
+  "alto": 0.5,
+  "que_es": "balaustre blanco de doble panza con pasamanos redondo de 9 cm"
+ },
+ "reja_puntas": {
+  "acabado": "reja",
+  "cada": 0.11,
+  "barra": 0.014,
+  "que_es": "barrote vertical fino acabado en punta de lanza por encima del último travesaño (sobresale 12 cm); travesaño abajo y a 10 cm del final; montante gordo de 5 cm cada 1,2 a 1,5 m"
+ },
+ "adorno_rombo": {
+  "que_es": "en el centro de cada paño de reja y de cada hoja, un adorno de forja con cuatro volutas en rombo, de unos 30 x 35 cm. Lo llevan más de la mitad de las rejas de esta calle"
+ },
+ "cancela_arco": {
+  "que_es": "la cochera típica: tres hojas de unos 0,85 m con montantes gordos, el larguero de arriba en arco (los lados quedan 25 cm más bajos), puntas de lanza por encima del arco, travesaño a media altura y chapa lisa abajo de 0,35 a 0,5 m"
+ }
+}

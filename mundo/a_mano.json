@@ -1,0 +1,116 @@
+{
+ "nota": "Lo visto en las fotos de calle (KartaView, 2022) y en la foto aérea de 2025 que datos\\mobiliario aún no trae. rumbo = hacia dónde mira, en grados. brazo = metros del brazo. grupo = 0 la avenida, 1 la calle que cruza. Cuando datos\\mobiliario traiga un semáforo a menos de 4 m, el de aquí no se pone.",
+ "cosas": [
+  {
+   "que": "semaforo_brazo",
+   "x": 203.8,
+   "y": -249.1,
+   "rumbo": 299.6,
+   "brazo": 4.4,
+   "grupo": 0
+  },
+  {
+   "que": "semaforo_brazo",
+   "x": 254.0,
+   "y": -262.6,
+   "rumbo": 119.6,
+   "brazo": 5.0,
+   "grupo": 0
+  },
+  {
+   "que": "semaforo_brazo",
+   "x": 218.4,
+   "y": -273.1,
+   "rumbo": 209.6,
+   "brazo": 5.5,
+   "grupo": 1
+  },
+  {
+   "que": "semaforo_poste",
+   "x": 238.3,
+   "y": -254.9,
+   "rumbo": 299.6,
+   "grupo": 0
+  },
+  {
+   "que": "semaforo_poste",
+   "x": 229.3,
+   "y": -260.4,
+   "rumbo": 299.6,
+   "grupo": 0
+  },
+  {
+   "que": "semaforo_poste",
+   "x": 227.2,
+   "y": -265.6,
+   "rumbo": 299.6,
+   "grupo": 0
+  }
+ ],
+ "hitos": [
+  {
+   "x": 318.5,
+   "y": -338.0,
+   "cada": 2.1
+  }
+ ],
+ "aparcamiento": [
+  {
+   "calle": "Avenida del Mirador",
+   "tipo": "residential",
+   "lado": "norte",
+   "ocupado": 0.92,
+   "de": "vía de servicio, junto a las casas: en las fotos de 2022, una fila seguida pegada al bordillo. Delante de cada portón, hueco",
+   "seguida": true
+  },
+  {
+   "calle": "Avenida del Mirador",
+   "tipo": "primary",
+   "lado": "norte",
+   "ocupado": 0.62,
+   "de": "arcén del nordeste, entre la raya y el bordillo: en la foto aérea hay coches aparcados en él"
+  }
+ ],
+ "farolas": [
+  {
+   "calle": "Avenida del Mirador",
+   "mira": "norte",
+   "forma": "farola_alta",
+   "alto": 12.0,
+   "de": "acera sur; fotos de 2022"
+  },
+  {
+   "calle": "Avenida del Mirador",
+   "mira": "sur",
+   "forma": "farola_alta",
+   "alto": 7.0,
+   "de": "vía de servicio; fotos de 2022"
+  }
+ ],
+ "mueve": [
+  {
+   "que": "senal:curva",
+   "x": 207.44,
+   "y": -251.85,
+   "a": [
+    208.74,
+    -251.97
+   ],
+   "de": "en la foto se ve a la izquierda del semáforo, en su propio poste"
+  },
+  {
+   "que": "semaforo_brazo",
+   "x": 254.29,
+   "y": -264.99,
+   "pon": {
+    "luz": [
+     253.3,
+     -269.6
+    ],
+    "alto": 5.87
+   },
+   "de": "el brazo mide unos 5 m y la luz cuelga sobre ese punto, a 5,5 m del suelo; fotos"
+  }
+ ],
+ "destinos": ["El avión de la rotonda", "El campus", "El supercargador", "El pinar", "La parada del autobús", "El parque pequeño", "El parque de los árboles", "El paseo junto al mar", "Los columpios del paseo", "Los barcos", "La playa", "El final de la playa", "El mirador del mar"]
+}

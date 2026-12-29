@@ -1,0 +1,241 @@
+{
+ "id": "3378503XG9837G",
+ "calle": "Avenida del Mirador",
+ "seguro": 0.85,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.42,
+     "que": "cochera",
+     "alto": 1.78,
+     "color": "granate",
+     "hoja": "barrotes",
+     "forro": "#5a3634",
+     "hojas": 2
+    },
+    {
+     "de": 2.42,
+     "a": 3.75,
+     "que": "pilar",
+     "alto": 2.05,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 3.75,
+     "a": 5.05,
+     "que": "muro",
+     "alto": 1.75,
+     "base": {
+      "alto": 0.62,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lamas",
+      "color": "#6b4a38",
+      "vertical": true
+     }
+    },
+    {
+     "de": 5.05,
+     "a": 5.55,
+     "que": "pilar",
+     "alto": 1.85,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 5.55,
+     "a": 6.3,
+     "que": "puerta",
+     "alto": 1.75,
+     "color": "granate",
+     "hoja": "barrotes",
+     "forro": "#6b4a38"
+    },
+    {
+     "de": 6.3,
+     "a": 6.7,
+     "que": "pilar",
+     "alto": 1.85,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    },
+    {
+     "de": 6.7,
+     "a": 18.45,
+     "que": "muro",
+     "alto": 1.93,
+     "base": {
+      "alto": 0.24,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "lona",
+      "color": "#4a3b35"
+     }
+    },
+    {
+     "de": 18.45,
+     "a": 28.72,
+     "que": "muro",
+     "alto": 1.9,
+     "base": {
+      "alto": 0.2,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "brezo",
+      "color": "#85766c"
+     }
+    }
+   ],
+   "verde": [
+    {
+     "que": "olivo",
+     "x": -0.9,
+     "ancho": 5.0,
+     "z0": 1.85,
+     "z1": 4.4,
+     "fondo": 1.8
+    },
+    {
+     "que": "olivo",
+     "x": 8.8,
+     "ancho": 4.2,
+     "z0": 1.9,
+     "z1": 4.3,
+     "fondo": 2.2
+    },
+    {
+     "que": "olivo",
+     "x": 12.6,
+     "ancho": 3.8,
+     "z0": 1.9,
+     "z1": 4.1,
+     "fondo": 4.0
+    },
+    {
+     "que": "olivo",
+     "x": 20.0,
+     "ancho": 4.9,
+     "z0": 1.9,
+     "z1": 4.5,
+     "fondo": 2.0
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 3.15,
+     "z": 0.22,
+     "ancho": 0.38,
+     "alto": 0.2,
+     "color": "granate"
+    }
+   ],
+   "vista": [
+    [
+     -0.49,
+     5.83,
+     10.35,
+     -4.81,
+     2.29
+    ],
+    [
+     5.85,
+     25.57,
+     9.46,
+     26.69,
+     2.29
+    ],
+    [
+     25.58,
+     29.21,
+     9.46,
+     26.69,
+     2.29
+    ]
+   ],
+   "linea": [
+    [
+     295.45,
+     -328.76
+    ],
+    [
+     283.06,
+     -302.85
+    ]
+   ]
+  },
+  "B": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 2.05,
+     "que": "muro",
+     "alto": 1.95,
+     "base": {
+      "alto": 0.3,
+      "color": "blanco",
+      "acabado": "cal"
+     },
+     "encima": {
+      "que": "brezo",
+      "color": "#85766c"
+     }
+    },
+    {
+     "de": 2.05,
+     "a": 3.29,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "blanco",
+     "acabado": "cal",
+     "remate": "redondo"
+    }
+   ],
+   "verde": [
+    {
+     "que": "pindo",
+     "x": -0.3,
+     "ancho": 3.6,
+     "z0": 2.0,
+     "z1": 7.2,
+     "fondo": 1.6,
+     "follaje": "#7c8a45"
+    }
+   ],
+   "vista": [
+    [
+     -0.5,
+     3.78,
+     8.35,
+     -4.3,
+     2.29
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "cal",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "hastial": "blanco"
+ },
+ "nota": "Cancela granate de dos hojas y, al lado, el hueco en V con tablas que llevaban de fábrica estas casas; luego lona marrón y brezo grisáceo sobre un murete muy bajo y desconchado; olivos grandes detrás."
+}

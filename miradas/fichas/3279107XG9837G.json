@@ -1,0 +1,154 @@
+{
+ "id": "3279107XG9837G",
+ "calle": "Calle Navalcarnero",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.7,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "#ece2d6",
+     "acabado": "aplacado",
+     "remate": "tejadillo"
+    },
+    {
+     "de": 0.7,
+     "a": 1.95,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 0.55,
+      "color": "#ece2d6",
+      "acabado": "aplacado"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.6,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "negro",
+       "dibujo": "puntas"
+      }
+     ]
+    },
+    {
+     "de": 1.95,
+     "a": 2.65,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "#ece2d6",
+     "acabado": "aplacado",
+     "remate": "tejadillo"
+    },
+    {
+     "de": 2.65,
+     "a": 3.4,
+     "que": "puerta",
+     "alto": 2.4,
+     "color": "negro",
+     "hoja": "barrotes",
+     "arco": true,
+     "adorno": true
+    },
+    {
+     "de": 3.4,
+     "a": 4.1,
+     "que": "pilar",
+     "alto": 2.2,
+     "color": "#ece2d6",
+     "acabado": "aplacado",
+     "remate": "tejadillo"
+    },
+    {
+     "de": 4.1,
+     "a": 6.25,
+     "que": "muro",
+     "alto": 2.2,
+     "base": {
+      "alto": 0.55,
+      "color": "#ece2d6",
+      "acabado": "aplacado"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.6,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "negro",
+       "dibujo": "puntas"
+      }
+     ]
+    }
+   ],
+   "verde": [
+    {
+     "que": "naranjo",
+     "x": 0.7,
+     "ancho": 3.2,
+     "z0": 2.1,
+     "z1": 4.0,
+     "fondo": 1.6,
+     "follaje": "#6a7a38"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "escalon",
+     "x": 2.6,
+     "z": 0.0,
+     "ancho": 0.85,
+     "alto": 0.12,
+     "color": "#d9d9d6"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     6.85,
+     5.47,
+     8.19,
+     2.125
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco",
+  "toldos": [
+   {
+    "x": 1.0,
+    "z": 2.9,
+    "ancho": 1.2,
+    "color": "verde_oscuro",
+    "fondo": 6.0,
+    "rayas": "blanco"
+   },
+   {
+    "x": 2.4,
+    "z": 2.9,
+    "ancho": 2.4,
+    "color": "#8d5a48",
+    "fondo": 6.0,
+    "rayas": "blanco"
+   }
+  ]
+ },
+ "nota": "Pilares crema con sombrerete, celosía blanca de estrellas, reja negra con puntas y puerta de forja en arco. Se ve el patio de grava y el porche con toldos de rayas."
+}

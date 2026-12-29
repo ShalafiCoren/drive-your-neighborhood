@@ -1,0 +1,186 @@
+{
+ "id": "3178604XG9837G",
+ "calle": "Calle Móstoles",
+ "seguro": 0.9,
+ "cambio": "igual",
+ "frentes": {
+  "A": {
+   "tramos": [
+    {
+     "de": 0.0,
+     "a": 0.45,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#ead9b3",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 0.45,
+     "a": 1.8,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 0.6,
+      "color": "#ead9b3",
+      "acabado": "liso"
+     },
+     "zocalo": {
+      "alto": 0.12,
+      "color": "#8a5f4b",
+      "acabado": "liso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.5,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "negro",
+       "forro": "#45b87f",
+       "dibujo": "puntas"
+      }
+     ]
+    },
+    {
+     "de": 1.8,
+     "a": 2.1,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#ead9b3",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 2.1,
+     "a": 2.85,
+     "que": "puerta",
+     "alto": 2.05,
+     "color": "#3f4146",
+     "hoja": "mixta",
+     "chapa": 1.4
+    },
+    {
+     "de": 2.85,
+     "a": 3.1,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#ead9b3",
+     "acabado": "liso",
+     "remate": "plano"
+    },
+    {
+     "de": 3.1,
+     "a": 5.35,
+     "que": "muro",
+     "alto": 2.15,
+     "base": {
+      "alto": 0.6,
+      "color": "#ead9b3",
+      "acabado": "liso"
+     },
+     "zocalo": {
+      "alto": 0.12,
+      "color": "#8a5f4b",
+      "acabado": "liso"
+     },
+     "encima": [
+      {
+       "que": "celosia",
+       "alto": 0.5,
+       "color": "blanco"
+      },
+      {
+       "que": "reja",
+       "color": "negro",
+       "forro": "#45b87f",
+       "dibujo": "puntas"
+      }
+     ]
+    },
+    {
+     "de": 5.35,
+     "a": 5.65,
+     "que": "pilar",
+     "alto": 2.15,
+     "color": "#ead9b3",
+     "acabado": "liso",
+     "remate": "plano"
+    }
+   ],
+   "verde": [
+    {
+     "que": "limonero",
+     "x": 1.5,
+     "ancho": 3.7,
+     "z0": 2.1,
+     "z1": 3.4,
+     "fondo": 2.0,
+     "fruta": 0.25,
+     "follaje": "#7f8a3a"
+    }
+   ],
+   "cosas": [
+    {
+     "que": "contador",
+     "x": 5.15,
+     "z": 0.1,
+     "ancho": 0.35,
+     "alto": 0.3,
+     "color": "blanco"
+    }
+   ],
+   "vista": [
+    [
+     -1.0,
+     4.65,
+     6.35,
+     4.73,
+     2.08
+    ],
+    [
+     4.7,
+     6.8,
+     6.35,
+     4.73,
+     2.08
+    ]
+   ],
+   "linea": [
+    [
+     -1.93,
+     -288.07
+    ],
+    [
+     -6.81,
+     -284.86
+    ]
+   ]
+  }
+ },
+ "casa": {
+  "color": "blanco",
+  "acabado": "liso",
+  "cubierta": {
+   "tipo": "teja",
+   "color": "teja_marron",
+   "remate": "blanco"
+  },
+  "petos": "blanco"
+ },
+ "lados": {
+  "B": {
+   "muro": {
+    "de": 0.0,
+    "a": 1.0,
+    "que": "muro",
+    "alto": 2.1,
+    "color": "#ead9b3",
+    "acabado": "liso"
+   }
+  }
+ },
+ "nota": "Tapia crema con rodapié marrón, celosía blanca y malla verde muy viva detrás de la reja negra."
+}
