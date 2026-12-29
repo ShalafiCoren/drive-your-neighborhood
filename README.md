@@ -1,5 +1,7 @@
 # Drive your neighborhood
 
+![A white Tesla Model 3 at a roundabout of the neighbourhood, in the game](docs/tesla-roundabout.jpg)
+
 A real area of 9 × 9 km on the coast of the Mar Menor (Murcia, Spain), rebuilt in 3D so you can drive a Tesla through it in
 the browser. The houses of the centre are made one by one from aerial photos, laser heights, cadastre data and photos taken at
 street level. Around them, the outer rings come from the same sources with less detail, and beyond them the land is a
